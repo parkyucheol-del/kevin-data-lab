@@ -17,6 +17,7 @@
 2. **ko 날이고 `episodes/epNN/ko.json`이 없으면 제작**:
    a. `topics.md`에서 체크 안 된 첫 주제를 고른다.
       체크 안 된 주제가 5개 이하로 남았으면 먼저 아래 "주제 보충"을 한다.
+      단, 시기가 맞는 주제(계절·연말연초·FOMC·반감기·실적 시즌 등)는 그 시기에 맞춰 나오도록 목록에서 앞으로 당겨 고른다(옮긴 순서는 topics.md에도 반영). 시기가 지난 계절 주제는 다음 해로 미룬다.
    b. 데이터는 코드로 직접 계산한다(Coin Metrics community API, FRED, Ken French 등 공개 자료). 계산 코드·결과·출처를 `episodes/epNN/data.md`에 남긴다. 기억으로 숫자를 쓰지 않는다.
    c. `episodes/ep02/ko.json`·`en.json`을 본보기로 spec을 쓴다(장면 타입: headline, dots, bars, progress, stamp, conclusion — `engine/kdl.py` 맨 위 설명). 6~8장면, 70~95초. 마지막 장면 다음 엔딩은 자동.
    d. 대본 규칙: 첫 장면은 질문형 훅. 한 장면 = 한 메시지. 숫자는 대본(vo)에서 한글로 읽기 쉽게("이백일", "삼십사 퍼센트"). 판정은 통과/실패/조건부 중 하나, 단점·한계를 반드시 한 장면 이상. 종목 추천·목표가·확신 표현 금지, "규칙상 매수/매도 신호"까지만. conclusion의 disclaimer에 "투자 권유가 아닙니다…"와 데이터 출처·기간.
