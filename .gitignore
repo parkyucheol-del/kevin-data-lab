@@ -1,0 +1,4 @@
+*.mp4
+episodes/*/_build_*/
+episodes/*/stills_*/
+__pycache__/

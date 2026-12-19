@@ -1,0 +1,32 @@
+# 매일 자동 업로드 런북 (Claude 예약 작업이 읽고 그대로 따름)
+
+채널 두 개에 **하루씩 번갈아** 쇼츠 1편을 올린다. 한국어판(케빈의 투자검증소) 다음 날 영어판(Kevin's Data Lab).
+같은 회차를 두 언어로 만든다: 한국어 날에 새 회차를 제작(ko·en 둘 다), 다음 날 영어판을 다시 렌더해 업로드.
+
+## 고정 값
+- 케빈 목소리: ElevenLabs voice_id `0QGmQUBGurt0EWcHn3FO`, model `eleven_v4`, generations_count 1, flow_id `FMfOrLYZxtxHxwjPSkLJ`
+- Windsor.ai(유튜브) 계정: 한국어 `228033`(케빈의 투자검증소), 영어 `228071`(Kevin's Data Lab). 무료 플랜 = 하루 업로드 1개(미국 서부 자정, 한국 17:00에 초기화)
+- 공개 시각: 한국어 당일 20:00 KST, 영어 당일 23:00 KST. 업로드는 `privacy_status: private` + `publish_at`(예약) → 사용자가 공개 전에 취소할 수 있게
+- 카테고리 27(교육), made_for_kids false
+- 영상 호스팅: 이 저장소의 `media` 브랜치(고아 브랜치, 매번 강제 푸시)에 mp4 1개만 → `https://raw.githubusercontent.com/parkyucheol-del/kevin-data-lab/media/<파일명>.mp4` 를 Windsor `video_url`로. 업로드 성공 후 `git push origin --delete media`로 지운다
+- 비밀값(키·토큰·계좌)은 절대 저장소에 쓰지 않는다
+
+## 순서
+1. `state.json` 읽기. `next_lang`과 `next_ep`가 오늘 할 일.
+2. **ko 날이고 `episodes/epNN/ko.json`이 없으면 제작**:
+   a. `topics.md`에서 체크 안 된 첫 주제를 고른다.
+   b. 데이터는 코드로 직접 계산한다(Coin Metrics community API, FRED, Ken French 등 공개 자료). 계산 코드·결과·출처를 `episodes/epNN/data.md`에 남긴다. 기억으로 숫자를 쓰지 않는다.
+   c. `episodes/ep02/ko.json`·`en.json`을 본보기로 spec을 쓴다(장면 타입: headline, dots, bars, progress, stamp, conclusion — `engine/kdl.py` 맨 위 설명). 6~8장면, 70~95초. 마지막 장면 다음 엔딩은 자동.
+   d. 대본 규칙: 첫 장면은 질문형 훅. 한 장면 = 한 메시지. 숫자는 대본(vo)에서 한글로 읽기 쉽게("이백일", "삼십사 퍼센트"). 판정은 통과/실패/조건부 중 하나, 단점·한계를 반드시 한 장면 이상. 종목 추천·목표가·확신 표현 금지, "규칙상 매수/매도 신호"까지만. conclusion의 disclaimer에 "투자 권유가 아닙니다…"와 데이터 출처·기간.
+   e. 각 장면 `vo`를 케빈 목소리로 생성 → `creative_get_generations`의 `preview_url`을 curl로 받아 `episodes/epNN/vo_ko/<id>.mp3`, `vo_en/<id>.mp3`. 엔딩(end)은 `assets/end_ko.mp3`·`end_en.mp3` 자동 사용.
+   f. `python3 engine/kdl.py stills ...json`으로 장면 사진을 만들어 **직접 열어서 확인**(글자 넘침·겹침·숫자 오타). 고칠 게 있으면 spec 수정 후 다시.
+3. 오늘 언어로 렌더: `python3 engine/kdl.py render episodes/epNN/<lang>.json` → `episodes/epNN/<lang>.mp4`(커밋하지 않음, .gitignore). 길이 60~100초, 세로 1080×1920인지 ffprobe로 확인.
+4. mp4를 `media` 브랜치에 올림:
+   `git checkout --orphan media && git rm -rf --cached . -q && git add -f episodes/epNN/<lang>.mp4 && git commit -m media && git push -f origin media`
+   (끝나면 `git checkout -f main`)
+5. Windsor `youtube_upload_video`: account, video_url(raw 주소), title, description, tags, category_id 27, made_for_kids false, privacy_status private, publish_at. 제목·설명·태그는 spec의 `meta`에서(없으면 만들어서 spec에 넣고 커밋). 제목 100자 이내.
+6. 성공하면 `git push origin --delete media`. `uploads.md`에 한 줄(날짜, 회차, 언어, video_id, 공개 예정 시각) 추가. `state.json` 갱신(ko 다음은 en 같은 회차, en 다음은 ko 다음 회차), ko 제작했으면 `topics.md` 체크. main에 커밋·푸시(mp4 제외).
+7. 사용자에게 한국어로 짧게 보고: 회차·주제·판정, 영상 링크(youtube.com/shorts/<id>), 공개 예정 시각, "공개 전에 내리려면 '케빈 EPxx 취소'라고 말해 주세요(유튜브 스튜디오에서 비공개 유지도 가능)".
+
+## 실패 시
+- 업로드 한도·연결 끊김·목소리 생성 실패 등으로 막히면 억지로 우회하지 말고, 만든 데까지 커밋하고 무엇이 막혔는지 사용자에게 알린다. 같은 업로드를 두 번 시도하지 않는다(중복 영상 방지: 먼저 Windsor get_data로 오늘 올라간 영상 제목 확인).

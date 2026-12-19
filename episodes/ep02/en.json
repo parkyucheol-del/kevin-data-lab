@@ -1,0 +1,212 @@
+{
+ "lang": "en",
+ "ep": 2,
+ "topic": "btc-200d-rule",
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "One line on the chart."
+    },
+    {
+     "t": "Could it dodge crashes?",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 200,
+    "suffix": "-day average",
+    "color": "blue",
+    "size": 140
+   },
+   "captions": [
+    "Hold Bitcoin above its 200-day average, cash below it",
+    "Check once a week, on Monday"
+   ],
+   "vo": "There's a famous Bitcoin rule. Hold it while the price is above its two-hundred-day average, and go to cash when it drops below. Does it actually work?"
+  },
+  {
+   "id": "s2",
+   "type": "bars",
+   "title": "$100 at the 2018 peak",
+   "sub": "Through Dec 2026 · about 9 years",
+   "baseline": {
+    "value": 1.0,
+    "label": "$100 invested"
+   },
+   "bars": [
+    {
+     "label": "Just hold",
+     "value": 3.33,
+     "color": "orange",
+     "display": "$333",
+     "suffix": "x",
+     "decimals": 2
+    },
+    {
+     "label": "200-day rule",
+     "value": 4.65,
+     "color": "green",
+     "display": "$465",
+     "suffix": "x",
+     "decimals": 2
+    }
+   ],
+   "result": "The rule made 1.4x more",
+   "result_color": "green",
+   "detail": "While only in the market 53% of the time",
+   "vo": "Say you put a hundred dollars in at the 2018 peak. Just holding, you'd have three hundred thirty-three dollars today. Following the rule, four hundred sixty-five. And you were only in the market about half the time."
+  },
+  {
+   "id": "s3",
+   "type": "bars",
+   "title": "What about crash years?",
+   "sub": "Loss that year",
+   "bars": [
+    {
+     "label": "2018\nhold",
+     "value": 74,
+     "color": "red",
+     "display": "-74%",
+     "prefix": "-",
+     "suffix": "%"
+    },
+    {
+     "label": "2018\nrule",
+     "value": 53,
+     "color": "orange",
+     "display": "-53%",
+     "prefix": "-",
+     "suffix": "%"
+    },
+    {
+     "label": "2022\nhold",
+     "value": 64,
+     "color": "red",
+     "display": "-64%",
+     "prefix": "-",
+     "suffix": "%"
+    },
+    {
+     "label": "2022\nrule",
+     "value": 0.5,
+     "color": "green",
+     "display": "0%",
+     "prefix": "-",
+     "suffix": "%"
+    }
+   ],
+   "result": "2022 loss: 0%",
+   "result_color": "green",
+   "detail": "It was already out when the line broke",
+   "vo": "The real difference shows up in crashes. In 2022, holders lost sixty-four percent. Rule followers broke even."
+  },
+  {
+   "id": "s4",
+   "type": "progress",
+   "title": "The worst moment (max drawdown)",
+   "rows": [
+    {
+     "label": "Just hold",
+     "value": 0.81,
+     "color": "red",
+     "text": "-{p}%",
+     "note": "$100 fell to $19 at one point"
+    },
+    {
+     "label": "200-day rule",
+     "value": 0.65,
+     "color": "yellow",
+     "text": "-{p}%",
+     "note": "Even the rule went through -65%"
+    }
+   ],
+   "result": "It hurts less. It still hurts.",
+   "result_color": "yellow",
+   "vo": "But it's not magic. The worst drop from peak was minus eighty-one percent for holders, and still minus sixty-five percent with the rule. It hurts less, but it still hurts."
+  },
+  {
+   "id": "s5",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "The catch"
+    }
+   ],
+   "big": {
+    "value": 31,
+    "suffix": " signals",
+    "color": "orange"
+   },
+   "captions": [
+    "Buy/sell signals in 9 years (about 3 a year)",
+    "Plenty of false alarms, plus fees and taxes"
+   ],
+   "vo": "The catch: thirty-one buy and sell signals in nine years, with plenty of false alarms. Fees and taxes add up."
+  },
+  {
+   "id": "stamp",
+   "type": "stamp",
+   "verdict": "pass",
+   "strategy": "Bitcoin 200-day average rule",
+   "reason": "1.4x more over 9 years · dodged 2022 · still -65% at worst",
+   "vo": "The verdict... passed."
+  },
+  {
+   "id": "s6",
+   "type": "conclusion",
+   "kicker": "Bottom line",
+   "lines": [
+    {
+     "t": "You can't predict the top,"
+    },
+    {
+     "t": "but you can step aside",
+     "color": "yellow",
+     "size": 84
+    }
+   ],
+   "box": {
+    "title": "Right now? (as of Dec 18)",
+    "lines": [
+     {
+      "t": "Bitcoin: 34% below its 200-day avg",
+      "size": 46
+     },
+     {
+      "t": "→ The rule says: stay in cash",
+      "color": "red",
+      "size": 54
+     }
+    ]
+   },
+   "cta": [
+    {
+     "t": "Tested with data, every day"
+    },
+    {
+     "t": "Subscribe for the next test",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not financial advice. Past results don't guarantee future returns.",
+    "Data: Coin Metrics, Jan 2018–Dec 2026 · checked every Monday · fees & taxes excluded"
+   ],
+   "vo": "Bottom line: you can't call the top, but you can step aside when it breaks. Right now Bitcoin is thirty-four percent below its two-hundred-day average, so the rule still says: stay in cash."
+  }
+ ],
+ "meta": {
+  "title": "Bitcoin's 200-day rule: does it really dodge crashes? I tested 9 years",
+  "description": "\"Hold above the 200-day average, cash below it\" — does this famous Bitcoin rule actually work?\nI tested it from the 2018 peak with 9 years of data.\n\n✔ $100 at the 2018 peak → hold $333, rule $465\n✔ 2022 crash: hold -64%, rule 0%\n✔ But the rule still fell -65% at its worst\n✔ 31 buy/sell signals in 9 years (false alarms & fees)\n\nVerdict: ✓ PASSED\nNot gut feel. Data. — Kevin's Data Lab\n\n📊 Data: Coin Metrics (Jan 2018–Dec 2026), checked every Monday, fees & taxes excluded\n⚠️ Not financial advice. Past results don't guarantee future returns.\n\n#bitcoin #crypto #investing #movingaverage #dataanalysis",
+  "tags": [
+   "bitcoin",
+   "200 day moving average",
+   "crypto",
+   "investing",
+   "data analysis"
+  ]
+ }
+}
