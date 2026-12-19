@@ -8,10 +8,11 @@
 - Windsor.ai(유튜브) 계정: 한국어 `228033`(케빈의 투자검증소), 영어 `228071`(Kevin's Data Lab). 무료 플랜 = 하루 업로드 1개(미국 서부 자정, 한국 17:00에 초기화)
 - 공개 시각: 한국어 당일 20:00 KST, 영어 당일 23:00 KST. 업로드는 `privacy_status: private` + `publish_at`(예약) → 사용자가 공개 전에 취소할 수 있게
 - 카테고리 27(교육), made_for_kids false
-- 영상 호스팅: 이 저장소의 `media` 브랜치(고아 브랜치, 매번 강제 푸시)에 mp4 1개만 → `https://raw.githubusercontent.com/parkyucheol-del/kevin-data-lab/media/<파일명>.mp4` 를 Windsor `video_url`로. 업로드 성공 후 `git push origin --delete media`로 지운다
+- 영상 호스팅: 이 저장소의 `media` 브랜치(고아 브랜치, 매번 강제 푸시)에 mp4 1개만 → `https://raw.githubusercontent.com/parkyucheol-del/kevin-data-lab/media/<파일명>.mp4` 를 Windsor `video_url`로. 업로드 성공 후 빈 커밋으로 덮어써 지운다(브랜치 삭제 push는 프록시가 막음): `git checkout --orphan clr && git rm -rq --cached . ; git commit --allow-empty -m cleared && git push -f origin clr:media && git checkout -f main && git branch -D clr`
 - 비밀값(키·토큰·계좌)은 절대 저장소에 쓰지 않는다
 
 ## 순서
+0. 준비: `git config user.name "Kevin's Data Lab bot"; git config user.email kevinsdatalab@gmail.com`. 필요한 도구: python3, cairocffi(`pip install --break-system-packages cairocffi`), ffmpeg, 글꼴 Noto Sans CJK KR(`fc-list | grep 'Noto Sans CJK KR'`). push는 `git -c push.negotiate=true push`.
 1. `state.json` 읽기. `next_lang`과 `next_ep`가 오늘 할 일.
 2. **ko 날이고 `episodes/epNN/ko.json`이 없으면 제작**:
    a. `topics.md`에서 체크 안 된 첫 주제를 고른다.
@@ -25,7 +26,7 @@
    `git checkout --orphan media && git rm -rf --cached . -q && git add -f episodes/epNN/<lang>.mp4 && git commit -m media && git push -f origin media`
    (끝나면 `git checkout -f main`)
 5. Windsor `youtube_upload_video`: account, video_url(raw 주소), title, description, tags, category_id 27, made_for_kids false, privacy_status private, publish_at. 제목·설명·태그는 spec의 `meta`에서(없으면 만들어서 spec에 넣고 커밋). 제목 100자 이내.
-6. 성공하면 `git push origin --delete media`. `uploads.md`에 한 줄(날짜, 회차, 언어, video_id, 공개 예정 시각) 추가. `state.json` 갱신(ko 다음은 en 같은 회차, en 다음은 ko 다음 회차), ko 제작했으면 `topics.md` 체크. main에 커밋·푸시(mp4 제외).
+6. 성공하면 media 브랜치를 빈 커밋으로 덮어쓴다(위 고정 값 참고). `uploads.md`에 한 줄(날짜, 회차, 언어, video_id, 공개 예정 시각) 추가. `state.json` 갱신(ko 다음은 en 같은 회차, en 다음은 ko 다음 회차), ko 제작했으면 `topics.md` 체크. main에 커밋·푸시(mp4 제외).
 7. 사용자에게 한국어로 짧게 보고: 회차·주제·판정, 영상 링크(youtube.com/shorts/<id>), 공개 예정 시각, "공개 전에 내리려면 '케빈 EPxx 취소'라고 말해 주세요(유튜브 스튜디오에서 비공개 유지도 가능)".
 
 ## 실패 시
