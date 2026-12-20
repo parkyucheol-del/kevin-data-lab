@@ -2,3 +2,5 @@
 episodes/*/_build_*/
 episodes/*/stills_*/
 __pycache__/
+long/*/_build_*/
+long/*/stills_*/
