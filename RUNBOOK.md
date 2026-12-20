@@ -18,7 +18,7 @@
    a. `topics.md`에서 체크 안 된 첫 주제를 고른다.
       체크 안 된 주제가 5개 이하로 남았으면 먼저 아래 "주제 보충"을 한다.
       단, 시기가 맞는 주제(계절·연말연초·FOMC·반감기·실적 시즌 등)는 그 시기에 맞춰 나오도록 목록에서 앞으로 당겨 고른다(옮긴 순서는 topics.md에도 반영). 시기가 지난 계절 주제는 다음 해로 미룬다.
-   b. 데이터는 코드로 직접 계산한다(Coin Metrics community API, FRED, Ken French 등 공개 자료). 계산 코드·결과·출처를 `episodes/epNN/data.md`에 남긴다. 기억으로 숫자를 쓰지 않는다.
+   b. 데이터는 코드로 직접 계산한다(FRED, Ken French, Shiller, 거래소 공개 시세 API 등). **Coin Metrics community 데이터는 CC BY-NC(비상업 전용)라 쓰지 않는다** — 채널이 수익화를 목표로 하므로. Coin Metrics가 서면으로 허가하기 전까지 코인 가격·지표는 거래소 공개 시세(예: Coinbase·Kraken 일봉) 등 출처가 분명한 데이터로 계산하고, data.md와 disclaimer에 출처를 적는다. 계산 코드·결과·출처를 `episodes/epNN/data.md`에 남긴다. 기억으로 숫자를 쓰지 않는다.
    c. `episodes/ep02/ko.json`·`en.json`을 본보기로 spec을 쓴다(장면 타입: headline, dots, bars, progress, stamp, conclusion — `engine/kdl.py` 맨 위 설명). 6~8장면, 70~95초. 마지막 장면 다음 엔딩은 자동.
    d. 대본 규칙: 첫 장면은 질문형 훅. 한 장면 = 한 메시지. 숫자는 대본(vo)에서 한글로 읽기 쉽게("이백일", "삼십사 퍼센트"). 판정은 통과/실패/조건부 중 하나, 단점·한계를 반드시 한 장면 이상. 종목 추천·목표가·확신 표현 금지, "규칙상 매수/매도 신호"까지만. conclusion의 disclaimer에 "투자 권유가 아닙니다…"와 데이터 출처·기간.
    e. 각 장면 `vo`를 케빈 목소리로 생성 → `creative_get_generations`의 `preview_url`을 curl로 받아 `episodes/epNN/vo_ko/<id>.mp3`, `vo_en/<id>.mp3`. 엔딩(end)은 `assets/end_ko.mp3`·`end_en.mp3` 자동 사용.
@@ -36,7 +36,7 @@
 
 ## 주제 보충 (남은 주제 5개 이하일 때, ko 제작 날에)
 - 새 주제 10개를 `topics.md` 맨 아래 "## 보충" 아래에 추가하고 커밋한다. 형식: `- [ ] 질문 — 검증 방법 (데이터 출처, 기간)`.
-- 고르는 기준: ① "많이들 믿는 투자 상식/규칙"을 질문형으로 ② 공개 데이터(Coin Metrics community, FRED, Ken French, Shiller, alternative.me 등)로 코드로 직접 계산 가능 — 추가 전에 그 데이터가 실제로 받아지는지 한 번 확인 ③ 이미 다룬 주제·목록에 있는 주제와 겹치지 않기 ④ 코인과 주식·거시를 섞어서 한쪽으로 몰리지 않게 ⑤ 특정 종목 추천처럼 읽히는 주제, 정치·선거 편들기로 읽히는 주제는 제외.
+- 고르는 기준: ① "많이들 믿는 투자 상식/규칙"을 질문형으로 ② 공개 데이터(FRED, Ken French, Shiller, alternative.me, 거래소 공개 시세 등 — Coin Metrics community는 비상업 라이선스라 제외)로 코드로 직접 계산 가능 — 추가 전에 그 데이터가 실제로 받아지는지 한 번 확인 ③ 이미 다룬 주제·목록에 있는 주제와 겹치지 않기 ④ 코인과 주식·거시를 섞어서 한쪽으로 몰리지 않게 ⑤ 특정 종목 추천처럼 읽히는 주제, 정치·선거 편들기로 읽히는 주제는 제외.
 - `uploads.md`에 조회수 기록이 쌓이면, 반응이 좋았던 주제와 비슷한 쪽을 먼저 넣는다.
 - 그날 사용자 보고에 "새 주제 N개 추가: …(제목만)"을 붙이고, 빼고 싶으면 운영 방에서 말해 달라고 안내한다.
 
