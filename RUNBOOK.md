@@ -4,9 +4,7 @@
 같은 회차를 두 언어로 만든다: 한국어 날에 새 회차를 제작(ko·en 둘 다), 다음 날 영어판을 다시 렌더해 업로드.
 
 ## 고정 값
-- 목소리 (model `eleven_v4`, generations_count 1, flow_id `FMfOrLYZxtxHxwjPSkLJ`):
-  - 한국어(vo_ko): 케빈(사용자 본인 복제) voice_id `0QGmQUBGurt0EWcHn3FO`
-  - 영어(vo_en)와 `assets/end_en.mp3`: **Daniel**(미국 원어민, 교수 톤) voice_id `sLBdquxxzYbAJWO8HDhc` — 2026-12-20 결정, EP2 영어판부터. EP1 영어판만 본인 목소리
+- 케빈 목소리: ElevenLabs voice_id `0QGmQUBGurt0EWcHn3FO`, model `eleven_v4`, generations_count 1, flow_id `FMfOrLYZxtxHxwjPSkLJ`
 - Windsor.ai(유튜브) 계정: 한국어 `228033`(케빈의 투자검증소), 영어 `228071`(Kevin's Data Lab). 무료 플랜 = 하루 업로드 1개(미국 서부 자정, 한국 17:00에 초기화)
 - 공개 시각: 한국어 당일 20:00 KST, 영어 당일 23:00 KST. 업로드는 `privacy_status: private` + `publish_at`(예약) → 사용자가 공개 전에 취소할 수 있게
 - 카테고리 27(교육), made_for_kids false
@@ -23,7 +21,7 @@
    b. 데이터는 코드로 직접 계산한다(Coin Metrics community API, FRED, Ken French 등 공개 자료). 계산 코드·결과·출처를 `episodes/epNN/data.md`에 남긴다. 기억으로 숫자를 쓰지 않는다.
    c. `episodes/ep02/ko.json`·`en.json`을 본보기로 spec을 쓴다(장면 타입: headline, dots, bars, progress, stamp, conclusion — `engine/kdl.py` 맨 위 설명). 6~8장면, 70~95초. 마지막 장면 다음 엔딩은 자동.
    d. 대본 규칙: 첫 장면은 질문형 훅. 한 장면 = 한 메시지. 숫자는 대본(vo)에서 한글로 읽기 쉽게("이백일", "삼십사 퍼센트"). 판정은 통과/실패/조건부 중 하나, 단점·한계를 반드시 한 장면 이상. 종목 추천·목표가·확신 표현 금지, "규칙상 매수/매도 신호"까지만. conclusion의 disclaimer에 "투자 권유가 아닙니다…"와 데이터 출처·기간.
-   e. 각 장면 `vo`를 언어별 목소리(위 고정 값: 한국어=케빈, 영어=Daniel)로 생성 → `creative_get_generations`의 `preview_url`을 curl로 받아 `episodes/epNN/vo_ko/<id>.mp3`, `vo_en/<id>.mp3`. 엔딩(end)은 `assets/end_ko.mp3`·`end_en.mp3` 자동 사용.
+   e. 각 장면 `vo`를 케빈 목소리로 생성 → `creative_get_generations`의 `preview_url`을 curl로 받아 `episodes/epNN/vo_ko/<id>.mp3`, `vo_en/<id>.mp3`. 엔딩(end)은 `assets/end_ko.mp3`·`end_en.mp3` 자동 사용.
    f. `python3 engine/kdl.py stills ...json`으로 장면 사진을 만들어 **직접 열어서 확인**(글자 넘침·겹침·숫자 오타). 고칠 게 있으면 spec 수정 후 다시.
 3. 오늘 언어로 렌더: `python3 engine/kdl.py render episodes/epNN/<lang>.json` → `episodes/epNN/<lang>.mp4`(커밋하지 않음, .gitignore). 길이 60~100초, 세로 1080×1920인지 ffprobe로 확인.
 4. mp4를 `media` 브랜치에 올림:
