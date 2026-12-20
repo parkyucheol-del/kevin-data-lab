@@ -52,7 +52,7 @@
 사용자가 완성 파일을 받는 곳은 비공개 Artifact "케빈 영상 보관함" `https://claude.ai/artifact/DcJZrPwnASLcciPKpUcvZ6` 이다. 페이지 원본은 저장소 `vault/index.html`, 목록은 `vault/list.json`(최신 회차가 맨 앞).
 1. Artifact `action: "read"`, `url` 위 주소로 먼저 읽는다(다른 대화에서 만든 Artifact라 읽어야 갱신 가능).
 2. `vault/list.json`에 오늘 회차를 넣는다. 같은 회차(id `EPxx`)가 있으면 그 항목의 `items`에 오늘 언어 파일을 추가하고 `d`를 갱신, 없으면 맨 앞에 새 항목 `{"id":"EPxx","t":"EPxx · <주제> (쇼츠)","dir":"EPxx_<주제 짧게>","d":"<언어>: <공개 예정 시각> · youtube.com/shorts/<id>","items":[...]}`. 파일 이름은 `EPxx_<lang>.mp4`, `EPxx_upload_<lang>.md`(spec meta의 제목·설명·태그와 영상 링크).
-3. 다시 렌더한 mp4가 이미 지워졌을 수 있으니 업로드한 그 파일(`episodes/epNN/<lang>.mp4`)을 media 브랜치 정리 전에 따로 복사해 둔다.
+3. 주의: 순서 4의 media 브랜치 작업(`git checkout -f main`)이 작업 폴더의 mp4를 지운다. 그래서 순서 4 **전에** `episodes/epNN/<lang>.mp4`를 저장소 밖(스크래치 폴더)에 복사해 두고 그 복사본을 쓴다.
 4. Artifact 게시: `file_path` = `vault/index.html`, `url` = 위 주소, `files` = `{"f/list.json": "vault/list.json", "f/EPxx_<lang>.mp4": <mp4 경로>, "f/EPxx_upload_<lang>.md": {"from": <md 경로>, "contentType": "text/plain"}}`. `capabilities`는 넘기지 않는다(기존 downloads 유지). 기존 파일은 그대로 남는다.
 5. `vault/list.json`(mp4 제외)을 커밋. 사용자 보고에 "보관함에 추가했어요" 한 줄.
 - 보관함 용량은 버전당 256MB·파일 511개. 회차가 쌓여 200MB를 넘기면 오래된 회차 mp4를 `null`로 빼기 전에 사용자에게 먼저 물어본다.
