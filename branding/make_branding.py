@@ -132,7 +132,7 @@ def profile():
     g = cairo.RadialGradient(S / 2, S / 2, 100, S / 2, S / 2, 560)
     g.add_color_stop_rgba(0, 1.0, 0.77, 0.19, 0.18); g.add_color_stop_rgba(1, 1.0, 0.77, 0.19, 0)
     c.set_source(g); c.paint()
-    avatar(c, S / 2, S / 2, 300, ring=16)
+    avatar(c, S / 2, S / 2, 362, ring=14)
     path = os.path.join(OUT, "profile.png"); s.write_to_png(path)
     return path
 
