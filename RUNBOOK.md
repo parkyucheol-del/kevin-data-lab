@@ -40,3 +40,14 @@
 - `uploads.md`에 조회수 기록이 쌓이면, 반응이 좋았던 주제와 비슷한 쪽을 먼저 넣는다.
 - 그날 사용자 보고에 "새 주제 N개 추가: …(제목만)"을 붙이고, 빼고 싶으면 운영 방에서 말해 달라고 안내한다.
 
+## 자체 서비스 소개 (운영자가 만든 서비스)
+채널의 신뢰("추천 안 하고 데이터만 본다")가 우선이다. 소개는 아래 규칙 안에서만.
+- `topics.md`에서 `[소개: 서비스명]` 태그가 붙은 회차에만 넣는다. 태그 없는 회차에는 넣지 않는다.
+- 넣는 곳은 **설명란(meta.description) 맨 아래**뿐. 대본(vo)·화면에는 넣지 않는다(사용자가 따로 요청한 경우 제외).
+- 운영자가 직접 만든 서비스라는 사실을 반드시 같은 문단에 밝힌다. 가격·수익률 약속·"꼭 쓰세요" 같은 표현 금지. 영상 결론과 무관하게 "확인해 볼 수 있는 도구"로만 소개.
+- 문구(spec의 meta.description 끝에 그대로 붙임):
+  - PurgeFi 한국어: `🔧 지갑 정리 도구: PurgeFi (https://purgefi.com) — 솔라나 지갑의 빈 토큰 계정을 닫고 묶인 SOL 렌트를 돌려받는 도구입니다.\n※ 이 채널 운영자가 직접 만든 서비스입니다(이해관계 있음).`
+  - PurgeFi 영어: `🔧 Wallet cleanup tool: PurgeFi (https://purgefi.com) — closes empty Solana token accounts and returns the locked SOL rent.\n※ Built by the creator of this channel (disclosure: I have a stake in it).`
+- AlphaPipeline은 개발자·AI 에이전트용이라 쇼츠 소개 대상이 아니다. 실제로 그 회차 데이터를 AlphaPipeline으로 뽑았을 때만 출처 줄에 "데이터 일부: AlphaPipeline(운영자 제작)"으로 적는다.
+- 주제를 보충할 때, 소개 태그 회차는 10편 중 최대 1편으로 한다.
+
