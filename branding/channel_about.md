@@ -11,7 +11,7 @@
 ✓ 통과 / ✗ 실패 / △ 조건부 로 판정하는 채널입니다.
 
 📊 원칙
-· 감이 아니라, 데이터로 — 공개 데이터(Coin Metrics, FRED, Ken French 등)만 씁니다
+· 감이 아니라, 데이터로 — 공개 데이터(FRED, Ken French, 거래소 공개 시세 등)만 씁니다
 · 좋은 점만 말하지 않습니다 — 모든 영상에 단점과 한계를 함께 보여 드립니다
 · 종목 추천·목표가는 하지 않습니다
 
@@ -37,7 +37,7 @@ Kevin's Data Lab takes popular investing beliefs, runs them on ~10 years of real
 and gives a clear verdict: ✓ PASSED / ✗ FAILED / △ IT DEPENDS.
 
 📊 How we work
-· Not gut feel. Data. — public sources only (Coin Metrics, FRED, Ken French and more)
+· Not gut feel. Data. — public sources only (FRED, Ken French, exchange price data and more)
 · Every video shows the downside and limits, not just the highlights
 · No stock picks, no price targets
 
