@@ -31,6 +31,11 @@
 6. 성공하면 media 브랜치를 빈 커밋으로 덮어쓴다(위 고정 값 참고). `uploads.md`에 한 줄(날짜, 회차, 언어, video_id, 공개 예정 시각) 추가. `state.json` 갱신(ko 다음은 en 같은 회차, en 다음은 ko 다음 회차), ko 제작했으면 `topics.md` 체크. main에 커밋·푸시(mp4 제외).
 7. 사용자에게 한국어로 짧게 보고: 회차·주제·판정, 영상 링크(youtube.com/shorts/<id>), 공개 예정 시각, "공개 전에 내리려면 '케빈 EPxx 취소'라고 말해 주세요(유튜브 스튜디오에서 비공개 유지도 가능)".
 
+## 데이터 출처 메모 (2026-12-20 이 환경에서 실제로 확인)
+- 받아짐: Ken French 일별 시장 수익률 `https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip` (Mkt-RF+RF = 미국 전체 주식시장 일별 수익률, 1926~, 몇 달 늦게 갱신) · Shiller S&P500 월별 `https://datahub.io/core/s-and-p-500/r/data.csv` (1871~) · FRED 금리·거시 시리즈(예: DGS10) · Coinbase `api.exchange.coinbase.com/products/BTC-USD/candles` · Kraken `api.kraken.com/0/public/OHLC`
+- 막힘: FRED의 주가지수 시리즈(SP500·NASDAQCOM·DJIA·WILL5000IND, 403) · Stooq · Yahoo Finance(429). 막힌 곳을 다른 방법으로 우회하지 말고 위 출처로 대체한다.
+- 일별 S&P가 필요한 주제(산타 랠리 등)는 Ken French 일별 시장 수익률로 계산하고 화면·설명에 "미국 주식시장 전체(Ken French 데이터)"라고 적는다. 마지막 달 데이터가 없으면 그 해는 빼고 기간을 명시한다.
+
 ## 실패 시
 - 업로드 한도·연결 끊김·목소리 생성 실패 등으로 막히면 억지로 우회하지 말고, 만든 데까지 커밋하고 무엇이 막혔는지 사용자에게 알린다. 같은 업로드를 두 번 시도하지 않는다(중복 영상 방지: 먼저 Windsor get_data로 오늘 올라간 영상 제목 확인).
 
