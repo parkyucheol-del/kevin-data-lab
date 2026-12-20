@@ -49,12 +49,37 @@ def s_hook(c, t, spec, sc):
         pop(c, t, 0.35 * i, ln["t"], W / 2, y, ln.get("size", 84), ln.get("color", "white")); y += ln.get("size", 84) * 1.35
     st = 0.35 * len(sc.get("lines", []))
     b = sc.get("big")
-    if b:
+    if b and "text" in b:
+        st += 0.3; pop(c, t, st, b["text"], W / 2, y + 150, b.get("size", 130), b.get("color", "yellow")); y += 220; st += 0.6
+    elif b:
         st += 0.3; v = b["value"] * prog(t, st, 1.3)
         T(c, b.get("display") if (b.get("display") and prog(t, st, 1.3) > 0.97) else fmt(v, b), W / 2, y + 190, b.get("size", 200), b.get("color", "yellow"), alpha=prog(t, st - 0.1, 0.3))
         y += 270; st += 0.6
     for i, cap in enumerate(sc.get("captions", [])):
         T(c, cap, W / 2, y + 40 + i * 64, 46 if i == 0 else 38, "muted", "normal", alpha=prog(t, st + 0.3 * i, 0.4))
+    chips = sc.get("chips")
+    if chips:
+        c.select_font_face(FONT, 0, cairo.FONT_WEIGHT_BOLD); c.set_font_size(44)
+        ws = [c.text_extents(x[0])[4] + 64 for x in chips]; x = (W - (sum(ws) + 28 * (len(ws) - 1))) / 2
+        yy = y + 30 + 64 * len(sc.get("captions", []))
+        for i, ((txt, colr), w) in enumerate(zip(chips, ws)):
+            a = prog(t, float(sc.get("chip_at", [0.2, 0.5, 0.8])[i]) if sc.get("chip_at") else st + 0.3 * i, 0.4)
+            rrect(c, x, yy, w, 84, 18); c.set_source_rgba(*C[colr], .16 * a); c.fill_preserve(); c.set_source_rgba(*C[colr], a); c.set_line_width(4); c.stroke()
+            T(c, txt, x + w / 2, yy + 58, 44, colr, alpha=a); x += w + 28
+
+
+def hl_at(t, base, sc, i):
+    """0..1 pulse if bar i is being spoken about now (sc['hl'] from engine/hl.py: fractions of scene time)."""
+    f = t / base; best = 0.0
+    for h in sc.get("hl", []):
+        if h["i"] == i and h["f0"] - 0.01 <= f <= h["f1"]:
+            u = (f - h["f0"]) / max(1e-6, h["f1"] - h["f0"]); best = max(best, math.sin(math.pi * min(1, max(0, u))) ** 0.6)
+    return best
+
+
+def hl_any(t, base, sc):
+    f = t / base
+    return any(h["f0"] - 0.01 <= f <= h["f1"] for h in sc.get("hl", []))
 
 
 def s_chapter(c, t, spec, sc):
@@ -96,11 +121,18 @@ def s_bars(c, t, spec, sc):
         ly = base_y - sc["baseline"]["value"] * scale
         c.set_source_rgba(*C["white"], .55 * a); c.set_line_width(3); c.set_dash([16, 12]); c.move_to((W - span) / 2 - 40, ly); c.line_to((W + span) / 2 + 40, ly); c.stroke(); c.set_dash([])
         T(c, sc["baseline"]["label"], (W - span) / 2 - 40, ly - 14, 30, "white", "normal", "left", alpha=a)
+    anyh = hl_any(t, 6.4, sc)
     for i, b in enumerate(bars):
         x = x0 + i * (bw + gap); p = prog(t, 0.8 + i * 0.3, 0.9); h = abs(b["value"]) * scale * p
-        if h > 1: rrect(c, x, base_y - h, bw, h, 14); c.set_source_rgb(*col(b.get("color", "blue"))); c.fill()
+        g = hl_at(t, 6.4, sc, i); dimk = 0.45 if (anyh and g < 0.05) else 1.0
+        if h > 1:
+            if g > 0:
+                rrect(c, x - 10 * g, base_y - h - 10 * g, bw + 20 * g, h + 10 * g, 18); c.set_source_rgba(*col(b.get("color", "blue")), 0.35 * g); c.fill()
+            rrect(c, x, base_y - h, bw, h, 14); c.set_source_rgba(*col(b.get("color", "blue")), dimk); c.fill()
+            if g > 0:
+                rrect(c, x, base_y - h, bw, h, 14); c.set_source_rgba(1, 1, 1, 0.9 * g); c.set_line_width(5); c.stroke()
         disp = b.get("display") or fmt(b["value"], b)
-        T(c, disp if p > 0.97 else fmt(b["value"] * p, b), x + bw / 2, base_y - h - 22, 44, "white", alpha=prog(t, 1.0 + i * .3), maxw=bw + 90)
+        T(c, disp if p > 0.97 else fmt(b["value"] * p, b), x + bw / 2, base_y - h - 22 - 8 * g, 44 * (1 + 0.3 * g), "white", alpha=prog(t, 1.0 + i * .3) * (0.55 if dimk < 1 else 1), maxw=bw + 90)
         for j, ln in enumerate(b["label"].split("\n")):
             T(c, ln, x + bw / 2, base_y + 52 + j * 40, 38 if j == 0 else 30, "muted", alpha=a, maxw=bw + 90)
     T(c, sc.get("result", ""), W / 2, 950, 64, sc.get("result_color", "yellow"), alpha=prog(t, 2.6))
