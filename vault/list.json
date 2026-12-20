@@ -1,0 +1,58 @@
+[
+ {
+  "id": "LP01",
+  "t": "LP01 · 연말연시 속설 총정리 (롱폼)",
+  "dir": "LP01_연말연시 속설 총정리",
+  "d": "12/22 직접 업로드 · 한국어 4:19 · 영어 4:21",
+  "items": [
+   {
+    "k": "v",
+    "f": "LP01_ko.mp4",
+    "n": "한국어 영상 (수정판)"
+   },
+   {
+    "k": "v",
+    "f": "LP01_en.mp4",
+    "n": "English video"
+   },
+   {
+    "k": "i",
+    "f": "LP01_thumb_ko.png",
+    "n": "썸네일 (한국어)"
+   },
+   {
+    "k": "i",
+    "f": "LP01_thumb_en.png",
+    "n": "Thumbnail (English)"
+   },
+   {
+    "k": "d",
+    "f": "LP01_upload_ko.md",
+    "n": "업로드 정리 (한국어)"
+   },
+   {
+    "k": "d",
+    "f": "LP01_upload_en.md",
+    "n": "Upload notes (English)"
+   }
+  ]
+ },
+ {
+  "id": "EP02",
+  "t": "EP02 · 비트코인 200일 평균선 규칙 (쇼츠)",
+  "dir": "EP02_비트코인 200일선",
+  "d": "한국어: 2026-12-20 20:00 공개 · youtube.com/shorts/H9Ak5C4pj4w",
+  "items": [
+   {
+    "k": "v",
+    "f": "EP02_ko.mp4",
+    "n": "한국어 쇼츠"
+   },
+   {
+    "k": "d",
+    "f": "EP02_upload_ko.md",
+    "n": "업로드 정리 (한국어)"
+   }
+  ]
+ }
+]

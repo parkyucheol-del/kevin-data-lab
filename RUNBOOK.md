@@ -48,6 +48,16 @@
 - 질문을 바꾸거나 기간을 나눠도 **전체 기간 결과는 화면에 같이 보여 준다**(예: 산타 랠리 "100년 78%" 장면). 결과를 보고 유리한 질문·기간만 고르지 않는다.
 - 판정이 "이 비중·이 자산을 사라"로 들릴 수 있는 회차(자산 섞기 등)는 통과 대신 조건부로 두고 비중 추천을 하지 않는다.
 
+## 영상 보관함 갱신 (업로드 성공한 날마다, 필수)
+사용자가 완성 파일을 받는 곳은 비공개 Artifact "케빈 영상 보관함" `https://claude.ai/artifact/DcJZrPwnASLcciPKpUcvZ6` 이다. 페이지 원본은 저장소 `vault/index.html`, 목록은 `vault/list.json`(최신 회차가 맨 앞).
+1. Artifact `action: "read"`, `url` 위 주소로 먼저 읽는다(다른 대화에서 만든 Artifact라 읽어야 갱신 가능).
+2. `vault/list.json`에 오늘 회차를 넣는다. 같은 회차(id `EPxx`)가 있으면 그 항목의 `items`에 오늘 언어 파일을 추가하고 `d`를 갱신, 없으면 맨 앞에 새 항목 `{"id":"EPxx","t":"EPxx · <주제> (쇼츠)","dir":"EPxx_<주제 짧게>","d":"<언어>: <공개 예정 시각> · youtube.com/shorts/<id>","items":[...]}`. 파일 이름은 `EPxx_<lang>.mp4`, `EPxx_upload_<lang>.md`(spec meta의 제목·설명·태그와 영상 링크).
+3. 다시 렌더한 mp4가 이미 지워졌을 수 있으니 업로드한 그 파일(`episodes/epNN/<lang>.mp4`)을 media 브랜치 정리 전에 따로 복사해 둔다.
+4. Artifact 게시: `file_path` = `vault/index.html`, `url` = 위 주소, `files` = `{"f/list.json": "vault/list.json", "f/EPxx_<lang>.mp4": <mp4 경로>, "f/EPxx_upload_<lang>.md": {"from": <md 경로>, "contentType": "text/plain"}}`. `capabilities`는 넘기지 않는다(기존 downloads 유지). 기존 파일은 그대로 남는다.
+5. `vault/list.json`(mp4 제외)을 커밋. 사용자 보고에 "보관함에 추가했어요" 한 줄.
+- 보관함 용량은 버전당 256MB·파일 511개. 회차가 쌓여 200MB를 넘기면 오래된 회차 mp4를 `null`로 빼기 전에 사용자에게 먼저 물어본다.
+- 실패해도 업로드 자체는 성공으로 두고, 보고에 "보관함 추가 실패: <이유>"를 적는다.
+
 ## 사용자 PC 보관 (가능할 때만)
 - 이 실행에 사용자 컴퓨터 폴더 도구(mcp__remote-devices__ 파일 도구 또는 device_bash)가 있고 `C:\AI\Kevin_lab` 폴더가 연결돼 있으면, 업로드가 끝난 뒤 그 아래 `EPxx_<주제 짧게>\` 폴더(롱폼은 `LPxx_<주제>\`)를 만들어 완성 영상(<lang>.mp4), 썸네일·장면 사진, spec의 meta(제목·설명·태그)를 담은 `upload_<lang>.md`를 넣는다. 같은 회차 폴더가 있으면 그 안에 언어별로 추가한다.
 - 도구가 없거나 컴퓨터가 꺼져 있으면 건너뛰고, 보고에 "PC 저장은 건너뜀(컴퓨터 연결 없음)" 한 줄만 붙인다. 이것 때문에 업로드를 멈추지 않는다.
