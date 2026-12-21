@@ -48,6 +48,16 @@
 - 질문을 바꾸거나 기간을 나눠도 **전체 기간 결과는 화면에 같이 보여 준다**(예: 산타 랠리 "100년 78%" 장면). 결과를 보고 유리한 질문·기간만 고르지 않는다.
 - 판정이 "이 비중·이 자산을 사라"로 들릴 수 있는 회차(자산 섞기 등)는 통과 대신 조건부로 두고 비중 추천을 하지 않는다.
 
+## 인스타그램 릴스 (별도 예약 작업, 매일 20:05 KST)
+한국어 쇼츠가 20:00에 유튜브에 공개되는 날, 같은 영상을 인스타그램 kevin_lab_kr(Windsor instagram 계정 `17841441766193203`)에 릴스로 올린다. 인스타는 예약이 안 되고 올리는 즉시 공개된다(사용자 승인: 2026-12-21, "유튜브와 같이 올리기").
+1. `uploads.md`에 **오늘 날짜(KST)·ko** 줄이 없으면 아무것도 하지 않고 끝낸다(알림도 보내지 않음). 영어 날도 마찬가지.
+2. 그 줄에 `취소`가 적혀 있거나 사용자가 그 회차를 취소했으면 올리지 않는다.
+3. `state.json`의 `ig_last`가 오늘 회차(`EPxx`)면 이미 올린 것 → 끝낸다. 하루 1번만 시도.
+4. `python3 engine/kdl.py render episodes/epNN/ko.json`으로 다시 렌더(vo 파일은 저장소에 있음, 새로 만들지 않음) → media 브랜치에 올려 raw 주소를 만든다(RUNBOOK 순서 4와 같은 방법).
+5. Windsor `instagram_create_video_post`: account `17841441766193203`, video_url = raw 주소, caption = spec `meta.description`(2200자 이내로, 해시태그 유지) 끝에 "🎬 유튜브: youtube.com/shorts/<video_id>", share_to_feed true. `is_ai_generated` true(목소리·그래픽 AI 생성).
+6. 성공하면 media 브랜치 비우기, `state.json`에 `ig_last: "EPxx"`, `uploads.md`의 그 줄 끝에 ` · IG 릴스 <media id>` 추가, 커밋·푸시. 사용자에게 짧게 알림(회차, 릴스 올림).
+7. 실패하면 우회하지 말고 이유를 알린다.
+
 ## 영상 보관함 갱신 (업로드 성공한 날마다, 필수)
 사용자가 완성 파일을 받는 곳은 비공개 Artifact "케빈 영상 보관함" `https://claude.ai/artifact/DcJZrPwnASLcciPKpUcvZ6` 이다. 페이지 원본은 저장소 `vault/index.html`, 목록은 `vault/list.json`(최신 회차가 맨 앞).
 1. Artifact `action: "read"`, `url` 위 주소로 먼저 읽는다(다른 대화에서 만든 Artifact라 읽어야 갱신 가능).
