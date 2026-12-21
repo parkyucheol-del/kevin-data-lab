@@ -32,7 +32,7 @@
 4. mp4를 `media` 브랜치에 올림:
    `git checkout --orphan media && git rm -rf --cached . -q && git add -f episodes/epNN/<lang>.mp4 && git commit -m media && git push -f origin media`
    (끝나면 `git checkout -f main`)
-5. Windsor `youtube_upload_video`: account, video_url(raw 주소), title, description, tags, category_id 27, made_for_kids false, privacy_status private, publish_at. 제목·설명·태그는 spec의 `meta`에서(없으면 만들어서 spec에 넣고 커밋). 제목 100자 이내. 설명의 해시태그 줄 바로 위에 인스타 줄을 넣는다: 한국어 `📸 인스타그램: instagram.com/kevin_lab_kr`, 영어 `📸 Instagram: instagram.com/kevins_data_lab`.
+5. Windsor `youtube_upload_video`: account, video_url(raw 주소), title, description, tags, category_id 27, made_for_kids false, privacy_status private, publish_at. 제목·설명·태그는 spec의 `meta`에서(없으면 만들어서 spec에 넣고 커밋). 제목 100자 이내. 제목은 그 주제의 검색어(topics.md의 `검색어:`, 없으면 사람들이 칠 법한 말)를 맨 앞에 두고 질문형으로 끝낸다(예: "비트코인 반감기 이후 1년, 매번 올랐을까? …"). 설명의 해시태그 줄 바로 위에 인스타 줄을 넣는다: 한국어 `📸 인스타그램: instagram.com/kevin_lab_kr`, 영어 `📸 Instagram: instagram.com/kevins_data_lab`.
 6. 성공하면 media 브랜치를 빈 커밋으로 덮어쓴다(위 고정 값 참고). `uploads.md`에 한 줄(날짜, 회차, 언어, video_id, 공개 예정 시각) 추가. `state.json` 갱신(ko 다음은 en 같은 회차, en 다음은 ko 다음 회차), ko 제작했으면 `topics.md` 체크. main에 커밋·푸시(mp4 제외).
 7. 사용자에게 한국어로 짧게 보고: 회차·주제·판정, 영상 링크(youtube.com/shorts/<id>), 공개 예정 시각, "공개 전에 내리려면 '케빈 EPxx 취소'라고 말해 주세요(유튜브 스튜디오에서 비공개 유지도 가능)".
 
@@ -81,6 +81,7 @@
 - **`research/ideas.md`의 후보를 먼저** 옮기고(옮긴 줄은 `[옮김 날짜]` 표시), 모자라면 새로 만든다.
 - 새 주제 10개를 `topics.md` 맨 아래 "## 보충" 아래에 추가하고 커밋한다. 형식: `- [ ] 질문 — 검증 방법 (데이터 출처, 기간)`.
 - 고르는 기준: ① "많이들 믿는 투자 상식/규칙"을 질문형으로 ② 공개 데이터(FRED, Ken French, Shiller, alternative.me, 거래소 공개 시세 등 — Coin Metrics community는 비상업 라이선스라 제외)로 코드로 직접 계산 가능 — 추가 전에 그 데이터가 실제로 받아지는지 한 번 확인 ③ 이미 다룬 주제·목록에 있는 주제와 겹치지 않기 ④ 코인과 주식·거시를 섞어서 한쪽으로 몰리지 않게 ⑤ 특정 종목 추천처럼 읽히는 주제, 정치·선거 편들기로 읽히는 주제는 제외.
+- ⑥ **검색 수요 먼저** (2026-12-21 사용자 합의): 후보마다 사람들이 실제로 검색창에 치는 말(예: "비트코인 반감기 이후", "적립식 vs 거치식", "S&P500 지금 사도 될까")로 바꿔 보고, WebSearch로 그 말이 기사·커뮤니티·질문 글에 실제로 많이 나오는지 한 번 확인한다. 검색되는 말이 분명한 주제를 먼저 넣고, 계절·뉴스성 주제보다 오래 찾아질 주제를 우선한다. topics.md 줄 끝에 `검색어: <말>`을 붙인다. 단, 검색 수요 때문에 ①~⑤를 어기지 않는다(특히 종목 추천처럼 읽히는 인기 검색어는 제외).
 - `uploads.md`에 조회수 기록이 쌓이면, 반응이 좋았던 주제와 비슷한 쪽을 먼저 넣는다.
 - 그날 사용자 보고에 "새 주제 N개 추가: …(제목만)"을 붙이고, 빼고 싶으면 운영 방에서 말해 달라고 안내한다.
 
