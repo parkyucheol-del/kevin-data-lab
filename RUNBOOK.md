@@ -28,6 +28,7 @@
    d. 대본 규칙: 첫 장면은 질문형 훅. 한 장면 = 한 메시지. 숫자는 대본(vo)에서 한글로 읽기 쉽게("이백일", "삼십사 퍼센트"). 판정은 통과/실패/조건부 중 하나, 단점·한계를 반드시 한 장면 이상. 종목 추천·목표가·확신 표현 금지, "규칙상 매수/매도 신호"까지만. conclusion의 disclaimer에 "투자 권유가 아닙니다…"와 데이터 출처·기간.
    e. 각 장면 `vo`를 케빈 목소리로 생성 → `creative_get_generations`의 `preview_url`을 curl로 받아 `episodes/epNN/vo_ko/<id>.mp3`, `vo_en/<id>.mp3`. 엔딩(end)은 `assets/end_ko.mp3`·`end_en.mp3` 자동 사용.
    f. `python3 engine/kdl.py stills ...json`으로 장면 사진을 만들어 **직접 열어서 확인**(글자 넘침·겹침·숫자 오타). 고칠 게 있으면 spec 수정 후 다시.
+2-1. **spec은 있는데 목소리가 없으면**(다른 도구·사람이 미리 쓴 `ko.json`/`en.json`, `vo_ko/`·`vo_en/` 없음): 새로 쓰지 말고 점검 후 이어서 만든다. ① spec의 숫자를 `research/<slug>/result.md`(또는 data.md)와 대조해 없는 숫자·틀린 숫자·확신 표현을 고친다 ② 위 d의 대본 규칙(판정 기준, 단점 장면, disclaimer, meta의 인스타 줄)을 지켰는지 확인 ③ e(ko·en 둘 다 목소리 생성)와 f(장면 사진 확인)를 한다. 고친 점은 보고에 한 줄로 적는다.
 3. 오늘 언어로 렌더: `python3 engine/kdl.py render episodes/epNN/<lang>.json` → `episodes/epNN/<lang>.mp4`(커밋하지 않음, .gitignore). 길이 60~100초, 세로 1080×1920인지 ffprobe로 확인.
 4. mp4를 `media` 브랜치에 올림:
    `git checkout --orphan media && git rm -rf --cached . -q && git add -f episodes/epNN/<lang>.mp4 && git commit -m media && git push -f origin media`
