@@ -55,7 +55,7 @@
 2. 그 줄에 `취소`가 적혀 있거나 사용자가 그 회차를 취소했으면 올리지 않는다.
 3. `state.json`의 `ig_last_<lang>`(예: `ig_last_ko`)이 오늘 회차(`EPxx`)면 이미 올린 것 → 끝낸다. 언어별 하루 1번만 시도.
 4. `python3 engine/kdl.py render episodes/epNN/<lang>.json`으로 다시 렌더(vo 파일은 저장소에 있음, 새로 만들지 않음) → media 브랜치에 올려 raw 주소를 만든다(RUNBOOK 순서 4와 같은 방법).
-5. Windsor `instagram_create_video_post`: account = 그 언어 계정, video_url = raw 주소, caption = spec `meta.description`에서 인스타 줄(📸…)을 빼고 끝에 "🎬 유튜브: youtube.com/shorts/<video_id>"(영어 "🎬 YouTube: …") 추가, 2200자 이내, 해시태그 유지. share_to_feed true, is_ai_generated true(목소리·그래픽 AI 생성).
+5. Windsor `instagram_create_video_post`: account = 그 언어 계정, video_url = raw 주소, caption = spec `meta.description`에서 인스타 줄(📸…)을 빼고 해시태그 줄 위에 "🎬 유튜브: youtube.com/shorts/<video_id>\n🎥 긴 영상(롱폼)은 유튜브 '케빈의 투자검증소'(@Kevin_lab_kr)에서"(영어 "🎬 YouTube: …\n🎥 Long-form deep dives on YouTube: @kevinsdatalab") 추가, 2200자 이내, 해시태그 유지. share_to_feed true, is_ai_generated true(목소리·그래픽 AI 생성).
 6. 성공하면 media 브랜치 비우기, `state.json`에 `ig_last_<lang>: "EPxx"`, `uploads.md`의 그 줄 끝에 ` · IG 릴스 <media id>` 추가, 커밋·푸시. 사용자에게 짧게 알림(회차, 언어, 릴스 올림).
 7. 실패하면 우회하지 말고 이유를 알린다.
 
