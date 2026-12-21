@@ -16,6 +16,7 @@
 · 종목 추천·목표가는 하지 않습니다
 
 🎬 격일 저녁 8시, 1분 검증 쇼츠
+📸 인스타그램 @kevin_lab_kr — 같은 검증을 릴스로
 
 ⚠️ 이 채널의 모든 콘텐츠는 정보 제공용이며 투자 권유가 아닙니다.
 과거 결과는 미래 수익을 보장하지 않습니다. 투자 판단과 책임은 본인에게 있습니다.
@@ -42,6 +43,7 @@ and gives a clear verdict: ✓ PASSED / ✗ FAILED / △ IT DEPENDS.
 · No stock picks, no price targets
 
 🎬 A new 1-minute test every 2 days
+📸 Instagram @kevins_data_lab — the same tests as Reels
 
 ⚠️ For information and education only — not investment advice.
 Past results do not guarantee future returns. You are responsible for your own decisions.

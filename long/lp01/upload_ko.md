@@ -28,6 +28,7 @@
 📊 데이터: Ken French Data Library — 미국 주식시장 전체(배당 포함) 일별·월별 1926.7~2026.10. S&P500과 거의 같이 움직이는 지수입니다. 세금·수수료 미반영.
 🔁 계산 코드 공개: github.com/parkyucheol-del/kevin-data-lab (research/santa-rally, january-barometer, sell-in-may)
 ⚠️ 투자 권유가 아닙니다. 과거 결과는 미래를 보장하지 않습니다.
+📸 인스타그램: instagram.com/kevin_lab_kr
 
 #산타랠리 #1월효과 #셀인메이 #미국주식 #투자 #데이터분석 #케빈의투자검증소
 

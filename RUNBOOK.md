@@ -32,7 +32,7 @@
 4. mp4를 `media` 브랜치에 올림:
    `git checkout --orphan media && git rm -rf --cached . -q && git add -f episodes/epNN/<lang>.mp4 && git commit -m media && git push -f origin media`
    (끝나면 `git checkout -f main`)
-5. Windsor `youtube_upload_video`: account, video_url(raw 주소), title, description, tags, category_id 27, made_for_kids false, privacy_status private, publish_at. 제목·설명·태그는 spec의 `meta`에서(없으면 만들어서 spec에 넣고 커밋). 제목 100자 이내.
+5. Windsor `youtube_upload_video`: account, video_url(raw 주소), title, description, tags, category_id 27, made_for_kids false, privacy_status private, publish_at. 제목·설명·태그는 spec의 `meta`에서(없으면 만들어서 spec에 넣고 커밋). 제목 100자 이내. 설명의 해시태그 줄 바로 위에 인스타 줄을 넣는다: 한국어 `📸 인스타그램: instagram.com/kevin_lab_kr`, 영어 `📸 Instagram: instagram.com/kevins_data_lab`.
 6. 성공하면 media 브랜치를 빈 커밋으로 덮어쓴다(위 고정 값 참고). `uploads.md`에 한 줄(날짜, 회차, 언어, video_id, 공개 예정 시각) 추가. `state.json` 갱신(ko 다음은 en 같은 회차, en 다음은 ko 다음 회차), ko 제작했으면 `topics.md` 체크. main에 커밋·푸시(mp4 제외).
 7. 사용자에게 한국어로 짧게 보고: 회차·주제·판정, 영상 링크(youtube.com/shorts/<id>), 공개 예정 시각, "공개 전에 내리려면 '케빈 EPxx 취소'라고 말해 주세요(유튜브 스튜디오에서 비공개 유지도 가능)".
 
@@ -48,14 +48,15 @@
 - 질문을 바꾸거나 기간을 나눠도 **전체 기간 결과는 화면에 같이 보여 준다**(예: 산타 랠리 "100년 78%" 장면). 결과를 보고 유리한 질문·기간만 고르지 않는다.
 - 판정이 "이 비중·이 자산을 사라"로 들릴 수 있는 회차(자산 섞기 등)는 통과 대신 조건부로 두고 비중 추천을 하지 않는다.
 
-## 인스타그램 릴스 (별도 예약 작업, 매일 20:05 KST)
-한국어 쇼츠가 20:00에 유튜브에 공개되는 날, 같은 영상을 인스타그램 kevin_lab_kr(Windsor instagram 계정 `17841441766193203`)에 릴스로 올린다. 인스타는 예약이 안 되고 올리는 즉시 공개된다(사용자 승인: 2026-12-21, "유튜브와 같이 올리기").
-1. `uploads.md`에 **오늘 날짜(KST)·ko** 줄이 없으면 아무것도 하지 않고 끝낸다(알림도 보내지 않음). 영어 날도 마찬가지.
+## 인스타그램 릴스 (별도 예약 작업 "케빈 인스타 릴스 자동 게시", 매일 20:05·23:05 KST)
+유튜브 쇼츠가 공개되는 날, 같은 영상을 같은 언어의 인스타그램 계정에 릴스로 올린다. 인스타는 예약이 안 되고 올리는 즉시 공개된다(사용자 승인: 2026-12-21, "유튜브와 같이 올리기").
+- 계정: 한국어 kevin_lab_kr = Windsor instagram `17841441766193203` (20:05 실행), 영어 kevins_data_lab = `17841480889936065` (23:05 실행).
+1. 실행 시각으로 언어를 정한다(20시대 = ko, 23시대 = en). `uploads.md`에 **오늘 날짜(KST)·그 언어** 줄이 없으면 아무것도 하지 않고 끝낸다(알림도 보내지 않음).
 2. 그 줄에 `취소`가 적혀 있거나 사용자가 그 회차를 취소했으면 올리지 않는다.
-3. `state.json`의 `ig_last`가 오늘 회차(`EPxx`)면 이미 올린 것 → 끝낸다. 하루 1번만 시도.
-4. `python3 engine/kdl.py render episodes/epNN/ko.json`으로 다시 렌더(vo 파일은 저장소에 있음, 새로 만들지 않음) → media 브랜치에 올려 raw 주소를 만든다(RUNBOOK 순서 4와 같은 방법).
-5. Windsor `instagram_create_video_post`: account `17841441766193203`, video_url = raw 주소, caption = spec `meta.description`(2200자 이내로, 해시태그 유지) 끝에 "🎬 유튜브: youtube.com/shorts/<video_id>", share_to_feed true. `is_ai_generated` true(목소리·그래픽 AI 생성).
-6. 성공하면 media 브랜치 비우기, `state.json`에 `ig_last: "EPxx"`, `uploads.md`의 그 줄 끝에 ` · IG 릴스 <media id>` 추가, 커밋·푸시. 사용자에게 짧게 알림(회차, 릴스 올림).
+3. `state.json`의 `ig_last_<lang>`(예: `ig_last_ko`)이 오늘 회차(`EPxx`)면 이미 올린 것 → 끝낸다. 언어별 하루 1번만 시도.
+4. `python3 engine/kdl.py render episodes/epNN/<lang>.json`으로 다시 렌더(vo 파일은 저장소에 있음, 새로 만들지 않음) → media 브랜치에 올려 raw 주소를 만든다(RUNBOOK 순서 4와 같은 방법).
+5. Windsor `instagram_create_video_post`: account = 그 언어 계정, video_url = raw 주소, caption = spec `meta.description`에서 인스타 줄(📸…)을 빼고 끝에 "🎬 유튜브: youtube.com/shorts/<video_id>"(영어 "🎬 YouTube: …") 추가, 2200자 이내, 해시태그 유지. share_to_feed true, is_ai_generated true(목소리·그래픽 AI 생성).
+6. 성공하면 media 브랜치 비우기, `state.json`에 `ig_last_<lang>: "EPxx"`, `uploads.md`의 그 줄 끝에 ` · IG 릴스 <media id>` 추가, 커밋·푸시. 사용자에게 짧게 알림(회차, 언어, 릴스 올림).
 7. 실패하면 우회하지 말고 이유를 알린다.
 
 ## 영상 보관함 갱신 (업로드 성공한 날마다, 필수)

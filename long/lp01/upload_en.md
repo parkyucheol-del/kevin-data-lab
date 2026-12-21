@@ -28,6 +28,7 @@ Not gut feel. Data. — Kevin's Data Lab
 📊 Data: Ken French Data Library — US total stock market (dividends included), daily & monthly, Jul 1926 – Oct 2026. Moves almost exactly like the S&P 500. No taxes or fees.
 🔁 Code: github.com/parkyucheol-del/kevin-data-lab (research/santa-rally, january-barometer, sell-in-may)
 ⚠️ Not investment advice. Past results do not guarantee future returns.
+📸 Instagram: instagram.com/kevins_data_lab
 
 #santarally #januaryeffect #sellinmay #stockmarket #investing #backtest
 
