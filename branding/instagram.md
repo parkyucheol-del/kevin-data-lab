@@ -25,7 +25,7 @@ Popular investing rules, tested on real data
 ✓ PASSED ✗ FAILED △ IT DEPENDS · no stock picks
 New test every 2 days ▶ YouTube 👇
 ```
-- Link: `https://www.youtube.com/channel/UCC_C3mxYfI2cQfxyshvhWNw` (핸들을 만들면 그 주소로 교체)
+- Link: `https://www.youtube.com/@kevinsdatalab`
 - Category: Education
 - Highlight covers: `ig_cover_en_pass.png`, `ig_cover_en_fail.png`, `ig_cover_en_long.png`
 
