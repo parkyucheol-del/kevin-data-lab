@@ -1,5 +1,53 @@
 [
  {
+  "id": "IG",
+  "t": "인스타그램 프로필 세트",
+  "dir": "IG_프로필",
+  "d": "kevin_lab_kr · kevins_data_lab",
+  "items": [
+   {
+    "k": "i",
+    "f": "IG_profile.png",
+    "n": "프로필 사진 (두 계정 공용)"
+   },
+   {
+    "k": "i",
+    "f": "IG_cover_ko_pass.png",
+    "n": "하이라이트: 통과"
+   },
+   {
+    "k": "i",
+    "f": "IG_cover_ko_fail.png",
+    "n": "하이라이트: 실패"
+   },
+   {
+    "k": "i",
+    "f": "IG_cover_ko_long.png",
+    "n": "하이라이트: 롱폼"
+   },
+   {
+    "k": "i",
+    "f": "IG_cover_en_pass.png",
+    "n": "Highlight: PASSED"
+   },
+   {
+    "k": "i",
+    "f": "IG_cover_en_fail.png",
+    "n": "Highlight: FAILED"
+   },
+   {
+    "k": "i",
+    "f": "IG_cover_en_long.png",
+    "n": "Highlight: LONG"
+   },
+   {
+    "k": "d",
+    "f": "IG_setup.md",
+    "n": "프로필 세팅 정리 (이름·소개·링크)"
+   }
+  ]
+ },
+ {
   "id": "LP01",
   "t": "LP01 · 연말연시 속설 총정리 (롱폼)",
   "dir": "LP01_연말연시 속설 총정리",
