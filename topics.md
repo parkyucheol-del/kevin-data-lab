@@ -9,7 +9,7 @@
 - [x] EP2 비트코인 200일 평균 규칙 (통과) research: btc-200d-rule
 
 ## 1단계: 연말연시·대중 주제 (EP3~6)
-- [ ] EP3 산타 랠리 진짜 있나? 12월 마지막 5거래일+1월 첫 2거래일 S&P — 12/22 ko 공개, 실제 기간(12/24~1/5) 직전 research: santa-rally
+- [x] EP3 산타 랠리, 요즘도 통할까? (실패) — 원래 질문: 산타 랠리 진짜 있나? 12월 마지막 5거래일+1월 첫 2거래일 S&P — 12/22 ko 공개, 실제 기간(12/24~1/5) 직전 research: santa-rally
 - [ ] EP4 1월이 오르면 그 해도 오른다? (1월 효과) — 산타 랠리와 "연말연시 검증 시리즈"로 연결 research: january-barometer
 - [ ] EP5 적립식(매달 같은 금액) vs 한 번에 몰빵 — S&P·비트코인 각각
 - [ ] EP6 극단적 공포(공포탐욕지수 ≤ 20)에서 비트코인을 사면? 30/90/180일 뒤 (alternative.me fear & greed, 2018~) research: btc-fear-greed
