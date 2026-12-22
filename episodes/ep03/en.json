@@ -1,0 +1,247 @@
+{
+ "lang": "en",
+ "ep": 3,
+ "topic": "santa-rally",
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "Stocks always rise at year-end?"
+    },
+    {
+     "t": "Does the Santa Rally still work?",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 100,
+    "suffix": " years of data",
+    "color": "blue",
+    "size": 130
+   },
+   "captions": [
+    "Last 5 trading days of Dec + first 2 of Jan",
+    "Total US stock market · 1926–2025"
+   ],
+   "vo": "The Santa Claus rally. The idea is that stocks rise over the last five trading days of December and the first two of January. Does it still work today? I checked a hundred years of US stock data."
+  },
+  {
+   "id": "s2",
+   "type": "dots",
+   "title": "Up in 78 of 100 years",
+   "sub": "7-day Santa window · 1926–2025",
+   "red": 22,
+   "result": "78 times positive",
+   "result_color": "green",
+   "detail": "Any random 7 days: only 59% positive",
+   "vo": "Over the full hundred years, the Santa window was positive seventy-eight times out of a hundred. Any random seven-day stretch was positive only fifty-nine percent of the time. So back then, it was real."
+  },
+  {
+   "id": "s3",
+   "type": "bars",
+   "title": "But split it by era",
+   "sub": "Average 7-day Santa return",
+   "bars": [
+    {
+     "label": "1926\n–1969",
+     "value": 1.73,
+     "color": "green",
+     "display": "+1.73%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 2
+    },
+    {
+     "label": "1970\n–1999",
+     "value": 1.8,
+     "color": "green",
+     "display": "+1.80%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 2
+    },
+    {
+     "label": "2000\n–2025",
+     "value": 0.87,
+     "color": "yellow",
+     "display": "+0.87%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 2
+    },
+    {
+     "label": "2010\n–2025",
+     "value": 0.3,
+     "color": "red",
+     "display": "+0.30%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 2
+    }
+   ],
+   "result": "It keeps shrinking",
+   "result_color": "red",
+   "detail": "Since 2010: below any random 7 days (+0.41%)",
+   "vo": "But split it by era and the story changes. The average gain fell from about one point seven percent to just zero point three percent since twenty ten. That's lower than a random seven-day stretch, at zero point four."
+  },
+  {
+   "id": "s4",
+   "type": "bars",
+   "title": "The last 3 Santa windows",
+   "sub": "Late 2023 – early 2026",
+   "bars": [
+    {
+     "label": "2023→24",
+     "value": 1.16,
+     "color": "red",
+     "display": "-1.16%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 2
+    },
+    {
+     "label": "2024→25",
+     "value": 0.29,
+     "color": "red",
+     "display": "-0.29%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 2
+    },
+    {
+     "label": "2025→26",
+     "value": 0.01,
+     "color": "muted",
+     "display": "+0.01%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 2
+    }
+   ],
+   "result": "Santa skipped 3 years",
+   "result_color": "red",
+   "detail": "Two losses, one basically flat",
+   "vo": "The last three years were even worse. Minus one point two percent, minus zero point three, and then basically flat. Santa hasn't really shown up in three years."
+  },
+  {
+   "id": "s5",
+   "type": "bars",
+   "title": "No Santa = bad next year?",
+   "sub": "Average return the following year · 1926–2025",
+   "bars": [
+    {
+     "label": "No Santa\nyears",
+     "value": 11.7,
+     "color": "orange",
+     "display": "+11.7%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Santa\nyears",
+     "value": 12.2,
+     "color": "green",
+     "display": "+12.2%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "Almost no difference",
+   "result_color": "yellow",
+   "detail": "22 years vs 76 years",
+   "vo": "There's also a saying that if Santa fails to call, a bad year follows. The year after a missed Santa averaged eleven point seven percent. After a Santa rally, twelve point two. Almost no difference."
+  },
+  {
+   "id": "s6",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "The downside"
+    },
+    {
+     "t": "Only playing 7 days?",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 4.4,
+    "suffix": "x",
+    "decimals": 1,
+    "color": "orange"
+   },
+   "captions": [
+    "Only the Santa 7 days, every year for 100 years: 4.4x",
+    "Just holding the whole time: about 16,000x",
+    "Trading in and out adds fees and taxes"
+   ],
+   "vo": "Here's the catch. Investing only in those seven days every year for a century turned into four point four times your money. Just holding the whole time? About sixteen thousand times. And jumping in and out adds fees and taxes."
+  },
+  {
+   "id": "stamp",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "Betting on the Santa Rally",
+   "reason": "Positive 78% over 100 yrs · worse than random 7 days since 2010",
+   "vo": "The verdict... failed."
+  },
+  {
+   "id": "s7",
+   "type": "conclusion",
+   "kicker": "BOTTOM LINE",
+   "lines": [
+    {
+     "t": "It used to be real"
+    },
+    {
+     "t": "Lately it's mostly gone",
+     "color": "yellow",
+     "size": 84
+    }
+   ],
+   "box": {
+    "title": "This year's Santa window",
+    "lines": [
+     {
+      "t": "Dec 24 – Jan 5 (7 trading days)",
+      "size": 46
+     },
+     {
+      "t": "22 of 100 were negative",
+      "color": "red",
+      "size": 54
+     }
+    ]
+   },
+   "cta": [
+    {
+     "t": "Testing market myths with data"
+    },
+    {
+     "t": "Subscribe for the next test",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not financial advice. Past results don't guarantee future returns.",
+    "Data: total US stock market (Ken French), 1926–Jan 2026 · dividends incl. · no costs"
+   ],
+   "vo": "Bottom line. The Santa rally used to be real, but lately it's mostly gone. And remember, twenty-two out of a hundred were negative."
+  }
+ ],
+ "meta": {
+  "title": "Santa Claus rally: does it still work? I tested 100 years of US stock data",
+  "description": "\"Stocks rise at year-end\" — does the Santa Claus rally still work?\nLast 5 trading days of December + first 2 of January, tested on 100 years (1926–2025) of US stock market data.\n\n✔ Positive in 78 of 100 years (random 7 days: 59%)\n✔ But the average gain: 1926–69 +1.73% → 2010–25 +0.30% (below random 7 days, +0.41%)\n✔ Last 3 windows: -1.16%, -0.29%, +0.01%\n✔ \"No Santa = bad year\"? Next-year average +11.7% vs +12.2%, almost no difference\n✔ Only the 7 days every year: 4.4x vs just holding: about 16,000x\n\nVerdict: ✗ FAILED (it used to be real, lately it's mostly gone)\nNot gut feel. Data. — Kevin's Data Lab\n\n📊 Data: total US stock market (Ken French daily market returns, dividends included), Jul 1926–Oct 2026, fees & taxes excluded\n⚠️ Not financial advice. Past results don't guarantee future returns.\n\n📸 Instagram: instagram.com/kevins_data_lab\n\n#santarally #stockmarket #investing #sp500 #dataanalysis",
+  "tags": [
+   "santa claus rally",
+   "santa rally",
+   "stock market",
+   "year end rally",
+   "investing",
+   "data analysis"
+  ]
+ }
+}
