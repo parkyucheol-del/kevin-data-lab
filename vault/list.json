@@ -89,7 +89,7 @@
   "id": "EP03",
   "t": "EP03 · 산타 랠리, 요즘도 통할까? (쇼츠)",
   "dir": "EP03_산타 랠리",
-  "d": "한국어: 2026-12-22 20:00 공개 · youtube.com/shorts/3uWaJD8q9hc",
+  "d": "한국어: 2026-12-22 20:00 공개 · youtube.com/shorts/3uWaJD8q9hc / 영어: 2026-12-23 23:00 공개 · youtube.com/shorts/7XMT_h8CJfU",
   "items": [
    {
     "k": "v",
@@ -100,6 +100,16 @@
     "k": "d",
     "f": "EP03_upload_ko.md",
     "n": "업로드 정리 (한국어)"
+   },
+   {
+    "k": "v",
+    "f": "EP03_en.mp4",
+    "n": "English video"
+   },
+   {
+    "k": "d",
+    "f": "EP03_upload_en.md",
+    "n": "Upload text (English)"
    }
   ]
  },
