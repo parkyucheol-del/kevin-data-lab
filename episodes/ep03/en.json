@@ -233,7 +233,7 @@
   }
  ],
  "meta": {
-  "title": "Santa Claus rally: does it still work? I tested 100 years of US stock data",
+  "title": "Santa Claus rally: 100 years of US stock data — does it still work?",
   "description": "\"Stocks rise at year-end\" — does the Santa Claus rally still work?\nLast 5 trading days of December + first 2 of January, tested on 100 years (1926–2025) of US stock market data.\n\n✔ Positive in 78 of 100 years (random 7 days: 59%)\n✔ But the average gain: 1926–69 +1.73% → 2010–25 +0.30% (below random 7 days, +0.41%)\n✔ Last 3 windows: -1.16%, -0.29%, +0.01%\n✔ \"No Santa = bad year\"? Next-year average +11.7% vs +12.2%, almost no difference\n✔ Only the 7 days every year: 4.4x vs just holding: about 16,000x\n\nVerdict: ✗ FAILED (it used to be real, lately it's mostly gone)\nNot gut feel. Data. — Kevin's Data Lab\n\n📊 Data: total US stock market (Ken French daily market returns, dividends included), Jul 1926–Oct 2026, fees & taxes excluded\n⚠️ Not financial advice. Past results don't guarantee future returns.\n\n📸 Instagram: instagram.com/kevins_data_lab\n\n#santarally #stockmarket #investing #sp500 #dataanalysis",
   "tags": [
    "santa claus rally",
