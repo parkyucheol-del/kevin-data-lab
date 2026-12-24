@@ -1,0 +1,211 @@
+{
+ "lang": "en",
+ "ep": 4,
+ "topic": "january-barometer",
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "As January goes,"
+    },
+    {
+     "t": "so goes the year?",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 99,
+    "suffix": " years of data",
+    "color": "blue",
+    "size": 150
+   },
+   "captions": [
+    "The January Barometer",
+    "Total US stock market · 1927–2025"
+   ],
+   "vo": "As January goes, so goes the year. You hear it every new year. It's called the January Barometer. Is it true? I tested it on ninety-nine years of US stock data."
+  },
+  {
+   "id": "s2",
+   "type": "bars",
+   "title": "The other 11 months",
+   "sub": "Feb–Dec average return · January excluded",
+   "bars": [
+    {
+     "label": "January\nup",
+     "value": 12.5,
+     "color": "green",
+     "display": "+12.5%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "January\ndown",
+     "value": 6.9,
+     "color": "orange",
+     "display": "+6.9%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "There is a gap",
+   "result_color": "yellow",
+   "detail": "64 years vs 35 years · 1927–2025",
+   "vo": "I left January out and looked only at February to December. After an up January, the rest of the year averaged twelve point five percent. After a down January, six point nine. So there is a gap."
+  },
+  {
+   "id": "s3",
+   "type": "dots",
+   "title": "Down January, still mostly up",
+   "sub": "35 down Januaries → the other 11 months",
+   "red": 31,
+   "result": "69% positive",
+   "result_color": "green",
+   "detail": "24 of 35 years: Feb–Dec still rose",
+   "vo": "But of the thirty-five down Januaries, twenty-four were followed by a positive rest of the year. That's sixty-nine percent."
+  },
+  {
+   "id": "s4",
+   "type": "progress",
+   "title": "Calling the year's direction",
+   "rows": [
+    {
+     "label": "Follow January",
+     "value": 0.69,
+     "color": "yellow",
+     "text": "{p}%",
+     "note": "Right 68 times out of 99"
+    },
+    {
+     "label": "Just say 'up every year'",
+     "value": 0.76,
+     "color": "green",
+     "text": "{p}%",
+     "note": "Right 75 times out of 99"
+    }
+   ],
+   "result": "Watching January did worse",
+   "result_color": "red",
+   "vo": "So if you call the whole year from January's direction, you're right sixty-nine percent of the time. Just saying 'up every year' is right seventy-six percent. Watching January made you worse."
+  },
+  {
+   "id": "s5",
+   "type": "bars",
+   "title": "Sell after a down January?",
+   "sub": "Cash Feb–Dec after a down January · 1927–2025",
+   "bars": [
+    {
+     "label": "Just\nhold",
+     "value": 15989,
+     "color": "green",
+     "display": "~16,000x",
+     "suffix": "x",
+     "decimals": 0
+    },
+    {
+     "label": "Trade the\nJanuary signal",
+     "value": 7019,
+     "color": "red",
+     "display": "~7,000x",
+     "suffix": "x",
+     "decimals": 0
+    }
+   ],
+   "result": "Less than half",
+   "result_color": "red",
+   "detail": "2009: January -8% → rest of year +40%",
+   "vo": "What if you went to cash after every down January? Holding grew about sixteen thousand times. Trading the signal, about seven thousand. You'd have missed years like two thousand nine: January down eight, then up forty percent."
+  },
+  {
+   "id": "s6",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "The limits"
+    },
+    {
+     "t": "One signal a year",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 99,
+    "suffix": " samples",
+    "color": "orange"
+   },
+   "captions": [
+    "Only 99 data points, so luck plays a part",
+    "Since 2000: +11.3% vs +7.8%, the gap varies by era",
+    "Even after an up January, 1 in 5 rests of year fell"
+   ],
+   "vo": "The limits. It's one signal a year, so there are only ninety-nine data points, and the gap changes by era. And even after an up January, one year in five, the rest of the year still fell."
+  },
+  {
+   "id": "stamp",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "Calling the year from January",
+   "reason": "Right 69% · worse than 'up every year' (76%)",
+   "vo": "The verdict... failed."
+  },
+  {
+   "id": "s7",
+   "type": "conclusion",
+   "kicker": "Bottom line",
+   "lines": [
+    {
+     "t": "Good Januaries: a bit better year"
+    },
+    {
+     "t": "Trading on it: a loss",
+     "color": "yellow",
+     "size": 84
+    }
+   ],
+   "box": {
+    "title": "New Year test series",
+    "lines": [
+     {
+      "t": "EP3 Santa rally · FAILED",
+      "size": 48
+     },
+     {
+      "t": "EP4 January Barometer · FAILED",
+      "color": "red",
+      "size": 50
+     }
+    ]
+   },
+   "cta": [
+    {
+     "t": "Testing market myths with data"
+    },
+    {
+     "t": "Subscribe for the next test",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not financial advice. Past results don't guarantee future returns.",
+    "Data: total US stock market (Ken French), monthly 1927–2025 · dividends incl. · no fees"
+   ],
+   "vo": "Bottom line. A good January meant a slightly better year on average, but trading on it would have cost you."
+  }
+ ],
+ "meta": {
+  "title": "January Barometer: if January is up, is the whole year up? 99 years of stock data — true?",
+  "description": "\"As January goes, so goes the year\" — is the January Barometer real?\nTested on 99 years (1927–2025) of monthly US stock market data. January excluded: only February–December returns compared.\n\n✔ Up January (64 years) → rest of year averaged +12.5% / down January (35 years) → +6.9%\n✔ But 24 of 35 down Januaries (69%) were followed by a positive rest of year\n✔ Calling the year from January: right 69% vs just saying \"up every year\": 76%\n✔ Cash Feb–Dec after a down January: ~7,000x vs just holding ~16,000x (2009: January -8% → rest +40%)\n✔ Limits: one signal a year, only 99 data points\n\nVerdict: ✗ FAILED (good Januaries meant slightly better years, but trading on it cost you)\nNew Year test series: EP3 Santa rally → EP4 January Barometer\nNot gut feel. Data. — Kevin's Data Lab\n\n📊 Data: total US stock market (Ken French monthly market returns, dividends included) 1927–2025, cash = US T-bill rate, fees & taxes excluded\n⚠️ Not financial advice. Past results don't guarantee future returns.\n\n📸 Instagram: instagram.com/kevins_data_lab\n\n#januarybarometer #januaryeffect #stockmarket #investing #sp500 #dataanalysis",
+  "tags": [
+   "january barometer",
+   "january effect",
+   "as january goes",
+   "stock market",
+   "investing",
+   "data analysis"
+  ]
+ }
+}
