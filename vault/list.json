@@ -89,7 +89,7 @@
   "id": "EP04",
   "t": "EP04 · 1월 효과, 1월이 오르면 그 해도 오를까? (쇼츠)",
   "dir": "EP04_1월 효과",
-  "d": "한국어: 2026-12-24 20:00 공개 · youtube.com/shorts/vF2a1L9QNJY",
+  "d": "한국어: 2026-12-24 20:00 공개 · youtube.com/shorts/vF2a1L9QNJY / 영어: 2026-12-25 23:00 공개 · youtube.com/shorts/btdMMvKFZHg",
   "items": [
    {
     "k": "v",
@@ -100,6 +100,16 @@
     "k": "d",
     "f": "EP04_upload_ko.md",
     "n": "업로드 정리 (한국어)"
+   },
+   {
+    "k": "v",
+    "f": "EP04_en.mp4",
+    "n": "English video"
+   },
+   {
+    "k": "d",
+    "f": "EP04_upload_en.md",
+    "n": "Upload text (English)"
    }
   ]
  },
