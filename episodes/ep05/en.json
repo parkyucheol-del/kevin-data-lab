@@ -1,0 +1,226 @@
+{
+ "lang": "en",
+ "ep": 5,
+ "topic": "dca-vs-lump",
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "Is DCA better"
+    },
+    {
+     "t": "than lump sum?",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 100,
+    "suffix": " years of data",
+    "color": "blue",
+    "size": 130
+   },
+   "captions": [
+    "Same cash: all at once vs over 12 months",
+    "US stocks 100 years · Bitcoin 10 years"
+   ],
+   "vo": "You have a lump of cash. Put it all in at once, or spread it over twelve months? People say dollar cost averaging is better. I tested it on a hundred years of US stocks and ten years of Bitcoin."
+  },
+  {
+   "id": "s2",
+   "type": "progress",
+   "title": "US stocks: who led after 1 year?",
+   "rows": [
+    {
+     "label": "Lump sum",
+     "value": 0.69,
+     "color": "green",
+     "text": "{p}%",
+     "note": "ahead in 824 of 1,193"
+    },
+    {
+     "label": "12-month DCA",
+     "value": 0.31,
+     "color": "orange",
+     "text": "{p}%",
+     "note": "ahead in 369 of 1,193"
+    }
+   ],
+   "result": "Lump sum won 2 times out of 3",
+   "result_color": "yellow",
+   "vo": "I shifted the start month one month at a time, eleven hundred ninety-three tests. After twelve months, lump sum was ahead sixty-nine percent of the time. DCA, thirty-one percent."
+  },
+  {
+   "id": "s3",
+   "type": "bars",
+   "title": "Average 1-year return",
+   "sub": "Total US stock market · 1926–2026",
+   "bars": [
+    {
+     "label": "Lump\nsum",
+     "value": 12.3,
+     "color": "green",
+     "display": "+12.3%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "12-month\nDCA",
+     "value": 8.1,
+     "color": "orange",
+     "display": "+8.1%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "4.2 points apart",
+   "result_color": "yellow",
+   "detail": "Since 2000: lump sum still won 73%",
+   "vo": "On average, lump sum made twelve point three percent, DCA eight point one. Since two thousand, lump sum still won seventy-three percent of the time. Markets mostly rise, so the money you wait to invest misses out."
+  },
+  {
+   "id": "s4",
+   "type": "progress",
+   "title": "Same for Bitcoin?",
+   "rows": [
+    {
+     "label": "Lump sum",
+     "value": 0.67,
+     "color": "green",
+     "text": "{p}%",
+     "note": "ahead in 84 of 125"
+    },
+    {
+     "label": "12-month DCA",
+     "value": 0.33,
+     "color": "orange",
+     "text": "{p}%",
+     "note": "ahead in 41 of 125"
+    }
+   ],
+   "result": "Bitcoin: lump sum won 2 in 3 too",
+   "result_color": "yellow",
+   "vo": "Same test on Bitcoin since twenty fifteen. Lump sum was ahead sixty-seven percent of the time. Two out of three, again."
+  },
+  {
+   "id": "s5",
+   "type": "bars",
+   "title": "But if you started at the top?",
+   "sub": "Loss after 1 year · Bitcoin, starting Nov 2021",
+   "bars": [
+    {
+     "label": "Lump\nsum",
+     "value": 66.6,
+     "color": "red",
+     "display": "-66.6%",
+     "decimals": 1
+    },
+    {
+     "label": "12-month\nDCA",
+     "value": 35.1,
+     "color": "orange",
+     "display": "-35.1%",
+     "decimals": 1
+    }
+   ],
+   "result": "DCA cut the loss",
+   "result_color": "green",
+   "detail": "US stocks from Jan 2008: -36.7% vs -25.1%",
+   "vo": "Start at a peak, and it flips. Lump sum into Bitcoin in November twenty twenty-one was down sixty-six percent a year later. Spread out, down thirty-five."
+  },
+  {
+   "id": "s6",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "The catch"
+    },
+    {
+     "t": "Only if you have a lump sum",
+     "color": "yellow",
+     "size": 76
+    }
+   ],
+   "big": {
+    "value": 31,
+    "suffix": "% DCA wins",
+    "color": "orange",
+    "size": 150
+   },
+   "captions": [
+    "Investing each paycheck isn't a choice — it's DCA by default",
+    "Bitcoin: only 10 years · overlapping start months",
+    "DCA's job: losing less, not earning more"
+   ],
+   "vo": "The catch. This only applies when you already have the lump sum. Investing from each paycheck is DCA by default. Bitcoin has only ten years of data, and one time in three, DCA did win."
+  },
+  {
+   "id": "stamp",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "'DCA beats lump sum'",
+   "reason": "Lump sum won: US stocks 69% · Bitcoin 67%",
+   "vo": "The verdict... failed."
+  },
+  {
+   "id": "s7",
+   "type": "conclusion",
+   "kicker": "Bottom line",
+   "lines": [
+    {
+     "t": "Lump sum led more often"
+    },
+    {
+     "t": "DCA is crash insurance",
+     "color": "yellow",
+     "size": 84
+    }
+   ],
+   "box": {
+    "title": "Lump sum ahead after 1 year",
+    "lines": [
+     {
+      "t": "US stocks, 100 years · 69%",
+      "size": 50
+     },
+     {
+      "t": "Bitcoin, 10 years · 67%",
+      "color": "yellow",
+      "size": 50
+     }
+    ]
+   },
+   "cta": [
+    {
+     "t": "Testing a money rule every day"
+    },
+    {
+     "t": "Subscribe for the next test",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not financial advice. Past results don't guarantee future returns.",
+    "Data: US stocks (Ken French) 1926–Oct 2026 · Bitcoin (Coinbase) 2015–Nov 2026 · no fees"
+   ],
+   "vo": "Bottom line. With a lump sum, investing it all at once earned more two times out of three. DCA's real value wasn't returns. It was losing less when you bought the top."
+  }
+ ],
+ "meta": {
+  "title": "Dollar cost averaging vs lump sum: which earned more? 100 years of stocks + 10 years of Bitcoin",
+  "description": "\"DCA beats lump sum\" — is it true?\nSame cash invested ① all at once, or ② spread over 12 months (uninvested cash earns T-bill rate). Start month shifted one month at a time, results compared after 1 year.\n\n✔ US stocks (1926–2026, 1,193 tests): lump sum ahead 69% of the time, avg 1-year return +12.3% vs DCA +8.1%\n✔ Since 2000 alone: lump sum still won 73%\n✔ Bitcoin (2015–2026, 125 tests): lump sum won 67%\n✔ But starting at a peak, DCA lost less: Bitcoin from Nov 2021 -66.6% vs -35.1%; US stocks from Jan 2008 -36.7% vs -25.1%\n✔ Limits: only applies when you already have a lump sum (paycheck investing is DCA by default), Bitcoin has only 10 years, overlapping start months\n\nVerdict: ✗ FAILED (lump sum led 2 times in 3; DCA is about losing less in crashes)\nNot gut feel. Data. — Kevin's Data Lab\n\n📊 Data: total US stock market (Ken French monthly market returns, dividends included) Jul 1926–Oct 2026, cash = US T-bill rate / Bitcoin = Coinbase BTC-USD public month-end prices Jul 2015–Nov 2026, cash = 3-month T-bill (FRED TB3MS) / fees & taxes excluded\n⚠️ Not financial advice. Past results don't guarantee future returns.\n\n📸 Instagram: instagram.com/kevins_data_lab\n\n#dollarcostaveraging #lumpsum #dca #investing #stockmarket #bitcoin #dataanalysis",
+  "tags": [
+   "dollar cost averaging vs lump sum",
+   "dollar cost averaging",
+   "lump sum investing",
+   "DCA",
+   "stock market",
+   "bitcoin",
+   "investing",
+   "data analysis"
+  ]
+ }
+}
