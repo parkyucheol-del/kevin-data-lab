@@ -24,11 +24,11 @@
       - `data.md` 맨 위에 `연구소: research/<slug>`를 적고, 보고에 "연구소 데이터 사용"이라고 붙인다.
       연구 결과가 없는 주제는 아래대로 직접 계산한다.
       데이터는 코드로 직접 계산한다(FRED, Ken French, Shiller, 거래소 공개 시세 API 등). **Coin Metrics community 데이터는 CC BY-NC(비상업 전용)라 쓰지 않는다** — 채널이 수익화를 목표로 하므로. Coin Metrics가 서면으로 허가하기 전까지 코인 가격·지표는 거래소 공개 시세(예: Coinbase·Kraken 일봉) 등 출처가 분명한 데이터로 계산하고, data.md와 disclaimer에 출처를 적는다. 계산 코드·결과·출처를 `episodes/epNN/data.md`에 남긴다. 기억으로 숫자를 쓰지 않는다.
-   c. `episodes/ep02/ko.json`·`en.json`을 본보기로 spec을 쓴다(장면 타입: headline, dots, bars, progress, stamp, conclusion — `engine/kdl.py` 맨 위 설명). 6~8장면, 70~95초. 마지막 장면 다음 엔딩은 자동.
-   d. 대본 규칙: 첫 장면은 질문형 훅. 한 장면 = 한 메시지. 숫자는 대본(vo)에서 한글로 읽기 쉽게("이백일", "삼십사 퍼센트"). 판정은 통과/실패/조건부 중 하나, 단점·한계를 반드시 한 장면 이상. 종목 추천·목표가·확신 표현 금지, "규칙상 매수/매도 신호"까지만. conclusion의 disclaimer에 "투자 권유가 아닙니다…"와 데이터 출처·기간.
+   c. `episodes/ep05/en.json`을 본보기로 spec을 쓴다(장면 타입: hook, headline, dots, bars, progress, stamp, conclusion — `engine/kdl.py` 맨 위 설명). 6~8장면, 70~95초. 마지막 장면 다음 엔딩은 자동.
+   d. 대본 규칙: **첫 장면은 반드시 `hook` 타입, 전체는 기승전결 구조(아래 "훅과 구조" 절 필수).** 한 장면 = 한 메시지. 숫자는 대본(vo)에서 한글로 읽기 쉽게("이백일", "삼십사 퍼센트"). 판정은 통과/실패/조건부 중 하나, 단점·한계를 반드시 한 장면 이상. 종목 추천·목표가·확신 표현 금지, "규칙상 매수/매도 신호"까지만. conclusion의 disclaimer에 "투자 권유가 아닙니다…"와 데이터 출처·기간.
    e. 각 장면 `vo`를 케빈 목소리로 생성 → `creative_get_generations`의 `preview_url`을 curl로 받아 `episodes/epNN/vo_ko/<id>.mp3`, `vo_en/<id>.mp3`. 엔딩(end)은 `assets/end_ko.mp3`·`end_en.mp3` 자동 사용.
    f. `python3 engine/kdl.py stills ...json`으로 장면 사진을 만들어 **직접 열어서 확인**(글자 넘침·겹침·숫자 오타). 고칠 게 있으면 spec 수정 후 다시.
-2-1. **spec은 있는데 목소리가 없으면**(다른 도구·사람이 미리 쓴 `ko.json`/`en.json`, `vo_ko/`·`vo_en/` 없음): 새로 쓰지 말고 점검 후 이어서 만든다. ① spec의 숫자를 `research/<slug>/result.md`(또는 data.md)와 대조해 없는 숫자·틀린 숫자·확신 표현을 고친다 ② 위 d의 대본 규칙(판정 기준, 단점 장면, disclaimer, meta의 인스타 줄)을 지켰는지 확인 ③ e(ko·en 둘 다 목소리 생성)와 f(장면 사진 확인)를 한다. 고친 점은 보고에 한 줄로 적는다.
+2-1. **spec은 있는데 목소리가 없으면**(다른 도구·사람이 미리 쓴 `ko.json`/`en.json`, `vo_ko/`·`vo_en/` 없음): 새로 쓰지 말고 점검 후 이어서 만든다. ① spec의 숫자를 `research/<slug>/result.md`(또는 data.md)와 대조해 없는 숫자·틀린 숫자·확신 표현을 고친다 ② 위 d의 대본 규칙(판정 기준, 단점 장면, disclaimer, meta의 인스타 줄)과 "훅과 구조" 절을 지켰는지 확인(첫 장면이 `hook`이 아니면 추가) ③ e(ko·en 둘 다 목소리 생성)와 f(장면 사진 확인)를 한다. 고친 점은 보고에 한 줄로 적는다.
 3. 오늘 언어로 렌더: `python3 engine/kdl.py render episodes/epNN/<lang>.json` → `episodes/epNN/<lang>.mp4`(커밋하지 않음, .gitignore). 길이 60~100초, 세로 1080×1920인지 ffprobe로 확인.
 4. mp4를 `media` 브랜치에 올림:
    `git checkout --orphan media && git rm -rf --cached . -q && git add -f episodes/epNN/<lang>.mp4 && git commit -m media && git push -f origin media`
@@ -36,6 +36,23 @@
 5. Windsor `youtube_upload_video`: account, video_url(raw 주소), title, description, tags, category_id 27, made_for_kids false, privacy_status private, publish_at. 제목·설명·태그는 spec의 `meta`에서(없으면 만들어서 spec에 넣고 커밋). 제목 100자 이내. 제목은 그 주제의 검색어(topics.md의 `검색어:`, 없으면 사람들이 칠 법한 말)를 맨 앞에 두고 질문형으로 끝낸다(예: "비트코인 반감기 이후 1년, 매번 올랐을까? …"). 설명의 해시태그 줄 바로 위에 인스타 줄을 넣는다: 한국어 `📸 인스타그램: instagram.com/kevin_lab_kr`, 영어 `📸 Instagram: instagram.com/kevins_data_lab`.
 6. 성공하면 media 브랜치를 빈 커밋으로 덮어쓴다(위 고정 값 참고). `uploads.md`에 한 줄(날짜, 회차, 언어, video_id, 공개 예정 시각) 추가. `state.json` 갱신(ko 다음은 en 같은 회차, en 다음은 ko 다음 회차), ko 제작했으면 `topics.md` 체크. main에 커밋·푸시(mp4 제외).
 7. 사용자에게 한국어로 짧게 보고: 회차·주제·판정, 영상 링크(youtube.com/shorts/<id>), 공개 예정 시각, "공개 전에 내리려면 '케빈 EPxx 취소'라고 말해 주세요(유튜브 스튜디오에서 비공개 유지도 가능)".
+
+## 훅과 구조 (2026-12-26 사용자 지시: "첫 3초를 항상 가장 강조하고 가장 흥미롭게", 짜임새 있게)
+**첫 3초(훅)가 영상에서 가장 중요하다. 대본을 쓸 때 훅부터 정하고, 가장 공을 들인다.**
+- 첫 장면은 `{"id":"hook","type":"hook","top":..,"big":..,"big_color":..,"sub":..,"ask":..,"ask_at":1.6,"vo":..}`. 첫 프레임부터 글자가 다 보이고 목소리도 바로 시작한다. 원본 목소리 4초 이내(한국어 25자 안팎, 영어 12단어 안팎).
+- 내용은 그 회차에서 **가장 놀라운 결과 하나**: 믿음과 반대되는 숫자, 손실, 뜻밖의 승패. 주제 소개·인사·"검증해 봤습니다"·"100년 데이터"로 시작하지 않는다(그건 둘째 장면).
+- 후보를 3개 이상 써 보고 "모르는 사람이 이 한 줄만 보고 멈출까?"로 고른다. `ask`에는 끝까지 볼 이유(풀리지 않은 궁금증)를 넣는다.
+- 예: "공포에 샀더니, 13% 더 빠졌다" / "'안전한' 투자법, 3번 중 2번 졌다".
+- 훅의 숫자·주장은 data.md에 있는 것만. 영상에서 답하지 않는 낚시, 과장, 결론과 어긋나는 훅은 금지.
+
+**전체 흐름(기승전결)**
+1. 훅(0~3초): 가장 놀라운 결과
+2. 기: 사람들이 믿는 말 + 무엇을 검증했는지 짧게, 뒤에 나올 반전을 예고(원본 목소리 13초 이내)
+3. 승: 증거 1~3장면. 뒤로 갈수록 세게, 앞 장면의 궁금증을 다음 장면이 받게 "그런데", "그럼 ~는?"으로 잇는다
+4. 전: 예상을 뒤집는 반전 1장면(조건이 바뀌면? 고점이면? 요즘은?). 한계 장면은 반전 바로 뒤
+5. 결: 판정 도장 → 훅에서 던진 질문에 답하는 한 문장
+- 같은 말을 되풀이하는 장면은 뺀다. 억지 반전은 만들지 않는다(데이터에 없으면 한계·예외를 '전'으로 쓴다).
+- 장면 사진 확인 때 훅 첫 프레임을 따로 열어 본다: 1초 안에 읽히는지, 글자가 잘리지 않는지.
 
 ## 데이터 출처 메모 (2026-12-20 이 환경에서 실제로 확인)
 - 받아짐: Ken French 일별 시장 수익률 `https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip` (Mkt-RF+RF = 미국 전체 주식시장 일별 수익률, 1926~, 몇 달 늦게 갱신) · Shiller S&P500 월별 `https://datahub.io/core/s-and-p-500/r/data.csv` (1871~) · FRED 금리·거시 시리즈(예: DGS10) · Coinbase `api.exchange.coinbase.com/products/BTC-USD/candles` · Kraken `api.kraken.com/0/public/OHLC`
@@ -57,7 +74,7 @@
 3. `state.json`의 `ig_last_<lang>`(예: `ig_last_ko`)이 오늘 회차(`EPxx`)면 이미 올린 것 → 끝낸다. 언어별 하루 1번만 시도(예외: 아래 5의 체험 릴스 거절 시 일반 릴스 1번).
 4. `python3 engine/kdl.py render episodes/epNN/<lang>.json`으로 다시 렌더(vo 파일은 저장소에 있음, 새로 만들지 않음) → media 브랜치에 올려 raw 주소를 만든다(RUNBOOK 순서 4와 같은 방법).
 5. Windsor `instagram_create_video_post`: account = 그 언어 계정, video_url = raw 주소, caption = spec `meta.description`에서 인스타 줄(📸…)을 빼고 해시태그 줄 위에 "🎬 유튜브: youtube.com/shorts/<video_id>\n🎥 긴 영상(롱폼)은 유튜브 '케빈의 투자검증소'(@Kevin_lab_kr)에서"(영어 "🎬 YouTube: …\n🎥 Long-form deep dives on YouTube: @kevinsdatalab") 추가, 2200자 이내, 해시태그 유지. share_to_feed true, is_ai_generated true(목소리·그래픽 AI 생성).
-   - **커버** (2026-12-23 사용자 합의): `thumb_offset: 6000`(6초). 첫 프레임은 빈 화면이라 격자가 검게 나옴. 올리기 전에 `ffmpeg -ss 6 -i <mp4> -frames:v 1`로 그 프레임을 직접 열어 첫 장면 제목·큰 숫자가 다 나온 상태인지 확인(숫자가 올라가는 중이거나 다음 장면으로 넘어가 있으면 첫 장면 끝 1초 전으로 바꿈).
+   - **커버** (2026-12-23 사용자 합의): 첫 장면이 `hook`이면 `thumb_offset: 2500`(2.5초, 훅 글자가 다 나온 상태; 2026-12-26 변경). `hook`이 없는 옛 회차는 `thumb_offset: 6000`(6초). 올리기 전에 `ffmpeg -ss <초> -i <mp4> -frames:v 1`로 그 프레임을 직접 열어 첫 장면 제목·큰 숫자가 다 나온 상태인지 확인(숫자가 올라가는 중이거나 다음 장면으로 넘어가 있으면 첫 장면 끝 1초 전으로 바꿈).
    - **체험용 릴스**(앱 이름: 파일럿 릴스) (2026-12-23 사용자 합의, 두 계정 모두): **팔로워 200명 이상일 때만**. 올리기 전에 Windsor get_data(instagram, 그 계정, fields followers_count)로 확인해 200 미만이면 trial_params 없이 일반 릴스로 올린다(앱 화면에 '파일럿 릴스: 팔로워 200명에 도달하면 사용 가능'으로 확인됨). 200 이상이면 `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}` — 팔로워가 아닌 사람에게 먼저 보여 주고 반응이 좋으면 팔로워에게 자동 공유. 팔로워 0인 새 계정이라 일반 릴스 노출이 0이었음(kevin_lab_kr 3편 모두 조회 0, 계정 상태·도달 제한은 정상).
    - 체험용 릴스가 **게시 전에 거절되면**(계정 조건 미달·체험 릴스 한도 등 오류) 그때만 trial_params를 빼고 일반 릴스로 1번 더 올리고, 보고에 "체험 릴스 거절: <이유>, 일반 릴스로 올림"을 적는다. 게시가 됐는지 불확실한 오류면 다시 올리지 말고 Windsor get_data(instagram, media_id·date)로 먼저 확인.
 6. 성공하면 media 브랜치 비우기, `state.json`에 `ig_last_<lang>: "EPxx"`, `uploads.md`의 그 줄 끝에 ` · IG 릴스 <media id>`(체험용이면 ` · IG 체험릴스 <media id>`) 추가, 커밋·푸시. 사용자에게 짧게 알림(회차, 언어, 릴스 올림).

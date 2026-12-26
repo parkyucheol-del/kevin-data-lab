@@ -4,6 +4,17 @@
  "topic": "dca-vs-lump",
  "scenes": [
   {
+   "id": "hook",
+   "type": "hook",
+   "top": "The “safe” way to invest",
+   "big": "BEATEN",
+   "big_color": "red",
+   "sub": "2 out of 3 times",
+   "ask": "But one time, it saves you",
+   "ask_at": 1.6,
+   "vo": "The safe way to invest got beaten, two times out of three."
+  },
+  {
    "id": "s1",
    "type": "headline",
    "lines": [
@@ -25,7 +36,7 @@
     "Same cash: all at once vs over 12 months",
     "US stocks 100 years · Bitcoin 10 years"
    ],
-   "vo": "You have a lump of cash. Put it all in at once, or spread it over twelve months? People say dollar cost averaging is better. I tested it on a hundred years of US stocks and ten years of Bitcoin."
+   "vo": "It's called dollar cost averaging. Instead of going all in, you spread your cash over twelve months. I tested it on a hundred years of US stocks. And there's one moment where it really saves you. We'll get there."
   },
   {
    "id": "s2",

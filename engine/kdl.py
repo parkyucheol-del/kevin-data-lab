@@ -105,6 +105,21 @@ def s_headline(c, t, spec, sc):
             rrect(c, x, yy, w, 76, 38); c.set_source_rgba(*C["dim"], a); c.fill(); text(c, s, x + w / 2, yy + 52, 38, "muted", alpha=a); x += w + 20
 
 
+def s_hook(c, t, spec, sc):
+    """First scene. top, big (str, huge), big_color, sub, ask (pops at ask_at sec). Everything but ask is fully drawn on frame 0."""
+    header(c, spec); kc = col(sc.get("big_color", "red"))
+    z = 1 + 0.10 * (1 - prog(t, 0, 0.35)) + 0.012 * t          # punch-in, then slow push
+    glow = 0.10 + 0.30 * (1 - prog(t, 0, 0.6))
+    g = cairo.RadialGradient(W / 2, 830, 60, W / 2, 830, 760); g.add_color_stop_rgba(0, *kc, glow); g.add_color_stop_rgba(1, *kc, 0)
+    c.set_source(g); c.rectangle(0, 0, W, H); c.fill()
+    c.save(); c.translate(W / 2, 830); c.scale(z, z); c.translate(-W / 2, -830)
+    text(c, sc.get("top"), W / 2, 570, sc.get("top_size", 84), "white", maxw=900)
+    text(c, sc["big"], W / 2, 890, sc.get("size", 330), kc, maxw=900)
+    text(c, sc.get("sub"), W / 2, 1050, sc.get("sub_size", 88), "white", maxw=900)
+    c.restore()
+    pop(c, t, sc.get("ask_at", 1.4), sc.get("ask"), 1270, sc.get("ask_size", 76), "yellow")
+
+
 def s_dots(c, t, spec, sc):
     """title, sub, red (count of 100), result, detail. red dots = bad outcome."""
     header(c, spec); pop(c, t, 0, sc["title"], 470, 70)
@@ -199,13 +214,13 @@ def s_end(c, t, spec, sc):
     text(c, b["sub"], W / 2, 1130, 40, "muted", "normal", alpha=prog(t, .9, .4))
 
 
-SCENES = {"headline": (4.6, s_headline), "dots": (6.6, s_dots), "bars": (6.4, s_bars), "progress": (7.2, s_progress),
+SCENES = {"hook": (None, s_hook), "headline": (4.6, s_headline), "dots": (6.6, s_dots), "bars": (6.4, s_bars), "progress": (7.2, s_progress),
           "stamp": (None, s_stamp), "conclusion": (7.4, s_conclusion), "end": (None, s_end)}
 
 
 def frame(fn, t, dur, spec, sc):
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf); c.set_antialias(cairo.ANTIALIAS_BEST)
-    fn(c, t, spec, sc); k = min(1.0, t / FADE, (dur - t) / FADE)
+    fn(c, t, spec, sc); k = min(1.0, 1.0 if sc["type"] == "hook" else t / FADE, (dur - t) / FADE)
     if k < 1: c.set_source_rgba(*BG, 1 - max(0, k)); c.paint()
     return surf
 
@@ -241,7 +256,8 @@ def render(path):
         wav = os.path.join(tmp, f"t_{sc['id']}.wav")
         run("-i", src, "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
             f"atempo={spec.get('tempo', 1.1 if L == 'ko' else 1.05)}", "-ar", "44100", "-ac", "2", wav)
-        tail = 0.9 if sc["type"] == "end" else TAIL; new = round((LEAD + dur_of(wav) + tail) * FPS) / FPS
+        lead = 0.0 if sc["type"] == "hook" else LEAD  # hook: voice from the first frame
+        tail = {"end": 0.9, "hook": 0.2}.get(sc["type"], TAIL); new = round((lead + dur_of(wav) + tail) * FPS) / FPS
         base, fn = SCENES[sc["type"]]; k = (base / new) if base else 1.0
         if sc["type"] == "stamp": sc["_impact"] = impact = LEAD + (new - LEAD - tail) * 0.62
         mp4 = os.path.join(tmp, f"v_{sc['id']}.mp4"); part = mp4 + ".part.mp4"
@@ -250,13 +266,14 @@ def render(path):
         for f in range(int(round(new * FPS))):
             p.stdin.write(bytes(frame(lambda c, tt, s, x, fn=fn: fn(c, tt * k, s, x), f / FPS, new, spec, sc).get_data()))
         p.stdin.close(); assert p.wait() == 0; os.replace(part, mp4)
-        a = os.path.join(tmp, f"a_{sc['id']}.wav"); run("-i", wav, "-af", f"adelay={int(LEAD * 1000)}:all=1,apad=whole_dur={new}", "-ar", "44100", "-ac", "2", a)
+        a = os.path.join(tmp, f"a_{sc['id']}.wav"); run("-i", wav, "-af", f"adelay={int(lead * 1000)}:all=1,apad=whole_dur={new}", "-ar", "44100", "-ac", "2", a)
         parts.append(mp4); auds.append(a); starts[sc["id"]] = t0; t0 += new; print(sc["id"], round(new, 2), flush=True)
     total = t0
     open(os.path.join(tmp, "v.txt"), "w").write("".join(f"file '{x}'\n" for x in parts))
     open(os.path.join(tmp, "a.txt"), "w").write("".join(f"file '{x}'\n" for x in auds))
     voice = os.path.join(tmp, "voice.wav"); run("-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "a.txt"), "-c:a", "pcm_s16le", voice)
     sfx = [(os.path.join(A, "sfx", "whoosh.mp3"), starts[s["id"]] - .25, -6) for s in scenes[1:]]
+    if scenes[0]["type"] == "hook": sfx.append((os.path.join(A, "sfx", "stamp.mp3"), 0, 2))
     stamp = next((s for s in scenes if s["type"] == "stamp"), None)
     if stamp: sfx.append((os.path.join(A, "sfx", "stamp.mp3"), starts[stamp["id"]] + stamp["_impact"] - .05, 8))
     sfx.append((os.path.join(A, "sfx", "logo.mp3"), starts["end"] + .05, 2))
