@@ -54,6 +54,23 @@
 - 같은 말을 되풀이하는 장면은 뺀다. 억지 반전은 만들지 않는다(데이터에 없으면 한계·예외를 '전'으로 쓴다).
 - 장면 사진 확인 때 훅 첫 프레임을 따로 열어 본다: 1초 안에 읽히는지, 글자가 잘리지 않는지.
 
+## 롱폼 (매주 수요일, 2026-12-27 사용자 합의)
+한국어·영어를 **같은 주제로 한 번에** 만들어, 사용자가 **수요일 하루에 둘 다 직접 업로드**한다. 시간이 안 맞는 주는 목요일로 미룬다(사용자가 결정). 롱폼은 자동 업로드하지 않는다. 별도 예약 작업 "케빈 롱폼 제작"이 월요일 밤에 만들어 전달한다.
+- 권장 공개: 한국어 수 21:00, 영어 수 23:30 KST(쇼츠 20:00·23:00 뒤).
+1. `state.json`의 `next_lp`(예: "LP02")와 아래 "롱폼 주제"의 첫 `[ ]` 줄이 이번 할 일. 그 LP의 파일이 이미 다 있으면 새로 만들지 않고 렌더·전달만 한다.
+2. 주제: 최근 쇼츠·research 결과 3~4개를 하나의 큰 질문으로 묶는다. 목록이 비면 새로 정해 추가한다. 숫자는 `research/<slug>/calc.py`를 다시 돌려 최신으로. **Coin Metrics로만 낸 결과(minus90-coins 등)는 쓰지 않는다.**
+3. `long/lpNN/ko.json`·`en.json`: `long/lp01`을 본보기로, 4~6분, 가로 1920×1080. "훅과 구조" 절을 똑같이 지킨다: 첫 장면 `hook`은 가장 놀라운 결과로 시작(원본 목소리 첫 문장 4초 이내), 각 부는 앞 부의 궁금증을 이어받고, 뒤쪽에 가장 큰 반전, 마지막 `board`에서 훅에 답한다. "판정 기준"과 한계 장면, `thumb`도 필수.
+4. 목소리: 고정 값의 케빈 목소리, 장면당 1번. 만들기 전에 ElevenLabs 남은 크레딧을 확인하고 모자라면 멈추고 알린다. 이미 있는 vo는 다시 만들지 않는다.
+5. `python3 engine/kdl_long.py stills|render|thumb long/lpNN/<lang>.json`. 장면 사진과 썸네일을 직접 열어 확인(첫 프레임, 넘침, 숫자). 단어 시각이 없으면 막대 강조(`hl_words`)는 생략한다.
+6. `upload_ko.md`·`upload_en.md`(lp01 형식: 제목·설명·챕터 시각·태그·설정·관련 동영상으로 연결할 쇼츠). 챕터 시각은 렌더 로그의 장면 길이로 계산한다.
+7. 전달: 영상 2개, 썸네일 2개, 업로드 메모 2개를 SendUserFile로 보내고 보관함에도 넣는다. mp4 빼고 커밋·푸시(먼저 `git pull --rebase`), 주제 `[x]`, `next_lp` 증가. `next_lang`·`next_ep`·`ig_last_*`는 건드리지 않는다.
+8. 사용자가 올렸다고 알려 주면 `uploads.md`에 `LPxx` 줄을 추가한다.
+- 2027-01-20 무렵(4편 뒤) 롱폼 조회와 쇼츠→롱폼 유입을 보고 계속할지, 영어를 격주로 줄일지 사용자와 정한다.
+
+### 롱폼 주제
+- [x] LP01 연말연시 속설 총정리
+- [ ] LP02 비트코인, 도대체 언제 사야 할까? 사람들이 믿는 4가지 방법 검증 — 200일선(btc-200d-rule), 나눠 사기(dca-vs-lump), 공포에 사기(btc-fear-greed), 반감기(btc-halving). 모두 Coinbase 공개 시세
+
 ## 데이터 출처 메모 (2026-12-20 이 환경에서 실제로 확인)
 - 받아짐: Ken French 일별 시장 수익률 `https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip` (Mkt-RF+RF = 미국 전체 주식시장 일별 수익률, 1926~, 몇 달 늦게 갱신) · Shiller S&P500 월별 `https://datahub.io/core/s-and-p-500/r/data.csv` (1871~) · FRED 금리·거시 시리즈(예: DGS10) · Coinbase `api.exchange.coinbase.com/products/BTC-USD/candles` · Kraken `api.kraken.com/0/public/OHLC`
 - 막힘: FRED의 주가지수 시리즈(SP500·NASDAQCOM·DJIA·WILL5000IND, 403) · Stooq · Yahoo Finance(429). 막힌 곳을 다른 방법으로 우회하지 말고 위 출처로 대체한다.

@@ -44,7 +44,7 @@ def header(c, spec, sc):
 # ---------------- scenes ----------------
 def s_hook(c, t, spec, sc):
     """lines:[{t,color,size}], big:{value,prefix,suffix,decimals,color,size}, captions:[str]"""
-    header(c, spec, sc); y = sc.get("y", 330); st = 0
+    header(c, spec, sc); y = sc.get("y", 330); st = 0; ti, t = t, t + 9  # lines and big are fully drawn on frame 0
     for i, ln in enumerate(sc.get("lines", [])):
         pop(c, t, 0.35 * i, ln["t"], W / 2, y, ln.get("size", 84), ln.get("color", "white")); y += ln.get("size", 84) * 1.35
     st = 0.35 * len(sc.get("lines", []))
@@ -55,6 +55,7 @@ def s_hook(c, t, spec, sc):
         st += 0.3; v = b["value"] * prog(t, st, 1.3)
         T(c, b.get("display") if (b.get("display") and prog(t, st, 1.3) > 0.97) else fmt(v, b), W / 2, y + 190, b.get("size", 200), b.get("color", "yellow"), alpha=prog(t, st - 0.1, 0.3))
         y += 270; st += 0.6
+    t = ti; st = 1.2
     for i, cap in enumerate(sc.get("captions", [])):
         T(c, cap, W / 2, y + 40 + i * 64, 46 if i == 0 else 38, "muted", "normal", alpha=prog(t, st + 0.3 * i, 0.4))
     chips = sc.get("chips")
