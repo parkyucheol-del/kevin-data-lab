@@ -89,7 +89,7 @@
   "id": "EP05",
   "t": "EP05 · 적립식 vs 거치식(몰빵), 뭐가 더 벌었을까? (쇼츠)",
   "dir": "EP05_적립식 vs 몰빵",
-  "d": "한국어: 2026-12-26 20:00 공개 · youtube.com/shorts/cBQ_n6nfNe8",
+  "d": "한국어: 2026-12-26 20:00 공개 · youtube.com/shorts/cBQ_n6nfNe8 / 영어: 2026-12-27 23:00 공개 · youtube.com/shorts/VhFg9WuHkUo",
   "items": [
    {
     "k": "v",
@@ -100,6 +100,16 @@
     "k": "d",
     "f": "EP05_upload_ko.md",
     "n": "업로드 정리 (한국어)"
+   },
+   {
+    "k": "v",
+    "f": "EP05_en.mp4",
+    "n": "English video"
+   },
+   {
+    "k": "d",
+    "f": "EP05_upload_en.md",
+    "n": "Upload text (English)"
    }
   ]
  },

@@ -221,7 +221,7 @@
   }
  ],
  "meta": {
-  "title": "Dollar cost averaging vs lump sum: which earned more? 100 years of stocks + 10 years of Bitcoin",
+  "title": "Dollar cost averaging vs lump sum: 100 years of stocks + 10 years of Bitcoin, which earned more?",
   "description": "\"DCA beats lump sum\" — is it true?\nSame cash invested ① all at once, or ② spread over 12 months (uninvested cash earns T-bill rate). Start month shifted one month at a time, results compared after 1 year.\n\n✔ US stocks (1926–2026, 1,193 tests): lump sum ahead 69% of the time, avg 1-year return +12.3% vs DCA +8.1%\n✔ Since 2000 alone: lump sum still won 73%\n✔ Bitcoin (2015–2026, 125 tests): lump sum won 67%\n✔ But starting at a peak, DCA lost less: Bitcoin from Nov 2021 -66.6% vs -35.1%; US stocks from Jan 2008 -36.7% vs -25.1%\n✔ Limits: only applies when you already have a lump sum (paycheck investing is DCA by default), Bitcoin has only 10 years, overlapping start months\n\nVerdict: ✗ FAILED (lump sum led 2 times in 3; DCA is about losing less in crashes)\nNot gut feel. Data. — Kevin's Data Lab\n\n📊 Data: total US stock market (Ken French monthly market returns, dividends included) Jul 1926–Oct 2026, cash = US T-bill rate / Bitcoin = Coinbase BTC-USD public month-end prices Jul 2015–Nov 2026, cash = 3-month T-bill (FRED TB3MS) / fees & taxes excluded\n⚠️ Not financial advice. Past results don't guarantee future returns.\n\n📸 Instagram: instagram.com/kevins_data_lab\n\n#dollarcostaveraging #lumpsum #dca #investing #stockmarket #bitcoin #dataanalysis",
   "tags": [
    "dollar cost averaging vs lump sum",
