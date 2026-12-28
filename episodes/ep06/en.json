@@ -1,0 +1,331 @@
+{
+ "style": "note",
+ "lang": "en",
+ "ep": 6,
+ "topic": "btc-fear-greed",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "top": "Bought Bitcoin in extreme fear",
+   "big": "-13%",
+   "big_color": "red",
+   "sub": "and it kept falling",
+   "ask": "So did it pay off a year later?",
+   "ask_at": 1.6,
+   "vo": "Buying Bitcoin in extreme fear? It usually fell another thirteen percent.",
+   "marks": [
+    {
+     "type": "note",
+     "t": "not the bottom?",
+     "target": "sub",
+     "dx": 230,
+     "dy": 120,
+     "rot": -6,
+     "at_word": "fell"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "Be greedy when others are fearful?"
+    },
+    {
+     "t": "Fear & Greed Index ≤ 20",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 467,
+    "suffix": " days tested",
+    "color": "blue",
+    "size": 140
+   },
+   "captions": [
+    "Bitcoin 2018–2026 · bought that day",
+    "Today (Dec 28): index 13 = extreme fear"
+   ],
+   "vo": "Be greedy when others are fearful. So what if you bought Bitcoin every day the Fear and Greed Index was twenty or lower? I checked four hundred sixty-seven days since twenty eighteen. And today, the index is thirteen. Extreme fear.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "bignum",
+     "word": "467",
+     "at_word": "four hundred"
+    },
+    {
+     "type": "note",
+     "t": "that's right now",
+     "target": "caption1",
+     "dx": 220,
+     "dy": 120,
+     "rot": -4,
+     "color": "blue",
+     "at_word": "today"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "bars",
+   "title": "Lowest point within 3 months",
+   "sub": "median · Bitcoin 2018–2026",
+   "bars": [
+    {
+     "label": "Extreme fear",
+     "value": 13.0,
+     "color": "red",
+     "display": "-13.0%"
+    },
+    {
+     "label": "Any day",
+     "value": 13.8,
+     "color": "orange",
+     "display": "-13.8%"
+    }
+   ],
+   "result": "Fear wasn't a bottom signal",
+   "result_color": "yellow",
+   "detail": "about the same dip as buying any day",
+   "vo": "First, after buying in extreme fear, it usually dropped another thirteen percent within three months. But buying on any random day? Thirteen point eight. Fear didn't mark the bottom.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "another thirteen"
+    },
+    {
+     "type": "note",
+     "t": "basically the same",
+     "rot": -3,
+     "color": "blue",
+     "at_word": "point eight",
+     "x": 560,
+     "y": 1650,
+     "size": 84,
+     "maxw": 900
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "bars",
+   "title": "So, one year later?",
+   "sub": "median 1-year return · Bitcoin 2018–2026",
+   "bars": [
+    {
+     "label": "Extreme fear\n(index ≤20)",
+     "value": 33.1,
+     "color": "red",
+     "display": "+33.1%"
+    },
+    {
+     "label": "Any day\n(all days)",
+     "value": 38.9,
+     "color": "green",
+     "display": "+38.9%"
+    }
+   ],
+   "result": "Any day did better",
+   "result_color": "yellow",
+   "detail": "Up after 1 year: 59% vs 64%",
+   "vo": "So what about a year later? Extreme fear days made thirty-three percent. Any day, thirty-eight point nine. And the share that was up after a year? Fifty-nine versus sixty-four. Random days won again.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "thirty-eight"
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "Fifty-nine",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "bars",
+   "title": "Split by every zone",
+   "sub": "median 1-year return by Fear & Greed zone",
+   "bars": [
+    {
+     "label": "Extreme\nfear",
+     "value": 33.1,
+     "color": "red",
+     "display": "+33%"
+    },
+    {
+     "label": "Fear",
+     "value": 31.0,
+     "color": "orange",
+     "display": "+31%"
+    },
+    {
+     "label": "Neutral",
+     "value": 91.1,
+     "color": "blue",
+     "display": "+91%"
+    },
+    {
+     "label": "Greed",
+     "value": 19.5,
+     "color": "orange",
+     "display": "+20%"
+    },
+    {
+     "label": "Extreme\ngreed",
+     "value": 26.2,
+     "color": "green",
+     "display": "+26%"
+    }
+   ],
+   "result": "Fear wasn't special",
+   "result_color": "yellow",
+   "detail": "the top zone was plain 'neutral'",
+   "vo": "Now split it into every zone, and here's the twist. The best wasn't fear or greed. It was plain old neutral. Fear just wasn't a special signal.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "neutral"
+    },
+    {
+     "type": "note",
+     "t": "surprise winner",
+     "target": "value2",
+     "dx": 300,
+     "dy": -40,
+     "rot": 6,
+     "at_word": "plain"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "The catch"
+    },
+    {
+     "t": "Separate fear episodes:",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 17,
+    "suffix": " only",
+    "color": "orange",
+    "size": 150
+   },
+   "captions": [
+    "the 467 days overlap a lot",
+    "only one era: 2018 onward",
+    "the index is built from price drops"
+   ],
+   "vo": "The catch. Those four hundred sixty-seven days are really just seventeen separate episodes. It's only data since twenty eighteen. And the index is built from price drops and volatility, so it mostly just says the price already fell.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "bignum",
+     "word": "17",
+     "at_word": "seventeen"
+    },
+    {
+     "type": "underline",
+     "target": "caption2",
+     "at_word": "price drops",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "stamp",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "\"Buy extreme fear, earn more\"",
+   "reason": "1 year: +33.1% vs any day +38.9%",
+   "vo": "The verdict... failed.",
+   "marks": [
+    {
+     "type": "note",
+     "t": "fear isn't a coupon",
+     "x": 540,
+     "y": 1420,
+     "rot": -2,
+     "color": "blue",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "conclusion",
+   "kicker": "BOTTOM LINE",
+   "lines": [
+    {
+     "t": "Buying fear didn't earn more"
+    },
+    {
+     "t": "and it usually fell 13% more",
+     "color": "yellow",
+     "size": 76
+    }
+   ],
+   "box": {
+    "title": "Median return after 1 year",
+    "lines": [
+     {
+      "t": "Bought in extreme fear +33.1%",
+      "size": 50
+     },
+     {
+      "t": "Bought on any day +38.9%",
+      "color": "yellow",
+      "size": 50
+     }
+    ]
+   },
+   "cta": [
+    {
+     "t": "Testing a money rule every day"
+    },
+    {
+     "t": "Subscribe for the next test",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not financial advice. Past results don't guarantee future returns.",
+    "Data: Fear & Greed Index (alternative.me) · BTC (Coinbase) Feb 2018–Dec 2026 · no fees"
+   ],
+   "vo": "Bottom line. Buying Bitcoin in extreme fear didn't earn more. A year later it trailed buying on any day, and it usually kept falling first.",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "bline0",
+     "word": "+33.1%",
+     "at_word": "trailed"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Bitcoin Fear and Greed Index: does buying extreme fear pay off? 2018–2026 data says?",
+  "description": "\"Be greedy when others are fearful\" — does it work for Bitcoin?\nI treated every day the Crypto Fear & Greed Index (alternative.me) was 20 or lower (extreme fear) as a buy, and compared the results with buying on any day, 2018–2026.\n\n✔ 467 extreme-fear days (Feb 2018–Dec 2026); today (Dec 28) the index is 13 = extreme fear\n✔ Lowest point within 90 days (median): extreme fear -13.0% vs any day -13.8% → not a bottom signal\n✔ Median 1-year return: extreme fear +33.1% vs any day +38.9%; up after 1 year 59% vs 64%\n✔ By zone (median 1-year): extreme fear +33.1% · fear +31.0% · neutral +91.1% · greed +19.5% · extreme greed +26.2%\n✔ Limits: only 17 separate extreme-fear episodes (daily samples overlap), one era since 2018, the index itself is built from price drops and volatility\n\nVerdict: ✗ FAILED (buying extreme fear didn't beat buying on any day)\nNot gut feel. Data. — Kevin's Data Lab\n\n📊 Data: Crypto Fear & Greed Index (alternative.me) daily Feb 2018–Dec 2026 / Bitcoin = Coinbase BTC-USD public daily closes / medians, fees & taxes excluded\n⚠️ Not financial advice. Past results don't guarantee future returns.\n\n📸 Instagram: instagram.com/kevins_data_lab\n\n#bitcoin #feargreedindex #crypto #investing #dataanalysis",
+  "tags": [
+   "bitcoin fear and greed index",
+   "fear and greed index",
+   "extreme fear",
+   "bitcoin",
+   "buy the fear",
+   "crypto investing",
+   "data analysis"
+  ]
+ }
+}
