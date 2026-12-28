@@ -75,7 +75,7 @@ def s_hook(c, t, spec, sc):
     elif b:
         v = b["value"] * prog(tt, 0.3, 1.3)
         T(c, sc, "big", b.get("display") if b.get("display") else fmt(v, b), W / 2, y + 190, b.get("size", 200), "black", C(b.get("color", "yellow")), maxw=1700); y += 270
-    st = 1.2
+    st = sc.get("cap_at", 1.2)  # base clock (5 s spread over the scene)
     for i, cap in enumerate(sc.get("captions", [])):
         T(c, sc, f"caption{i}", cap, W / 2, y + 40 + i * 64, 44 if i == 0 else 36, "mono", MUTE, alpha=prog(ti, st + 0.3 * i, 0.4), maxw=1700)
     chips = sc.get("chips")

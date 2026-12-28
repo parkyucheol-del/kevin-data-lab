@@ -206,6 +206,7 @@ def point(c, sc, v, where="bottom"):
 def at_of(m, sc):
     """'at_word': start when the voice reaches that word (position in vo, spread over the spoken part of the scene)."""
     w = m.get("at_word"); vo = sc.get("vo") or ""; dur = sc.get("_dur")
+    if "at_f" in m: return m["at_f"] * (sc.get("_clock") or dur or 1)  # engine/sync_marks.py: real word timing
     if w and dur and w in vo:
         frac = vo.index(w) / max(1, len(vo)); clk = sc.get("_clock") or dur
         return (kdl.LEAD + frac * max(0.1, dur - kdl.LEAD - kdl.TAIL)) * clk / dur

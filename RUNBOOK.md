@@ -67,7 +67,7 @@
 2. 주제: 최근 쇼츠·research 결과 3~4개를 하나의 큰 질문으로 묶는다. 목록이 비면 새로 정해 추가한다. 숫자는 `research/<slug>/calc.py`를 다시 돌려 최신으로. **Coin Metrics로만 낸 결과(minus90-coins 등)는 쓰지 않는다.**
 3. `long/lpNN/ko.json`·`en.json`: `long/lp01`을 본보기로, 4~6분, 가로 1920×1080. **화면은 쇼츠와 같은 '실험 노트' 스타일**(2026-12-28 사용자 결정, LP02부터): spec 맨 위에 `"style": "note"`, 장면마다 쇼츠와 같은 규칙으로 `marks`(형식: `engine/kdl_note_long.py` 맨 위 설명; 막대 강조 `hl_words`가 있으면 그 막대 값에 빨간 동그라미가 자동으로 그려진다). "훅과 구조" 절을 똑같이 지킨다: 첫 장면 `hook`은 가장 놀라운 결과로 시작(원본 목소리 첫 문장 4초 이내), 각 부는 앞 부의 궁금증을 이어받고, 뒤쪽에 가장 큰 반전, 마지막 `board`에서 훅에 답한다. "판정 기준"과 한계 장면, `thumb`도 필수.
 4. 목소리: 고정 값의 케빈 목소리, 장면당 1번. 만들기 전에 ElevenLabs 남은 크레딧을 확인하고 모자라면 멈추고 알린다. 이미 있는 vo는 다시 만들지 않는다.
-5. spec에 `"style": "note"`가 있으면 `python3 engine/kdl_note_long.py stills|render|thumb long/lpNN/<lang>.json`, 없으면(LP01) `engine/kdl_long.py`. 장면 사진과 썸네일을 직접 열어 확인(첫 프레임, 넘침, 숫자, marks 위치). 단어 시각이 없으면 막대 강조(`hl_words`)는 생략한다.
+5. spec에 `"style": "note"`가 있으면 `python3 engine/kdl_note_long.py stills|render|thumb long/lpNN/<lang>.json`, 없으면(LP01) `engine/kdl_long.py`. 장면 사진과 썸네일을 직접 열어 확인(첫 프레임, 넘침, 숫자, marks 위치). 단어 시각이 없으면 막대 강조(`hl_words`)는 생략한다. 목소리를 만든 뒤 `creative_get_flow_run_status`의 `media[].words`를 `words_<lang>.json`으로 저장하고 `python3 engine/sync_marks.py <spec> <words>`를 돌리면 marks가 실제 단어 시각에 맞는다. 훅의 `cap_at`·`chip_at`(5초 기준 시계)로 첫 3초 안에 질문이 보이게 한다.
 6. `upload_ko.md`·`upload_en.md`(lp01 형식: 제목·설명·챕터 시각·태그·설정·관련 동영상으로 연결할 쇼츠). 챕터 시각은 렌더 로그의 장면 길이로 계산한다.
 7. 전달: 영상 2개, 썸네일 2개, 업로드 메모 2개를 SendUserFile로 보내고 보관함에도 넣는다. mp4 빼고 커밋·푸시(먼저 `git pull --rebase`), 주제 `[x]`, `next_lp` 증가. `next_lang`·`next_ep`·`ig_last_*`는 건드리지 않는다.
 8. 사용자가 올렸다고 알려 주면 `uploads.md`에 `LPxx` 줄을 추가한다.
@@ -75,7 +75,7 @@
 
 ### 롱폼 주제
 - [x] LP01 연말연시 속설 총정리
-- [ ] LP02 비트코인, 도대체 언제 사야 할까? 사람들이 믿는 4가지 방법 검증 — 200일선(btc-200d-rule), 나눠 사기(dca-vs-lump), 공포에 사기(btc-fear-greed), 반감기(btc-halving). 모두 Coinbase 공개 시세
+- [x] LP02 비트코인, 도대체 언제 사야 할까? 사람들이 믿는 4가지 방법 검증 — 200일선(btc-200d-rule), 나눠 사기(dca-vs-lump), 공포에 사기(btc-fear-greed), 반감기(btc-halving). 모두 Coinbase 공개 시세
 
 ## 데이터 출처 메모 (2026-12-20 이 환경에서 실제로 확인)
 - 받아짐: Ken French 일별 시장 수익률 `https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip` (Mkt-RF+RF = 미국 전체 주식시장 일별 수익률, 1926~, 몇 달 늦게 갱신) · Shiller S&P500 월별 `https://datahub.io/core/s-and-p-500/r/data.csv` (1871~) · FRED 금리·거시 시리즈(예: DGS10) · Coinbase `api.exchange.coinbase.com/products/BTC-USD/candles` · Kraken `api.kraken.com/0/public/OHLC`

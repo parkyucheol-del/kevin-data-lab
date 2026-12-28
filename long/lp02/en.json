@@ -1,0 +1,1412 @@
+{
+ "style": "note",
+ "lang": "en",
+ "ep": "L2",
+ "series": "When to buy Bitcoin",
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "hook",
+   "chapter": "Intro",
+   "y": 300,
+   "lines": [
+    {
+     "t": "The year Bitcoin crashed  -64%",
+     "size": 96
+    }
+   ],
+   "big": {
+    "text": "one rule broke even",
+    "color": "yellow",
+    "size": 170
+   },
+   "captions": [
+    "Which of these 4 popular methods was it?"
+   ],
+   "chips": [
+    [
+     "Buy the fear",
+     "blue"
+    ],
+    [
+     "Spread it out",
+     "blue"
+    ],
+    [
+     "The halving",
+     "blue"
+    ],
+    [
+     "200-day average",
+     "blue"
+    ]
+   ],
+   "chip_at": [
+    1.51,
+    1.84,
+    2.18,
+    2.49
+   ],
+   "cap_at": 0.3,
+   "marks": [
+    {
+     "type": "circle",
+     "target": "lines0",
+     "at_word": "64 percent",
+     "word": "-64%",
+     "at_f": 0.0634
+    },
+    {
+     "type": "note",
+     "t": "which one?",
+     "x": 1600,
+     "y": 985,
+     "at_word": "Which of these",
+     "color": "blue",
+     "rot": -4,
+     "size": 80,
+     "maxw": 480,
+     "at_f": 0.5942
+    }
+   ],
+   "vo": "Bitcoin crashed 64 percent that year, and one rule broke even. Buying the fear, spreading it out, the halving, or the 200-day average. Which of these four popular methods was it? Stick around, because right now, two of them are saying the exact opposite."
+  },
+  {
+   "id": "c1",
+   "type": "chapter",
+   "chapter": "Part 1 · Buy the fear",
+   "num": "Part 1",
+   "title": "Buy when others are fearful?",
+   "sub": "Buy on days the Fear & Greed Index is 20 or below",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "20 or below",
+     "word": "20 or below",
+     "color": "blue",
+     "at_f": 0.8499
+    }
+   ],
+   "vo": "Candidate number one: buy when others are fearful. Say you bought Bitcoin every day the Fear and Greed Index was at 20 or below."
+  },
+  {
+   "id": "s2",
+   "type": "bars",
+   "title": "Buy extreme fear: one year later?",
+   "sub": "Median 1-year return · 467 fear days since 2018, 323 of them already a year old",
+   "bars": [
+    {
+     "label": "Extreme fear\ndays",
+     "value": 33.1,
+     "color": "red",
+     "display": "+33.1%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Any day\nat all",
+     "value": 38.9,
+     "color": "blue",
+     "display": "+38.9%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "Buying on any day did slightly better",
+   "result_color": "yellow",
+   "detail": "Up a year later: 59% of fear days vs 64% of all days",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "33 percent",
+     "at_f": 0.4176
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "39 percent",
+     "at_f": 0.7095
+    },
+    {
+     "type": "note",
+     "t": "courage bonus: 0",
+     "x": 1590,
+     "y": 560,
+     "at_word": "courage",
+     "color": "blue",
+     "rot": 5,
+     "size": 80,
+     "maxw": 480,
+     "at_f": 0.8456
+    }
+   ],
+   "vo": "Since 2018, there were 467 days like that. A year later, the typical gain was 33 percent. Not bad, right? But buying on just any day made 39 percent. All that courage, and nothing to show for it."
+  },
+  {
+   "id": "s3",
+   "type": "bullets",
+   "title": "Same fear, very different years",
+   "items": [
+    {
+     "t": "Fear in 2020 → +770% a year later",
+     "color": "green"
+    },
+    {
+     "t": "Fear in 2021 → -32%",
+     "color": "red"
+    },
+    {
+     "t": "Fear in 2022 → -5%",
+     "color": "orange"
+    },
+    {
+     "t": "Fear in 2025 → -32%",
+     "color": "red"
+    }
+   ],
+   "note": "only 17 separate fear episodes, so luck matters a lot",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item0",
+     "at_word": "770",
+     "word": "+770%",
+     "color": "green",
+     "at_f": 0.3774
+    },
+    {
+     "type": "underline",
+     "target": "item1",
+     "at_word": "2021",
+     "word": "-32%",
+     "color": "red",
+     "at_f": 0.5403
+    },
+    {
+     "type": "underline",
+     "target": "item3",
+     "at_word": "32 percent",
+     "word": "-32%",
+     "color": "red",
+     "at_f": 0.7327
+    }
+   ],
+   "vo": "And the same fear gave wildly different results. Buy the fear in 2020, and a year later you were up 770 percent. Buy the fear in 2021 or in 2025, and you were down 32 percent both times. Fear did not mean the bottom was in."
+  },
+  {
+   "id": "st1",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "Buying extreme fear earns more",
+   "reason": "1 year later: +33.1% vs +38.9% on any day",
+   "vo": "Buy extreme fear and you'll earn more? Failed."
+  },
+  {
+   "id": "c2",
+   "type": "chapter",
+   "chapter": "Part 2 · Spread it out",
+   "num": "Part 2",
+   "title": "Not sure when? Spread it out?",
+   "sub": "A lump sum today vs the same money over 12 months",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "twelve months",
+     "word": "12 months",
+     "color": "blue",
+     "at_f": 0.8483
+    }
+   ],
+   "vo": "So why not stop guessing, and just spread it out? I put the same money in all at once, versus over twelve months."
+  },
+  {
+   "id": "s4",
+   "type": "dots",
+   "title": "A year later, who had more?",
+   "sub": "Bitcoin 2015-2026 · 125 starting months · blue = all at once won",
+   "red": 33,
+   "good_color": "blue",
+   "bad_color": "orange",
+   "result": "All at once won 67% of the time",
+   "result_color": "yellow",
+   "detail": "84 of 125 starts · spreading it out won 41",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "67 percent",
+     "word": "67%",
+     "color": "red",
+     "at_f": 0.4577
+    },
+    {
+     "type": "note",
+     "t": "2 out of 3!",
+     "x": 1590,
+     "y": 1000,
+     "at_word": "two out of three",
+     "color": "blue",
+     "rot": -4,
+     "size": 80,
+     "maxw": 480,
+     "at_f": 0.6238
+    }
+   ],
+   "vo": "I ran it 125 times, moving the starting month each time. Buying all at once won 67 percent of the time. That's two out of three. While you were spreading it out, the price had often already run away."
+  },
+  {
+   "id": "s5",
+   "type": "bars",
+   "title": "What if you started at the peak?",
+   "sub": "Loss one year after starting",
+   "bars": [
+    {
+     "label": "Nov 2021\nall at once",
+     "value": 66.6,
+     "color": "red",
+     "display": "-66.6%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Nov 2021\nspread out",
+     "value": 35.1,
+     "color": "orange",
+     "display": "-35.1%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Jan 2018\nall at once",
+     "value": 73.4,
+     "color": "red",
+     "display": "-73.4%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Jan 2018\nspread out",
+     "value": 48.9,
+     "color": "orange",
+     "display": "-48.9%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "Not a way to earn more. A way to get hurt less.",
+   "result_color": "yellow",
+   "detail": "This is about a lump sum you already have, not investing each paycheck",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "67 percent",
+     "at_f": 0.3912
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "35",
+     "at_f": 0.562
+    },
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "hurt less",
+     "word": "hurt less",
+     "color": "blue",
+     "at_f": 0.9298
+    }
+   ],
+   "vo": "But that other one in three is scary. Go all in at the November 2021 peak, and a year later you're down 67 percent. Spread it out, and you're down 35. The 2018 peak looked similar. So spreading it out isn't a way to earn more. It's a way to get hurt less."
+  },
+  {
+   "id": "st2",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "Spreading it out earns more",
+   "reason": "All at once won 84 of 125 times · but spreading out softened the peaks",
+   "vo": "It helped at the peaks. But spread it out and you'll earn more? Failed."
+  },
+  {
+   "id": "c3",
+   "type": "chapter",
+   "chapter": "Part 3 · The halving",
+   "num": "Part 3",
+   "title": "It always rises after a halving?",
+   "sub": "About every 4 years, new Bitcoin supply is cut in half",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "cut in half",
+     "word": "cut in half",
+     "color": "blue",
+     "at_f": 0.5365
+    }
+   ],
+   "vo": "Number three, the halving. About every four years, the supply of new Bitcoin gets cut in half. People say the price always goes up after it. Is that true?"
+  },
+  {
+   "id": "s6",
+   "type": "bars",
+   "title": "Bought on halving day: 1 year later?",
+   "sub": "1.0x = break-even · any day = median for buying on any day since 2015",
+   "bars": [
+    {
+     "label": "2016",
+     "value": 3.82,
+     "color": "green",
+     "display": "3.8x",
+     "prefix": "",
+     "suffix": "x",
+     "decimals": 1
+    },
+    {
+     "label": "2020",
+     "value": 6.62,
+     "color": "green",
+     "display": "6.6x",
+     "prefix": "",
+     "suffix": "x",
+     "decimals": 1
+    },
+    {
+     "label": "2024",
+     "value": 1.31,
+     "color": "orange",
+     "display": "1.3x",
+     "prefix": "",
+     "suffix": "x",
+     "decimals": 1
+    },
+    {
+     "label": "Any day",
+     "value": 1.7,
+     "color": "blue",
+     "display": "1.7x",
+     "prefix": "",
+     "suffix": "x",
+     "decimals": 1
+    }
+   ],
+   "result": "Up 3 out of 3 times",
+   "result_color": "green",
+   "detail": "But the latest one did worse than a typical day",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "6.6",
+     "at_f": 0.3645
+    },
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "1.3 times",
+     "at_f": 0.4774
+    },
+    {
+     "type": "note",
+     "t": "wait...",
+     "x": 1165,
+     "y": 520,
+     "at_word": "look how small",
+     "color": "blue",
+     "rot": 6,
+     "size": 100,
+     "maxw": 480,
+     "at_f": 0.6876
+    },
+    {
+     "type": "circle",
+     "target": "value3",
+     "at_word": "1.7 times",
+     "at_f": 0.8318
+    }
+   ],
+   "vo": "Finally, one that holds up. Buy on halving day, and a year later you had 3.8 times your money in 2016, 6.6 times in 2020, and 1.3 times in 2024. Up all three times. But look how small that last one is. A typical day gave you 1.7 times, so the latest halving did worse than that."
+  },
+  {
+   "id": "s7",
+   "type": "bars",
+   "title": "But what if you bought 1.5 years later?",
+   "sub": "Bought 540 days after the halving, loss one year later · actual peaks: day 525 to 546",
+   "bars": [
+    {
+     "label": "2016\nhalving",
+     "value": 73,
+     "color": "red",
+     "display": "-73%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2020\nhalving",
+     "value": 68,
+     "color": "red",
+     "display": "-68%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2024\nhalving",
+     "value": 29,
+     "color": "red",
+     "display": "-29%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    }
+   ],
+   "result": "Late buyers lost all 3 times",
+   "result_color": "red",
+   "detail": "The 2024 halving was already 982 days ago (as of Dec 28, 2026)",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "73",
+     "at_f": 0.5356
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "68",
+     "at_f": 0.6136
+    },
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "29",
+     "at_f": 0.6848
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "late buyers",
+     "word": "982 days ago",
+     "color": "blue",
+     "at_f": 0.8615
+    }
+   ],
+   "vo": "The bigger trap is timing. All three times, the peak came about a year and a half after the halving. Buy around then, and a year later you were down 73 percent, 68 percent, and 29 percent. Same halving. But the late buyers lost all three times."
+  },
+  {
+   "id": "st3",
+   "type": "stamp",
+   "verdict": "pass",
+   "strategy": "Bitcoin is up a year after the halving",
+   "reason": "3 for 3 · but only 3 samples, and the latest was just 1.3x",
+   "vo": "It's only three times, so be careful. But is Bitcoin up a year after the halving? Passed."
+  },
+  {
+   "id": "c4",
+   "type": "chapter",
+   "chapter": "Part 4 · 200-day average",
+   "num": "Part 4",
+   "title": "Step aside below the 200-day?",
+   "sub": "Above the average = hold · below = cash · checked every Monday",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "move to cash",
+     "word": "below = cash",
+     "color": "red",
+     "at_f": 0.7383
+    }
+   ],
+   "vo": "Last one, the 200-day average. Hold while the price is above its average of the last 200 days. When it breaks below, move to cash. You check just once a week."
+  },
+  {
+   "id": "s8",
+   "type": "bars",
+   "title": "How much did you lose in crash years?",
+   "sub": "Hold = just holding · Rule = 200-day rule · 2026 is through December 28",
+   "bars": [
+    {
+     "label": "2018\nhold",
+     "value": 73.4,
+     "color": "red",
+     "display": "-73%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2018\nrule",
+     "value": 51.8,
+     "color": "green",
+     "display": "-52%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2022\nhold",
+     "value": 64.2,
+     "color": "red",
+     "display": "-64%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2022\nrule",
+     "value": 0.5,
+     "color": "green",
+     "display": "+0.5%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "2026\nhold",
+     "value": 45.0,
+     "color": "red",
+     "display": "-45%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2026\nrule",
+     "value": 17.9,
+     "color": "green",
+     "display": "-18%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    }
+   ],
+   "result": "It lost less in all three crash years",
+   "result_color": "green",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "64 percent",
+     "at_f": 0.3338
+    },
+    {
+     "type": "circle",
+     "target": "value3",
+     "at_word": "broke even",
+     "at_f": 0.5019
+    },
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "again this year",
+     "word": "lost less",
+     "color": "blue",
+     "at_f": 0.8302
+    }
+   ],
+   "vo": "And this is the rule from the start of the video. In 2022, holders lost 64 percent. The rule basically broke even, because it sat in cash for almost the whole year. In 2018, and again this year, it also lost less."
+  },
+  {
+   "id": "s9",
+   "type": "line",
+   "title": "$1,000 at the start of 2018",
+   "sub": "No taxes or fees · log scale · with a 0.25% fee per trade the rule ends near $4,420",
+   "x": [
+    "2018.01",
+    "2018.02",
+    "2018.03",
+    "2018.04",
+    "2018.05",
+    "2018.06",
+    "2018.07",
+    "2018.08",
+    "2018.09",
+    "2018.10",
+    "2018.11",
+    "2018.12",
+    "2019.01",
+    "2019.02",
+    "2019.03",
+    "2019.04",
+    "2019.05",
+    "2019.06",
+    "2019.07",
+    "2019.08",
+    "2019.09",
+    "2019.10",
+    "2019.11",
+    "2019.12",
+    "2020.01",
+    "2020.02",
+    "2020.03",
+    "2020.04",
+    "2020.05",
+    "2020.06",
+    "2020.07",
+    "2020.08",
+    "2020.09",
+    "2020.10",
+    "2020.11",
+    "2020.12",
+    "2021.01",
+    "2021.02",
+    "2021.03",
+    "2021.04",
+    "2021.05",
+    "2021.06",
+    "2021.07",
+    "2021.08",
+    "2021.09",
+    "2021.10",
+    "2021.11",
+    "2021.12",
+    "2022.01",
+    "2022.02",
+    "2022.03",
+    "2022.04",
+    "2022.05",
+    "2022.06",
+    "2022.07",
+    "2022.08",
+    "2022.09",
+    "2022.10",
+    "2022.11",
+    "2022.12",
+    "2023.01",
+    "2023.02",
+    "2023.03",
+    "2023.04",
+    "2023.05",
+    "2023.06",
+    "2023.07",
+    "2023.08",
+    "2023.09",
+    "2023.10",
+    "2023.11",
+    "2023.12",
+    "2024.01",
+    "2024.02",
+    "2024.03",
+    "2024.04",
+    "2024.05",
+    "2024.06",
+    "2024.07",
+    "2024.08",
+    "2024.09",
+    "2024.10",
+    "2024.11",
+    "2024.12",
+    "2025.01",
+    "2025.02",
+    "2025.03",
+    "2025.04",
+    "2025.05",
+    "2025.06",
+    "2025.07",
+    "2025.08",
+    "2025.09",
+    "2025.10",
+    "2025.11",
+    "2025.12",
+    "2026.01",
+    "2026.02",
+    "2026.03",
+    "2026.04",
+    "2026.05",
+    "2026.06",
+    "2026.07",
+    "2026.08",
+    "2026.09",
+    "2026.10",
+    "2026.11",
+    "2026.12",
+    "2026.12"
+   ],
+   "log": true,
+   "ticks": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000,
+    20000
+   ],
+   "tick_fmt": "${v:,.0f}",
+   "ymin": 150,
+   "ymax": 35000,
+   "xn": 9,
+   "series": [
+    {
+     "label": "200-day rule",
+     "color": "green",
+     "values": [
+      972,
+      650,
+      612,
+      482,
+      482,
+      482,
+      482,
+      482,
+      482,
+      482,
+      482,
+      482,
+      482,
+      482,
+      482,
+      482,
+      485,
+      781,
+      965,
+      949,
+      891,
+      758,
+      760,
+      716,
+      716,
+      716,
+      658,
+      612,
+      612,
+      704,
+      637,
+      814,
+      822,
+      732,
+      949,
+      1295,
+      2027,
+      2311,
+      3422,
+      4048,
+      3988,
+      2680,
+      2680,
+      2680,
+      2828,
+      2602,
+      3221,
+      3024,
+      2324,
+      2262,
+      2262,
+      2262,
+      2262,
+      2262,
+      2262,
+      2262,
+      2262,
+      2262,
+      2262,
+      2262,
+      2262,
+      2534,
+      2523,
+      3040,
+      2998,
+      2864,
+      3265,
+      3170,
+      2789,
+      2789,
+      3466,
+      3785,
+      4325,
+      4213,
+      6106,
+      6814,
+      5698,
+      6623,
+      6144,
+      5590,
+      4626,
+      4626,
+      4864,
+      6811,
+      6609,
+      7046,
+      6024,
+      5187,
+      5268,
+      5768,
+      5769,
+      6180,
+      5961,
+      6475,
+      6006,
+      5815,
+      5815,
+      5815,
+      5815,
+      5815,
+      5815,
+      5815,
+      5815,
+      5815,
+      5698,
+      6247,
+      5760,
+      4772,
+      4772
+     ],
+     "end": "about $4,770"
+    },
+    {
+     "label": "Just hold",
+     "color": "orange",
+     "values": [
+      972,
+      650,
+      786,
+      492,
+      654,
+      542,
+      458,
+      549,
+      519,
+      474,
+      458,
+      299,
+      276,
+      248,
+      275,
+      298,
+      384,
+      617,
+      763,
+      751,
+      704,
+      600,
+      667,
+      534,
+      518,
+      677,
+      615,
+      481,
+      637,
+      736,
+      667,
+      852,
+      860,
+      766,
+      993,
+      1355,
+      2122,
+      2419,
+      3581,
+      4236,
+      4174,
+      2646,
+      2418,
+      2876,
+      3523,
+      3474,
+      4397,
+      4128,
+      3443,
+      2793,
+      3206,
+      3340,
+      2775,
+      2149,
+      1389,
+      1679,
+      1452,
+      1393,
+      1477,
+      1225,
+      1198,
+      1712,
+      1705,
+      2054,
+      2025,
+      1935,
+      2206,
+      2142,
+      1861,
+      2019,
+      2556,
+      2792,
+      3190,
+      3107,
+      4504,
+      5026,
+      4203,
+      4885,
+      4532,
+      4709,
+      4133,
+      4385,
+      5011,
+      7016,
+      6808,
+      7258,
+      6205,
+      6144,
+      6963,
+      7624,
+      7625,
+      8169,
+      7880,
+      8559,
+      7938,
+      6224,
+      6401,
+      5547,
+      4744,
+      4913,
+      5643,
+      5144,
+      4325,
+      4527,
+      5583,
+      6120,
+      5643,
+      4301,
+      3473
+     ],
+     "end": "about $3,470"
+    }
+   ],
+   "marks": [
+    {
+     "type": "note",
+     "t": "perfect...?",
+     "x": 1690,
+     "y": 420,
+     "at_word": "perfect",
+     "color": "blue",
+     "rot": -5,
+     "size": 76,
+     "maxw": 330,
+     "at_f": 0.9053
+    }
+   ],
+   "result": "Hold $3,470 vs rule $4,770",
+   "result_color": "yellow",
+   "vo": "Put in a thousand dollars at the start of 2018. Just hold, and today you have about 3,470 dollars. Follow the rule, and it's about 4,770. So far, it looks like the perfect rule, right?"
+  },
+  {
+   "id": "s10",
+   "type": "bars",
+   "title": "In good years? It lost 6 years out of 9",
+   "sub": "Compared year by year, 2018-2026 · three of the up years shown",
+   "bars": [
+    {
+     "label": "2020\nhold",
+     "value": 304.6,
+     "color": "orange",
+     "display": "+305%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2020\nrule",
+     "value": 179.0,
+     "color": "green",
+     "display": "+179%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2023\nhold",
+     "value": 155.8,
+     "color": "orange",
+     "display": "+156%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2023\nrule",
+     "value": 82.8,
+     "color": "green",
+     "display": "+83%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2024\nhold",
+     "value": 120.8,
+     "color": "orange",
+     "display": "+121%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2024\nrule",
+     "value": 58.1,
+     "color": "green",
+     "display": "+58%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 0
+    }
+   ],
+   "result": "It won only 3 years, all of them crashes",
+   "result_color": "red",
+   "detail": "Years the rule fell behind: 2019 · 2020 · 2021 · 2023 · 2024 · 2025",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "title",
+     "at_word": "six out of nine",
+     "word": "6 years out of 9",
+     "color": "blue",
+     "at_f": 0.2389
+    },
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "305",
+     "at_f": 0.3793
+    },
+    {
+     "type": "circle",
+     "target": "value4",
+     "at_word": "121",
+     "at_f": 0.6719
+    },
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "only won three",
+     "word": "only 3 years",
+     "color": "red",
+     "at_f": 0.8084
+    }
+   ],
+   "vo": "But here's the twist. Year by year, the rule did worse than just holding in six out of nine years. In 2020, 305 percent for holders, 179 for the rule. In 2024, 121 against 58. It only won three years, and every one of them was a crash."
+  },
+  {
+   "id": "s11",
+   "type": "bullets",
+   "title": "What the 200-day rule costs you",
+   "items": [
+    {
+     "t": "Still a -64% worst drop (holding: -81%)",
+     "color": "red"
+    },
+    {
+     "t": "Only 6 of 15 new entries made money",
+     "color": "red"
+    },
+    {
+     "t": "Until Nov 1 it was 5.6x vs 5.8x, almost a tie",
+     "color": "orange"
+    },
+    {
+     "t": "With a 100-day average, 2022 was -27%",
+     "color": "orange"
+    }
+   ],
+   "note": "less an engine, more a brake",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item0",
+     "at_word": "64 percent",
+     "word": "-64%",
+     "color": "red",
+     "at_f": 0.2349
+    },
+    {
+     "type": "underline",
+     "target": "item1",
+     "at_word": "only 6",
+     "word": "Only 6 of 15",
+     "color": "red",
+     "at_f": 0.458
+    },
+    {
+     "type": "underline",
+     "target": "item2",
+     "at_word": "almost the same",
+     "word": "5.6x vs 5.8x",
+     "color": "blue",
+     "at_f": 0.7009
+    }
+   ],
+   "vo": "And there's more to pay. Even with the rule, you once sat through a 64 percent drop. Out of 15 new entries, only 6 made money. Just two months ago, the total return was almost the same as holding. And the result changes with the length of the average you pick."
+  },
+  {
+   "id": "st4",
+   "type": "stamp",
+   "verdict": "pass",
+   "strategy": "Step aside when the 200-day breaks",
+   "reason": "Since 2018: 3.5x → 4.8x · worst drop -81% → -64%",
+   "vo": "It's not an engine for bigger gains. It's a brake against big losses. Step aside below the 200-day? Passed."
+  },
+  {
+   "id": "s12",
+   "type": "bullets",
+   "chapter": "Part 5 · The biggest twist",
+   "title": "Right now, two methods say the opposite",
+   "items": [
+    {
+     "t": "Fear index at 13 → \"buy the fear\"",
+     "sub": "Extreme fear (20 or below) · December 28, 2026",
+     "color": "green"
+    },
+    {
+     "t": "29% below the 200-day → \"stay out\"",
+     "sub": "Price $48,148 · 200-day average $68,244",
+     "color": "red"
+    },
+    {
+     "t": "95% of extreme fear days were below the 200-day",
+     "sub": "442 of 467 days · the two almost always disagree",
+     "color": "blue"
+    }
+   ],
+   "note": "you can't follow both",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item0",
+     "at_word": "13",
+     "word": "13",
+     "color": "red",
+     "at_f": 0.2683
+    },
+    {
+     "type": "underline",
+     "target": "item1",
+     "at_word": "29 percent",
+     "word": "29% below",
+     "color": "red",
+     "at_f": 0.4243
+    },
+    {
+     "type": "underline",
+     "target": "item2",
+     "at_word": "95 percent",
+     "word": "95%",
+     "color": "blue",
+     "at_f": 0.6958
+    }
+   ],
+   "vo": "Now, the biggest twist. On December 28th, the day I made this video, the fear index was at 13. Method one says buy. But the price was 29 percent below its 200-day average. Method four says stay out. And that's no accident. 95 percent of extreme fear days were below the 200-day average. These two methods have almost always disagreed."
+  },
+  {
+   "id": "s13",
+   "type": "bars",
+   "title": "Does buying above the 200-day pay more?",
+   "sub": "Median return after holding one year · days bought 2018-2025",
+   "bars": [
+    {
+     "label": "Above\n1,620 days",
+     "value": 36.3,
+     "color": "green",
+     "display": "+36.3%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Below\n1,264 days",
+     "value": 40.0,
+     "color": "orange",
+     "display": "+40.0%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Any day\n2,884 days",
+     "value": 38.9,
+     "color": "blue",
+     "display": "+38.9%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "Even the 200-day couldn't tell you when to buy",
+   "result_color": "yellow",
+   "detail": "What made the difference: getting out when the line broke",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "36 percent",
+     "at_f": 0.3417
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "40 percent",
+     "at_f": 0.4764
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "getting out",
+     "word": "getting out when the line broke",
+     "color": "red",
+     "at_f": 0.905
+    }
+   ],
+   "vo": "So does buying above the 200-day average earn more? Bought above it, the typical gain a year later was 36 percent. Bought below it, 40 percent. Hardly any difference. Even the rule that passed couldn't tell you when to buy. What helped wasn't the moment you got in. It was getting out when the line broke."
+  },
+  {
+   "id": "s14",
+   "type": "bullets",
+   "chapter": "Wrap-up",
+   "title": "How I tested this",
+   "items": [
+    {
+     "t": "Bitcoin: Coinbase public daily prices",
+     "sub": "July 2015 to December 28, 2026"
+    },
+    {
+     "t": "Fear & Greed Index: alternative.me",
+     "sub": "Since February 2018 · daily samples, so the periods overlap",
+     "color": "blue"
+    },
+    {
+     "t": "Taxes and fees are left out",
+     "sub": "The more a rule trades, the worse it looks in real life",
+     "color": "red"
+    }
+   ],
+   "note": "not a prediction, just a check on the past",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item2",
+     "at_word": "taxes and fees",
+     "word": "Taxes and fees",
+     "color": "red",
+     "at_f": 0.8404
+    }
+   ],
+   "vo": "Quick note on the data. Bitcoin prices are public daily prices from Coinbase, starting in 2015. That's only eleven years, so there's no guarantee it repeats. And taxes and fees are left out."
+  },
+  {
+   "id": "s15",
+   "type": "board",
+   "title": "4 ways to time Bitcoin: the scorecard",
+   "rows": [
+    {
+     "rule": "Buying extreme fear earns more",
+     "verdict": "fail",
+     "note": "1 year later +33.1% < any day +38.9%"
+    },
+    {
+     "rule": "Spreading it out earns more",
+     "verdict": "fail",
+     "note": "All at once won 67% · but it softens the peaks"
+    },
+    {
+     "rule": "Up a year after the halving",
+     "verdict": "pass",
+     "note": "3 for 3 · only 3 samples, late buyers lost"
+    },
+    {
+     "rule": "Step aside below the 200-day",
+     "verdict": "pass",
+     "note": "2022: -64% → +0.5% · lags in good years"
+    }
+   ],
+   "cta": [
+    {
+     "t": "Not \"when to buy\" but \"when to step aside\"",
+     "color": "yellow"
+    },
+    {
+     "t": "Which method do you trust? Tell me below",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not investment advice. Past results do not guarantee future returns.",
+    "Data: Coinbase BTC-USD Jul 2015 - Dec 2026 · Fear & Greed Index alternative.me since Feb 2018 · T-bill rate FRED · no taxes or fees"
+   ],
+   "marks": [
+    {
+     "type": "underline",
+     "target": "row3",
+     "at_word": "was the 200-day",
+     "word": "200-day",
+     "color": "red",
+     "at_f": 0.383
+    },
+    {
+     "type": "underline",
+     "target": "cta0",
+     "at_word": "stepping aside",
+     "word": "when to step aside",
+     "color": "red",
+     "at_f": 0.7434
+    },
+    {
+     "type": "underline",
+     "target": "cta1",
+     "at_word": "Tell me",
+     "word": "Tell me below",
+     "color": "blue",
+     "at_f": 0.9015
+    }
+   ],
+   "vo": "So, buying the fear and spreading it out: failed. The halving and the 200-day average: passed. And the rule that broke even in the crash was the 200-day. So when should you buy Bitcoin? No method could name the perfect day. What made the difference wasn't the day you bought. It was stepping aside when the line broke. Which method do you trust? Tell me in the comments, and I'll test it next."
+  }
+ ],
+ "thumb": {
+  "lines": [
+   {
+    "t": "Bitcoin -64%",
+    "size": 185
+   },
+   {
+    "t": "This broke even",
+    "size": 138,
+    "color": "yellow"
+   },
+   {
+    "t": "When to buy?",
+    "size": 115
+   }
+  ],
+  "chips": [
+   [
+    "4 buying methods",
+    "blue"
+   ],
+   [
+    "tested",
+    "red"
+   ]
+  ]
+ },
+ "meta": {
+  "title": "When should you buy Bitcoin? Fear, DCA, the halving, the 200-day: I tested all 4",
+  "tags": [
+   "when to buy bitcoin",
+   "bitcoin",
+   "fear and greed index",
+   "dollar cost averaging",
+   "bitcoin halving",
+   "200 day moving average",
+   "bitcoin strategy",
+   "backtest",
+   "Kevin's Data Lab"
+  ]
+ }
+}
