@@ -8,6 +8,7 @@ Old specs render as they are. Each scene may add hand marks, written per episode
 
   "marks": [
     {"type": "circle",    "target": "sub", "word": "2번", "at": 0.4},              # red marker loop around a word
+    {"type": "circle",    "target": "value0", "at_word": "육십구"},                # start when the voice says that word
     {"type": "underline", "target": "result", "at": 3.6, "color": "blue"},        # wobbly pen line under text
     {"type": "note", "t": "1,193번 돌려봤어요", "x": 450, "y": 1235, "rot": -3, "at": 0.9},   # handwriting
     {"type": "note", "t": "거의 절반!", "target": "value1", "dx": -60, "dy": 150, "color": "blue"},
@@ -15,7 +16,7 @@ Old specs render as they are. Each scene may add hand marks, written per episode
   ]
   targets: top, big, sub, ask (hook) · line0.. , bignum, caption0.. (headline) · title, sub, result, detail ·
            value0.., label0.. (bars, progress rows) · strategy, reason, verdict (stamp) · cline0.. (conclusion)
-  "at" is seconds on the scene's base clock (the same clock as the built-in animations), colors: red, blue, green, ink.
+  "at_word" (a word from this scene's vo) times the mark to the voice; otherwise "at" is seconds on the scene's base clock (the same clock as the built-in animations), colors: red, blue, green, ink.
   Keep it to 1-3 marks a scene; a mark should point at the one thing the voice is saying.
 
 Fonts are bundled in assets/fonts (SIL OFL) and registered with fontconfig at start, so nothing is installed.
@@ -49,6 +50,11 @@ LBL = {"ko": {"lab": "케빈의 투자검증소", "exp": "실험", "verdict_head
 def C(x, default=INK):
     if x is None: return default
     return COL.get(x, default) if isinstance(x, str) else tuple(x)
+
+
+def BC(x):
+    """Fill colour for bars/hatches: on paper, 'yellow' becomes mustard and 'white' ink."""
+    return (0.86, 0.64, 0.05) if x == "yellow" else C(x, BLUE)
 
 
 def seed(*a):
@@ -197,9 +203,18 @@ def point(c, sc, v, where="bottom"):
     return (b["x"] + b["w"] / 2, b["y"] + b["size"] * 0.32 + 18) if where == "bottom" else (b["x"] + b["w"] / 2, b["y"] - b["size"] * 0.95)
 
 
+def at_of(m, sc):
+    """'at_word': start when the voice reaches that word (position in vo, spread over the spoken part of the scene)."""
+    w = m.get("at_word"); vo = sc.get("vo") or ""; dur = sc.get("_dur")
+    if w and dur and w in vo:
+        frac = vo.index(w) / max(1, len(vo)); clk = sc.get("_clock") or dur
+        return (kdl.LEAD + frac * max(0.1, dur - kdl.LEAD - kdl.TAIL)) * clk / dur
+    return m.get("at", 1.0)
+
+
 def marks(c, t, sc):
     for i, m in enumerate(sc.get("marks", [])):
-        at = m.get("at", 1.0); col = C(m.get("color"), RED if m.get("type") in ("circle", "note") else BLUE); sd = seed(sc.get("id"), i)
+        at = at_of(m, sc); col = C(m.get("color"), RED if m.get("type") in ("circle", "note") else BLUE); sd = seed(sc.get("id"), i)
         typ = m.get("type")
         if typ in ("circle", "underline"):
             b = sc.get("_box", {}).get(m.get("target"))
@@ -301,7 +316,7 @@ def s_bars(c, t, spec, sc):
         stroke(c, [(110, ly), (W - 110, ly)], 4, INK, alpha=0.6 * a); c.set_dash([])
         T(c, sc, "baseline", sc["baseline"]["label"], 115, ly - 18, 34, "mono", MUTE, "left", alpha=a)
     for i, b in enumerate(bars):
-        x = x0 + i * (bw + gap); p = prog(t, 0.8 + i * 0.35, 0.9); h = b["value"] * scale * p; col = C(b.get("color", "red"))
+        x = x0 + i * (bw + gap); p = prog(t, 0.8 + i * 0.35, 0.9); h = b["value"] * scale * p; col = BC(b.get("color", "red"))
         y0 = top if hang else base_y - h
         hatch(c, x, y0, bw, h, col)
         if h > 2: stroke(c, hand_rect(x, y0, bw, h, seed(sc.get("id"), "b", i)), 5, INK)
@@ -331,7 +346,7 @@ def s_progress(c, t, spec, sc):
         for j, ln in enumerate(lines): T(c, sc, f"label{i}" if j == 0 else None, ln, 120, y + j * 56, 48, "xb", INK, "left", alpha=a)
         y2 = y + 56 * (len(lines) - 1) + 40; p = prog(t, 0.8 + i * 1.2, 1.0); w = 640 * r["value"] * p
         stroke(c, hand_rect(120, y2, 640, 110, seed(sc.get("id"), "o", i), 1.6), 3, INK, alpha=0.35 * a)
-        hatch(c, 120, y2, w, 110, C(r.get("color", "red")), alpha=a)
+        hatch(c, 120, y2, w, 110, BC(r.get("color", "red")), alpha=a)
         if w > 4: stroke(c, hand_rect(120, y2, w, 110, seed(sc.get("id"), "r", i)), 5, INK, alpha=a)
         txt = r.get("text", "{p}%").replace("{p}", str(int(round(r["value"] * 100 * p))))
         T(c, sc, f"value{i}", txt, 120 + w + 26, y2 + 84, 84, numfont(txt), INK, "left", alpha=a, maxw=None)
@@ -405,6 +420,7 @@ SCENES = {"hook": (None, s_hook), "headline": (4.6, s_headline), "dots": (6.6, s
 def frame(fn, t, dur, spec, sc):
     """Scene content fades in/out over the same paper, so the notebook never blinks to black."""
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf); c.set_antialias(cairo.ANTIALIAS_BEST)
+    sc["_dur"] = dur; sc["_clock"] = SCENES[sc["type"]][0] or dur
     fn(c, t, spec, sc)
     k = min(1.0, 1.0 if sc["type"] == "hook" else t / kdl.FADE, (dur - t) / kdl.FADE)
     if k < 1:
