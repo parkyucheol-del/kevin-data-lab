@@ -12,7 +12,7 @@
 - 비밀값(키·토큰·계좌)은 절대 저장소에 쓰지 않는다
 
 ## 순서
-0. 준비: `git config user.name "Kevin's Data Lab bot"; git config user.email kevinsdatalab@gmail.com`. 필요한 도구: python3, cairocffi(`pip install --break-system-packages cairocffi`), ffmpeg, 글꼴 Noto Sans CJK KR(`fc-list | grep 'Noto Sans CJK KR'`). push는 `git -c push.negotiate=true push`.
+0. 준비: `git config user.name "Kevin's Data Lab bot"; git config user.email kevinsdatalab@gmail.com`. 필요한 도구: python3, cairocffi(`pip install --break-system-packages cairocffi`), ffmpeg, 글꼴 Noto Sans CJK KR(`fc-list | grep 'Noto Sans CJK KR'`). 실험 노트 엔진(`kdl_note.py`)의 글꼴은 `assets/fonts`에 들어 있어 따로 설치하지 않는다. push는 `git -c push.negotiate=true push`.
 1. `state.json` 읽기. `next_lang`과 `next_ep`가 오늘 할 일.
 2. **ko 날이고 `episodes/epNN/ko.json`이 없으면 제작**:
    a. `topics.md`에서 체크 안 된 첫 주제를 고른다.
@@ -25,11 +25,15 @@
       연구 결과가 없는 주제는 아래대로 직접 계산한다.
       데이터는 코드로 직접 계산한다(FRED, Ken French, Shiller, 거래소 공개 시세 API 등). **Coin Metrics community 데이터는 CC BY-NC(비상업 전용)라 쓰지 않는다** — 채널이 수익화를 목표로 하므로. Coin Metrics가 서면으로 허가하기 전까지 코인 가격·지표는 거래소 공개 시세(예: Coinbase·Kraken 일봉) 등 출처가 분명한 데이터로 계산하고, data.md와 disclaimer에 출처를 적는다. 계산 코드·결과·출처를 `episodes/epNN/data.md`에 남긴다. 기억으로 숫자를 쓰지 않는다.
    c. `episodes/ep05/en.json`을 본보기로 spec을 쓴다(장면 타입: hook, headline, dots, bars, progress, stamp, conclusion — `engine/kdl.py` 맨 위 설명). 6~8장면, 70~95초. 마지막 장면 다음 엔딩은 자동.
+      **화면 스타일은 '실험 노트'**(2026-12-28 사용자 결정): spec 맨 위에 `"style": "note"`를 넣는다. 장면 타입·필드는 같고, 장면마다 손글씨 표시 `marks`를 쓴다(형식: `engine/kdl_note.py` 맨 위 설명, 본보기: `episodes/ep05/ko.json`).
+      - marks는 핵심 장면(훅·증거·반전·판정)에 장면당 1~3개. 목소리가 그 순간 말하는 숫자·단어 하나를 가리킨다(circle·underline은 `at`을 그 말이 나오는 때에 맞춘다).
+      - 손글씨 메모(note)는 한국어 12자, 영어 4단어 안팎. 매 회차 새로 쓴다(지난 회차 문구 재사용 금지 — 회차마다 화면이 달라야 '템플릿 영상'으로 보이지 않는다). 메모에 새 숫자·주장 금지: data.md와 대본에 있는 것만.
+      - ko·en spec에 각각 그 언어로 쓴다.
    d. 대본 규칙: **첫 장면은 반드시 `hook` 타입, 전체는 기승전결 구조(아래 "훅과 구조" 절 필수).** 한 장면 = 한 메시지. 숫자는 대본(vo)에서 한글로 읽기 쉽게("이백일", "삼십사 퍼센트"). 판정은 통과/실패/조건부 중 하나, 단점·한계를 반드시 한 장면 이상. 종목 추천·목표가·확신 표현 금지, "규칙상 매수/매도 신호"까지만. conclusion의 disclaimer에 "투자 권유가 아닙니다…"와 데이터 출처·기간.
    e. 각 장면 `vo`를 케빈 목소리로 생성 → `creative_get_generations`의 `preview_url`을 curl로 받아 `episodes/epNN/vo_ko/<id>.mp3`, `vo_en/<id>.mp3`. 엔딩(end)은 `assets/end_ko.mp3`·`end_en.mp3` 자동 사용.
-   f. `python3 engine/kdl.py stills ...json`으로 장면 사진을 만들어 **직접 열어서 확인**(글자 넘침·겹침·숫자 오타). 고칠 게 있으면 spec 수정 후 다시.
+   f. `python3 engine/kdl_note.py stills ...json`으로 장면 사진을 만들어 **직접 열어서 확인**(글자 넘침·겹침·숫자 오타, marks가 가리키는 위치·메모가 다른 글자와 겹치지 않는지). 고칠 게 있으면 spec 수정 후 다시.
 2-1. **spec은 있는데 목소리가 없으면**(다른 도구·사람이 미리 쓴 `ko.json`/`en.json`, `vo_ko/`·`vo_en/` 없음): 새로 쓰지 말고 점검 후 이어서 만든다. ① spec의 숫자를 `research/<slug>/result.md`(또는 data.md)와 대조해 없는 숫자·틀린 숫자·확신 표현을 고친다 ② 위 d의 대본 규칙(판정 기준, 단점 장면, disclaimer, meta의 인스타 줄)과 "훅과 구조" 절을 지켰는지 확인(첫 장면이 `hook`이 아니면 추가) ③ e(ko·en 둘 다 목소리 생성)와 f(장면 사진 확인)를 한다. 고친 점은 보고에 한 줄로 적는다.
-3. 오늘 언어로 렌더: `python3 engine/kdl.py render episodes/epNN/<lang>.json` → `episodes/epNN/<lang>.mp4`(커밋하지 않음, .gitignore). 길이 60~100초, 세로 1080×1920인지 ffprobe로 확인.
+3. 오늘 언어로 렌더: spec에 `"style": "note"`가 있으면 `python3 engine/kdl_note.py render episodes/epNN/<lang>.json`, 없으면(EP5 이전 회차) `python3 engine/kdl.py render …` → `episodes/epNN/<lang>.mp4`(커밋하지 않음, .gitignore). 길이 60~100초, 세로 1080×1920인지 ffprobe로 확인.
 4. mp4를 `media` 브랜치에 올림:
    `git checkout --orphan media && git rm -rf --cached . -q && git add -f episodes/epNN/<lang>.mp4 && git commit -m media && git push -f origin media`
    (끝나면 `git checkout -f main`)
@@ -89,7 +93,7 @@
 1. 실행 시각으로 언어를 정한다(20시대 = ko, 23시대 = en). `uploads.md`에 **오늘 날짜(KST)·그 언어의 쇼츠(회차 `EPxx`)** 줄이 없으면(롱폼 `LPxx` 줄은 대상 아님) 아무것도 하지 않고 끝낸다(알림도 보내지 않음).
 2. 그 줄에 `취소`가 적혀 있거나 사용자가 그 회차를 취소했으면 올리지 않는다.
 3. `state.json`의 `ig_last_<lang>`(예: `ig_last_ko`)이 오늘 회차(`EPxx`)면 이미 올린 것 → 끝낸다. 언어별 하루 1번만 시도(예외: 아래 5의 체험 릴스 거절 시 일반 릴스 1번).
-4. `python3 engine/kdl.py render episodes/epNN/<lang>.json`으로 다시 렌더(vo 파일은 저장소에 있음, 새로 만들지 않음) → media 브랜치에 올려 raw 주소를 만든다(RUNBOOK 순서 4와 같은 방법).
+4. 유튜브와 같은 엔진으로 다시 렌더: spec에 `"style": "note"`가 있으면 `python3 engine/kdl_note.py render episodes/epNN/<lang>.json`, 없으면 `engine/kdl.py`(vo 파일은 저장소에 있음, 새로 만들지 않음) → media 브랜치에 올려 raw 주소를 만든다(RUNBOOK 순서 4와 같은 방법).
 5. Windsor `instagram_create_video_post`: account = 그 언어 계정, video_url = raw 주소, caption = spec `meta.description`에서 인스타 줄(📸…)을 빼고 해시태그 줄 위에 "🎬 유튜브: youtube.com/shorts/<video_id>\n🎥 긴 영상(롱폼)은 유튜브 '케빈의 투자검증소'(@Kevin_lab_kr)에서"(영어 "🎬 YouTube: …\n🎥 Long-form deep dives on YouTube: @kevinsdatalab") 추가, 2200자 이내, 해시태그 유지. share_to_feed true, is_ai_generated true(목소리·그래픽 AI 생성).
    - **커버** (2026-12-23 사용자 합의): 첫 장면이 `hook`이면 `thumb_offset: 2500`(2.5초, 훅 글자가 다 나온 상태; 2026-12-26 변경). `hook`이 없는 옛 회차는 `thumb_offset: 6000`(6초). 올리기 전에 `ffmpeg -ss <초> -i <mp4> -frames:v 1`로 그 프레임을 직접 열어 첫 장면 제목·큰 숫자가 다 나온 상태인지 확인(숫자가 올라가는 중이거나 다음 장면으로 넘어가 있으면 첫 장면 끝 1초 전으로 바꿈).
    - **체험용 릴스**(앱 이름: 파일럿 릴스) (2026-12-23 사용자 합의, 두 계정 모두): **팔로워 200명 이상일 때만**. 올리기 전에 Windsor get_data(instagram, 그 계정, fields followers_count)로 확인해 200 미만이면 trial_params 없이 일반 릴스로 올린다(앱 화면에 '파일럿 릴스: 팔로워 200명에 도달하면 사용 가능'으로 확인됨). 200 이상이면 `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}` — 팔로워가 아닌 사람에게 먼저 보여 주고 반응이 좋으면 팔로워에게 자동 공유. 팔로워 0인 새 계정이라 일반 릴스 노출이 0이었음(kevin_lab_kr 3편 모두 조회 0, 계정 상태·도달 제한은 정상).
