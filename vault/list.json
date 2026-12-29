@@ -127,7 +127,7 @@
   "id": "EP06",
   "t": "EP06 · 공포탐욕지수 극단적 공포에 비트코인 사면? (쇼츠)",
   "dir": "EP06_공포탐욕지수",
-  "d": "한국어: 2026-12-28 20:00 공개 · youtube.com/shorts/yQjw7dtzZtc",
+  "d": "한국어: 2026-12-28 20:00 공개 · youtube.com/shorts/yQjw7dtzZtc / 영어: 2026-12-29 23:00 공개 · youtube.com/shorts/X2Ui1w8Qswc",
   "items": [
    {
     "k": "v",
@@ -138,6 +138,16 @@
     "k": "d",
     "f": "EP06_upload_ko.md",
     "n": "업로드 정리 (한국어)"
+   },
+   {
+    "k": "v",
+    "f": "EP06_en.mp4",
+    "n": "English video"
+   },
+   {
+    "k": "d",
+    "f": "EP06_upload_en.md",
+    "n": "Upload text (English)"
    }
   ]
  },
