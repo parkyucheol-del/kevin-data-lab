@@ -1,0 +1,1268 @@
+{
+ "style": "note",
+ "lang": "en",
+ "ep": "L3",
+ "series": "A market like this",
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "hook",
+   "chapter": "Intro",
+   "y": 300,
+   "lines": [
+    {
+     "t": "One year after rate hikes begin, stocks were",
+     "size": 80
+    }
+   ],
+   "big": {
+    "text": "up 5 times out of 6",
+    "color": "yellow",
+    "size": 175
+   },
+   "captions": [
+    "And Bitcoin after a crash? · What the data says about a market like this"
+   ],
+   "chips": [
+    [
+     "Crash = bounce",
+     "blue"
+    ],
+    [
+     "Bear = 1 year",
+     "blue"
+    ],
+    [
+     "Hikes = crash",
+     "blue"
+    ],
+    [
+     "Trend breaks: exit",
+     "blue"
+    ]
+   ],
+   "chip_at": [
+    1.3,
+    1.6,
+    1.9,
+    2.2
+   ],
+   "cap_at": 0.3,
+   "marks": [
+    {
+     "type": "underline",
+     "target": "lines0",
+     "at_word": "rate hikes",
+     "word": "rate hikes",
+     "color": "red",
+     "at_f": 0.0405
+    },
+    {
+     "type": "note",
+     "t": "only one passed",
+     "x": 1560,
+     "y": 985,
+     "at_word": "Only one",
+     "color": "blue",
+     "rot": -4,
+     "size": 80,
+     "maxw": 480,
+     "at_f": 0.801
+    }
+   ],
+   "vo": "A year after rate hikes began, stocks were up five times out of six. So what about Bitcoin after a crash? It just lost 27 percent in three days, and rates are going up. I tested four things people say in a market like this. Only one passed, and right now, it's sitting on a knife's edge."
+  },
+  {
+   "id": "c1",
+   "type": "chapter",
+   "chapter": "Part 1 · Buy the crash",
+   "num": "Part 1",
+   "title": "It fell so hard, it must bounce?",
+   "sub": "Buy Bitcoin at the close of every -10% day",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "10 percent",
+     "word": "-10% day",
+     "color": "red",
+     "at_f": 0.8794
+    }
+   ],
+   "vo": "Number one: it fell so hard, it has to bounce. So let's buy Bitcoin at the close of every day it dropped more than 10 percent."
+  },
+  {
+   "id": "s2",
+   "type": "bars",
+   "title": "Bought the crash day: chance of being up?",
+   "sub": "Bitcoin 2015 - Dec 29, 2026 · 42 crash days (40 with a full month) vs any day",
+   "bars": [
+    {
+     "label": "1 day\ncrash day",
+     "value": 61.9,
+     "color": "red",
+     "display": "62%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "1 day\nany day",
+     "value": 52.2,
+     "color": "blue",
+     "display": "52%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "7 days\ncrash day",
+     "value": 54.8,
+     "color": "red",
+     "display": "55%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "7 days\nany day",
+     "value": 54.0,
+     "color": "blue",
+     "display": "54%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "30 days\ncrash day",
+     "value": 65.0,
+     "color": "red",
+     "display": "65%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "30 days\nany day",
+     "value": 57.0,
+     "color": "blue",
+     "display": "57%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    }
+   ],
+   "result": "Slightly better, but no sure bounce",
+   "result_color": "yellow",
+   "detail": "Crashes come in clusters: only 26 separate episodes",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "62 percent",
+     "at_f": 0.2931
+    },
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "55 against",
+     "at_f": 0.5945
+    },
+    {
+     "type": "circle",
+     "target": "value4",
+     "at_word": "65 against",
+     "at_f": 0.8154
+    }
+   ],
+   "vo": "Since 2015, there were 42 days like that. The next day, it was up 62 percent of the time, better than 52 on any day. But after a week, it's 55 against 54. The same. And after a month, 65 against 57. A little better, right?"
+  },
+  {
+   "id": "s3",
+   "type": "bars",
+   "title": "What if the market was already weak?",
+   "sub": "Median return 30 days later · crash day = down 10% or more",
+   "bars": [
+    {
+     "label": "Above 200-day\n22 crashes",
+     "value": 6.6,
+     "color": "green",
+     "display": "+6.6%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Below 200-day\n15 crashes",
+     "value": 1.7,
+     "color": "red",
+     "display": "+1.7%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Any day\n4,151 days",
+     "value": 2.8,
+     "color": "blue",
+     "display": "+2.8%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "In a weak market, worse than any random day",
+   "result_color": "red",
+   "detail": "Now: 29% below the 200-day average (December 29)",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "6.6",
+     "color": "green",
+     "at_f": 0.3688
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "like now",
+     "word": "29% below",
+     "color": "blue",
+     "at_f": 0.6148
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "1.7",
+     "at_f": 0.6861
+    },
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "2.8",
+     "color": "blue",
+     "at_f": 0.8356
+    }
+   ],
+   "vo": "But it depends on when the crash comes. Above the 200-day average, the typical gain a month later was 6.6 percent. Below it, in a market that's already weak, like now, just 1.7 percent. That's worse than the 2.8 percent you got on any random day."
+  },
+  {
+   "id": "s4",
+   "type": "bars",
+   "title": "Bought the first crash? Loss to the bottom",
+   "sub": "First -10% day after the peak → lowest close of that bear market",
+   "bars": [
+    {
+     "label": "Dec 2017\nfirst crash",
+     "value": 75,
+     "color": "red",
+     "display": "-75%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "Jan 2022\nfirst crash",
+     "value": 57,
+     "color": "red",
+     "display": "-57%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "Feb 2026\nfirst crash",
+     "value": 31,
+     "color": "orange",
+     "display": "-31%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    }
+   ],
+   "result": "The first crash was the start, not the end",
+   "result_color": "red",
+   "detail": "Crash days: 12 in the 2018 bear market · 5 in 2022 · 3 this time so far",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "75 percent",
+     "at_f": 0.3301
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "57 percent",
+     "at_f": 0.4446
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "had 12",
+     "word": "12 in the 2018",
+     "color": "blue",
+     "at_f": 0.6306
+    }
+   ],
+   "vo": "And here's the scary part. In the last two bear markets, if you bought the first crash, you lost another 75 percent, and another 57 percent, before the bottom. One bear market had 12 of these crash days. The other had 5. The first crash wasn't the end. It was the start."
+  },
+  {
+   "id": "st1",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "It fell so hard, it must bounce",
+   "reason": "Crashes below the 200-day: +1.7% in 30 days vs +2.8% any day (all crashes: +5.9%)",
+   "vo": "In a strong market, maybe. In a weak one like this, no. It fell so hard, it must bounce? Failed."
+  },
+  {
+   "id": "c2",
+   "type": "chapter",
+   "chapter": "Part 2 · How long it lasts",
+   "num": "Part 2",
+   "title": "Bear markets last one year?",
+   "sub": "Peak to bottom: 364 days in 2018 · 378 days in 2022",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "last two",
+     "word": "364 days",
+     "color": "blue",
+     "at_f": 0.4322
+    },
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "about a year",
+     "word": "378 days",
+     "color": "blue",
+     "at_f": 0.6167
+    }
+   ],
+   "vo": "Number two: Bitcoin bear markets last one year. And the last two really did hit bottom about a year after the peak. So what about this one?"
+  },
+  {
+   "id": "s5",
+   "type": "line",
+   "title": "Days since the peak: where was the price?",
+   "sub": "Peak price = 100 · horizontal axis = days since the peak · Coinbase daily prices",
+   "x": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50",
+    "60",
+    "70",
+    "80",
+    "90",
+    "100",
+    "110",
+    "120",
+    "130",
+    "140",
+    "150",
+    "160",
+    "170",
+    "180",
+    "190",
+    "200",
+    "210",
+    "220",
+    "230",
+    "240",
+    "250",
+    "260",
+    "270",
+    "280",
+    "290",
+    "300",
+    "310",
+    "320",
+    "330",
+    "340",
+    "350",
+    "360",
+    "370",
+    "380",
+    "390",
+    "400",
+    "410",
+    "420",
+    "430",
+    ""
+   ],
+   "ticks": [
+    20,
+    40,
+    60,
+    80,
+    100
+   ],
+   "ymin": 0,
+   "ymax": 112,
+   "xn": 11,
+   "series": [
+    {
+     "label": "Now (2025 peak)",
+     "color": "red",
+     "values": [
+      100.0,
+      86.75,
+      91.84,
+      83.28,
+      76.61,
+      70.02,
+      71.64,
+      69.29,
+      69.89,
+      73.36,
+      77.74,
+      71.43,
+      60.67,
+      55.17,
+      51.82,
+      56.84,
+      58.39,
+      57.17,
+      53.95,
+      59.48,
+      62.11,
+      64.03,
+      65.01,
+      61.72,
+      51.35,
+      51.66,
+      50.23,
+      50.13,
+      49.92,
+      52.16,
+      50.91,
+      50.84,
+      61.78,
+      62.06,
+      61.91,
+      69.43,
+      68.03,
+      67.09,
+      67.37,
+      62.08,
+      59.09,
+      47.16,
+      47.74,
+      37.59,
+      37.21
+     ],
+     "end": "low -66%",
+     "w": 9
+    },
+    {
+     "label": "2021 peak",
+     "color": "blue",
+     "values": [
+      100.0,
+      84.22,
+      84.85,
+      74.78,
+      69.37,
+      70.38,
+      61.53,
+      62.49,
+      55.05,
+      62.79,
+      64.98,
+      57.93,
+      57.36,
+      61.84,
+      69.79,
+      64.32,
+      58.74,
+      58.1,
+      52.49,
+      45.02,
+      42.33,
+      46.4,
+      30.16,
+      31.13,
+      30.41,
+      31.37,
+      31.47,
+      34.52,
+      35.67,
+      31.92,
+      29.61,
+      29.94,
+      28.01,
+      30.12,
+      28.39,
+      28.61,
+      29.91,
+      24.13,
+      24.55,
+      25.0,
+      26.31,
+      24.83,
+      24.67,
+      27.9,
+      33.62
+     ],
+     "end": "low -77%"
+    },
+    {
+     "label": "2017 peak",
+     "color": "orange",
+     "values": [
+      100.0,
+      80.36,
+      86.31,
+      69.16,
+      56.58,
+      41.57,
+      48.21,
+      49.31,
+      54.45,
+      42.11,
+      41.45,
+      34.53,
+      42.52,
+      45.12,
+      49.87,
+      43.14,
+      37.96,
+      38.1,
+      33.78,
+      31.3,
+      33.52,
+      31.8,
+      42.67,
+      37.73,
+      31.83,
+      33.21,
+      37.12,
+      32.19,
+      34.13,
+      33.07,
+      31.49,
+      32.61,
+      32.28,
+      32.35,
+      23.13,
+      21.08,
+      17.05,
+      19.54,
+      18.79,
+      18.45,
+      18.0,
+      17.49,
+      18.44,
+      19.79,
+      19.37
+     ],
+     "end": "low -84%"
+    }
+   ],
+   "marks": [
+    {
+     "i": 36,
+     "text": "1 year",
+     "color": "ink"
+    },
+    {
+     "type": "note",
+     "t": "again?!",
+     "x": 1540,
+     "y": 440,
+     "at_word": "broke down",
+     "color": "red",
+     "rot": -5,
+     "size": 90,
+     "maxw": 360,
+     "at_f": 0.9316
+    }
+   ],
+   "result": "The year was up, and it fell further",
+   "result_color": "yellow",
+   "vo": "I set each peak to 100 and laid them on top of each other. The 2017 peak fell 84 percent. The 2021 peak fell 77. This time, it held up much better for the first year. And then, after the year was over, it broke down again."
+  },
+  {
+   "id": "s6",
+   "type": "bars",
+   "title": "How many days from peak to low?",
+   "sub": "This one uses the lowest close so far (through December 29, 2026)",
+   "bars": [
+    {
+     "label": "2018\n-84%",
+     "value": 364,
+     "color": "orange",
+     "display": "364",
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    {
+     "label": "2022\n-77%",
+     "value": 378,
+     "color": "blue",
+     "display": "378",
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    {
+     "label": "Now\n-66%",
+     "value": 425,
+     "color": "red",
+     "display": "425+",
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   ],
+   "baseline": {
+    "value": 365,
+    "label": "1 year"
+   },
+   "result": "Already the longest, still the shallowest",
+   "result_color": "yellow",
+   "detail": "Back to the old peak: 1,080 days after 2017 · 847 days after 2021",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "425 days",
+     "at_f": 0.2592
+    },
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "shallowest",
+     "word": "shallowest",
+     "color": "blue",
+     "at_f": 0.7223
+    },
+    {
+     "type": "note",
+     "t": "bottom? no idea",
+     "x": 1710,
+     "y": 560,
+     "at_word": "the bottom",
+     "color": "blue",
+     "rot": 4,
+     "size": 72,
+     "maxw": 340,
+     "at_f": 0.8479
+    }
+   ],
+   "vo": "This time, the lowest point so far came on December 5th, 425 days after the peak. So the one-year rule is already broken. On the other hand, this is still the shallowest of the three. Is that the bottom? The data can't tell you."
+  },
+  {
+   "id": "st2",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "Bitcoin bear markets last one year",
+   "reason": "364 days, 378 days, and now a lower low on day 425",
+   "vo": "It was a rule built on just two examples. Bear markets last one year? Failed."
+  },
+  {
+   "id": "c3",
+   "type": "chapter",
+   "chapter": "Part 3 · Rate hikes",
+   "num": "Part 3",
+   "title": "Rates go up, stocks go down?",
+   "sub": "Hikes began September 2026 → again in December · now 4.00-4.25%",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "in September",
+     "word": "September 2026",
+     "color": "red",
+     "at_f": 0.7153
+    }
+   ],
+   "vo": "Now, stocks. Number three: when rates go up, stocks go down. The Fed started raising rates in September, and raised them again in December."
+  },
+  {
+   "id": "s7",
+   "type": "bars",
+   "title": "S&P 500, one year after hikes began",
+   "sub": "First hike after more than a year without one · with dividends · monthly average prices",
+   "bars": [
+    {
+     "label": "1994",
+     "value": 5.1,
+     "color": "green",
+     "display": "+5.1%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "1997",
+     "value": 38.2,
+     "color": "green",
+     "display": "+38.2%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "1999",
+     "value": 11.9,
+     "color": "green",
+     "display": "+11.9%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "2004",
+     "value": 8.0,
+     "color": "green",
+     "display": "+8.0%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "2015",
+     "value": 11.7,
+     "color": "green",
+     "display": "+11.7%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "2022",
+     "value": 8.1,
+     "color": "red",
+     "display": "-8.1%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "Up 5 times out of 6",
+   "result_color": "green",
+   "detail": "Counting back to 1954: up 16 times out of 21 (the red bar is a loss)",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "five of those",
+     "word": "5 times",
+     "color": "blue",
+     "at_f": 0.5214
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "38 percent",
+     "color": "blue",
+     "at_f": 0.7399
+    },
+    {
+     "type": "circle",
+     "target": "value5",
+     "at_word": "2022",
+     "at_f": 0.9176
+    }
+   ],
+   "vo": "Since 1994, the Fed started a new round of hikes six times. A year later, the S&P 500 was up five of those times. After 1997, by 38 percent. The only loss was 2022."
+  },
+  {
+   "id": "s8",
+   "type": "bars",
+   "title": "So when did it go wrong? Split by inflation",
+   "sub": "21 starts of rate hikes since 1954 · how often the S&P 500 was up a year later",
+   "bars": [
+    {
+     "label": "Below 5%\n13 of 14 times",
+     "value": 92.9,
+     "color": "green",
+     "display": "93%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "5% or higher\n3 of 7 times",
+     "value": 42.9,
+     "color": "red",
+     "display": "43%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    }
+   ],
+   "result": "Hikes that began with high inflation were the danger",
+   "result_color": "red",
+   "detail": "Inflation now: 3.7% (Nov) · since 1994, +9.8% in the year after hikes vs a usual +15.0%",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "9.8",
+     "word": "+9.8%",
+     "color": "blue",
+     "at_f": 0.1701
+    },
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "13 times",
+     "color": "green",
+     "at_f": 0.6655
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "Only 3",
+     "at_f": 0.8066
+    },
+    {
+     "type": "note",
+     "t": "now: 3.7%",
+     "x": 1600,
+     "y": 480,
+     "at_word": "Right now",
+     "color": "blue",
+     "rot": 4,
+     "size": 90,
+     "maxw": 480,
+     "at_f": 0.8787
+    }
+   ],
+   "vo": "But don't relax yet. After hikes began, stocks typically gained 9.8 percent in a year, less than the usual 15. And when I split all 21 rounds since 1954 by inflation, the gap was huge. With inflation under 5 percent, stocks were up 13 times out of 14. Above 5 percent? Only 3 out of 7. Right now, inflation is 3.7 percent."
+  },
+  {
+   "id": "st3",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "Rates go up, stocks go down",
+   "reason": "Up 5 of 6 times a year later · but only 6 samples, and weaker than usual",
+   "vo": "They gained less than usual, but most of the time they still went up. Rates go up, stocks go down? Failed."
+  },
+  {
+   "id": "c4",
+   "type": "chapter",
+   "chapter": "Part 4 · 10-month average",
+   "num": "Part 4",
+   "title": "When the trend breaks, step aside?",
+   "sub": "Above the 10-month average = hold · below = cash (T-bills) · checked monthly",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "move to cash",
+     "word": "below = cash",
+     "color": "red",
+     "at_f": 0.7595
+    }
+   ],
+   "vo": "Last one: when the trend breaks, get out of the way. If the S&P 500 falls below its average of the last ten months, you move to cash. You check once a month."
+  },
+  {
+   "id": "s9",
+   "type": "bars",
+   "title": "How much did you lose in big crashes?",
+   "sub": "S&P 500 with dividends · monthly average prices · peak to bottom",
+   "bars": [
+    {
+     "label": "Dot-com\nhold",
+     "value": 39.9,
+     "color": "red",
+     "display": "-40%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "Dot-com\nrule",
+     "value": 4.1,
+     "color": "green",
+     "display": "-4%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2008 crisis\nhold",
+     "value": 44.3,
+     "color": "red",
+     "display": "-44%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2008 crisis\nrule",
+     "value": 0.1,
+     "color": "green",
+     "display": "-0.1%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Covid\nhold",
+     "value": 18.8,
+     "color": "red",
+     "display": "-19%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "Covid\nrule",
+     "value": 18.8,
+     "color": "orange",
+     "display": "-19%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    }
+   ],
+   "result": "It dodges slow crashes, not sudden ones",
+   "result_color": "yellow",
+   "detail": "Overall since 2010, the rule lagged: +12.1% a year vs +13.8% for holding",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "40 percent",
+     "at_f": 0.3061
+    },
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "lost 44",
+     "at_f": 0.5677
+    },
+    {
+     "type": "circle",
+     "target": "value3",
+     "at_word": "basically flat",
+     "color": "green",
+     "at_f": 0.6814
+    },
+    {
+     "type": "circle",
+     "target": "value5",
+     "at_word": "dodged none",
+     "at_f": 0.9237
+    }
+   ],
+   "vo": "In the big crashes, this one really worked. In the dot-com crash, holders lost 40 percent. The rule lost 4. In the financial crisis, holders lost 44, and the rule was basically flat. But covid crashed in a single month, and the rule dodged none of it."
+  },
+  {
+   "id": "st4",
+   "type": "stamp",
+   "verdict": "pass",
+   "strategy": "Step aside below the 10-month average",
+   "reason": "Since 1990: worst drop -49% → -19% · +10.8% vs +11.1% a year",
+   "vo": "It won't make you richer, but it kept you out of the worst crashes. When the trend breaks, step aside? Passed."
+  },
+  {
+   "id": "s10",
+   "type": "bars",
+   "chapter": "Part 5 · The biggest twist",
+   "title": "The same rule, during rate hikes",
+   "sub": "Return in the year after hikes began · just holding vs the 10-month rule",
+   "bars": [
+    {
+     "label": "2022\nhold",
+     "value": 8.1,
+     "color": "red",
+     "display": "-8.1%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "2022\nrule",
+     "value": 0.5,
+     "color": "green",
+     "display": "-0.5%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "1994\nhold",
+     "value": 5.1,
+     "color": "blue",
+     "display": "+5.1%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "1994\nrule",
+     "value": 0.4,
+     "color": "orange",
+     "display": "-0.4%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "2004\nhold",
+     "value": 8.0,
+     "color": "blue",
+     "display": "+8.0%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "2004\nrule",
+     "value": 0.5,
+     "color": "orange",
+     "display": "+0.5%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "6 rounds of hikes: 2 wins, 3 losses",
+   "result_color": "red",
+   "detail": "1999: rule +4.8% vs hold +11.9% · 2015: small win for the rule · 1997: a tie",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "almost nothing",
+     "color": "green",
+     "at_f": 0.4185
+    },
+    {
+     "type": "circle",
+     "target": "value3",
+     "at_word": "in 1994",
+     "at_f": 0.5005
+    },
+    {
+     "type": "circle",
+     "target": "value5",
+     "at_word": "in 2004",
+     "at_f": 0.6547
+    },
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "missed the gains",
+     "word": "3 losses",
+     "color": "red",
+     "at_f": 0.9349
+    }
+   ],
+   "vo": "But here's the twist. Look at that rule only when rates were rising. In 2022, it turned an 8 percent loss into almost nothing. But in 1994, in 1999, and in 2004, it did worse than just holding. It got scared, stepped out, and missed the gains."
+  },
+  {
+   "id": "s11",
+   "type": "bullets",
+   "title": "Where the two markets stand now",
+   "items": [
+    {
+     "t": "S&P 500: 0.3% above its 10-month average",
+     "sub": "December average 7,406 · 10-month average 7,386 · right on the line",
+     "color": "orange"
+    },
+    {
+     "t": "Bitcoin: 29% below its 200-day average",
+     "sub": "$48,029 on December 29 · 61% below the peak",
+     "color": "red"
+    },
+    {
+     "t": "Rates: up 0.5 points since September, 4.00-4.25%",
+     "sub": "Fed officials' December projections point to more hikes in 2027",
+     "color": "blue"
+    }
+   ],
+   "note": "same fear, different places",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item0",
+     "at_word": "0.3 percent",
+     "word": "0.3% above",
+     "color": "red",
+     "at_f": 0.2468
+    },
+    {
+     "type": "underline",
+     "target": "item1",
+     "at_word": "29 percent",
+     "word": "29% below",
+     "color": "red",
+     "at_f": 0.5091
+    },
+    {
+     "type": "underline",
+     "target": "note",
+     "at_word": "very different",
+     "word": "different places",
+     "color": "blue",
+     "at_f": 0.9171
+    }
+   ],
+   "vo": "So where are we now? In December, the S&P 500 was just 0.3 percent above its ten-month average. Right on the line. Bitcoin is 29 percent below its 200-day average. That line broke a while ago. Same fear in the news, but these two markets are standing in very different places."
+  },
+  {
+   "id": "s14",
+   "type": "bullets",
+   "chapter": "Wrap-up",
+   "title": "How I tested this",
+   "items": [
+    {
+     "t": "Bitcoin: Coinbase public daily prices",
+     "sub": "July 2015 to December 29, 2026 · bear markets counted from 3 major peaks"
+    },
+    {
+     "t": "Stocks: Shiller S&P 500 monthly averages, with dividends",
+     "sub": "Rates and inflation from FRED · day-to-day drops were bigger",
+     "color": "blue"
+    },
+    {
+     "t": "Taxes and fees are left out",
+     "sub": "The smaller the sample, the more it could just be luck",
+     "color": "red"
+    }
+   ],
+   "note": "not a prediction, just a check on the past",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item0",
+     "at_word": "Three Bitcoin",
+     "word": "Bitcoin",
+     "color": "blue",
+     "at_f": 0.2643
+    },
+    {
+     "type": "underline",
+     "target": "item2",
+     "at_word": "Taxes and fees",
+     "word": "Taxes and fees",
+     "color": "red",
+     "at_f": 0.6956
+    }
+   ],
+   "vo": "One warning: the samples are tiny. Three Bitcoin bear markets. Six rounds of rate hikes since 1994. Taxes and fees are left out, and nothing says it has to repeat."
+  },
+  {
+   "id": "s15",
+   "type": "board",
+   "title": "A market like this: the scorecard",
+   "rows": [
+    {
+     "rule": "It fell so hard, it must bounce",
+     "verdict": "fail",
+     "note": "In a weak market: +1.7% in 30 days < any day +2.8%"
+    },
+    {
+     "rule": "Bitcoin bear markets last one year",
+     "verdict": "fail",
+     "note": "This time, a lower low on day 425"
+    },
+    {
+     "rule": "Rates go up, stocks go down",
+     "verdict": "fail",
+     "note": "Up 5 of 6 times a year later · the exception: 2022"
+    },
+    {
+     "rule": "Step aside below the 10-month",
+     "verdict": "pass",
+     "note": "Worst drop -49% → -19% · often costly in hikes"
+    }
+   ],
+   "cta": [
+    {
+     "t": "Not the headlines. Inflation and the trend.",
+     "color": "yellow"
+    },
+    {
+     "t": "What worries you most? Tell me below",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not investment advice. Past results do not guarantee future returns.",
+    "Data: Coinbase BTC-USD Jul 2015 - Dec 29, 2026 · Shiller S&P 500 through Dec 2026 · FRED rates and inflation · no taxes or fees"
+   ],
+   "marks": [
+    {
+     "type": "underline",
+     "target": "row3",
+     "at_word": "stepping aside",
+     "word": "10-month",
+     "color": "red",
+     "at_f": 0.4317
+    },
+    {
+     "type": "underline",
+     "target": "cta0",
+     "at_word": "inflation, and the trend",
+     "word": "Inflation and the trend",
+     "color": "red",
+     "at_f": 0.782
+    },
+    {
+     "type": "underline",
+     "target": "cta1",
+     "at_word": "Tell me",
+     "word": "Tell me below",
+     "color": "blue",
+     "at_f": 0.9208
+    }
+   ],
+   "vo": "So. It fell so hard, it must bounce: failed. Bear markets last one year: failed. Rates go up, stocks go down: also failed. The one that passed was stepping aside when the trend breaks. And here's what the data says about a market like this. A crash alone wasn't the answer. Neither was a rate hike. What made the difference was inflation, and the trend. What worries you most right now? Tell me in the comments, and I'll test it next."
+  }
+ ],
+ "thumb": {
+  "lines": [
+   {
+    "t": "Bitcoin crash",
+    "size": 175
+   },
+   {
+    "t": "+ rate hikes",
+    "size": 190,
+    "color": "yellow"
+   },
+   {
+    "t": "What does the data say?",
+    "size": 88
+   }
+  ],
+  "chips": [
+   [
+    "4 beliefs",
+    "blue"
+   ],
+   [
+    "all tested",
+    "red"
+   ]
+  ]
+ },
+ "meta": {
+  "title": "Bitcoin crash and rate hikes: what the data says about a market like this",
+  "tags": [
+   "bitcoin crash",
+   "bitcoin",
+   "rate hikes",
+   "fed rate hike stocks",
+   "bitcoin bear market",
+   "S&P 500",
+   "federal reserve",
+   "10 month moving average",
+   "backtest",
+   "Kevin's Data Lab"
+  ]
+ }
+}

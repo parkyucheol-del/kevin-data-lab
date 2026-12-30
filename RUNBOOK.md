@@ -76,6 +76,8 @@
 ### 롱폼 주제
 - [x] LP01 연말연시 속설 총정리
 - [x] LP02 비트코인, 도대체 언제 사야 할까? 사람들이 믿는 4가지 방법 검증 — 200일선(btc-200d-rule), 나눠 사기(dca-vs-lump), 공포에 사기(btc-fear-greed), 반감기(btc-halving). 모두 Coinbase 공개 시세
+- [x] LP03 비트코인 급락에 금리 인상 공포까지, 지금 같은 장에서 데이터가 말하는 것 (2026-12-30 사용자 지정·추가 제작) — 급락일 뒤 1·7·30일, 하락장 낙폭·기간(btc-bear-cycles), 금리 인상 시작 후 1년(FRED), 10개월선(sp500-10m-rule)
+- [ ] LP04 (후보, 사용자 확인 전) 주식, 최고가·고평가인데 지금 사도 될까? — 최고가 매수, 하락 기다리기, 10개월선, CAPE(cape-10y). `long/lp04`에 계산·대본 초안 있음(목소리 없음, `data.md` 먼저 읽기). 사용자가 다른 주제를 정하면 그 주제가 먼저
 
 ## 데이터 출처 메모 (2026-12-20 이 환경에서 실제로 확인)
 - 받아짐: Ken French 일별 시장 수익률 `https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip` (Mkt-RF+RF = 미국 전체 주식시장 일별 수익률, 1926~, 몇 달 늦게 갱신) · Shiller S&P500 월별 `https://datahub.io/core/s-and-p-500/r/data.csv` (1871~) · FRED 금리·거시 시리즈(예: DGS10) · Coinbase `api.exchange.coinbase.com/products/BTC-USD/candles` · Kraken `api.kraken.com/0/public/OHLC`

@@ -1,0 +1,1191 @@
+{
+ "style": "note",
+ "lang": "en",
+ "ep": "L4",
+ "series": "Too late to buy stocks?",
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "hook",
+   "chapter": "Intro",
+   "y": 300,
+   "lines": [
+    {
+     "t": "They avoided stocks for being expensive",
+     "size": 84
+    }
+   ],
+   "big": {
+    "text": "44x → 10x",
+    "color": "yellow",
+    "size": 210
+   },
+   "captions": [
+    "US stocks 1990-2026 · Is it too late to buy?"
+   ],
+   "chips": [
+    [
+     "Never buy the top",
+     "blue"
+    ],
+    [
+     "Wait for the dip",
+     "blue"
+    ],
+    [
+     "Trend breaks: exit",
+     "blue"
+    ],
+    [
+     "Expensive: stay out",
+     "blue"
+    ]
+   ],
+   "chip_at": [
+    1.1,
+    1.4,
+    1.7,
+    2.0
+   ],
+   "cap_at": 0.3,
+   "marks": [
+    {
+     "type": "underline",
+     "target": "lines0",
+     "at_word": "expensive",
+     "word": "expensive",
+     "color": "red"
+    },
+    {
+     "type": "note",
+     "t": "only one passed",
+     "x": 1560,
+     "y": 985,
+     "at_word": "Only one",
+     "color": "blue",
+     "rot": -4,
+     "size": 80,
+     "maxw": 480
+    }
+   ],
+   "vo": "Avoiding expensive stocks turned a 44x gain into 10x. Never buy at the top. Wait for the dip. Get out when the trend breaks. Stay out when it's expensive. I checked all four against a hundred years of data. Only one passed. And the last one is strange: the warning was right, and following it still cost you."
+  },
+  {
+   "id": "c1",
+   "type": "chapter",
+   "chapter": "Part 1 · Record highs",
+   "num": "Part 1",
+   "title": "Buy at the top, get stuck?",
+   "sub": "Buy on every day the market sets a new all-time high",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "record high",
+     "word": "new all-time high",
+     "color": "blue"
+    }
+   ],
+   "vo": "Belief number one: buy at an all-time high, and you'll get stuck. So let's buy US stocks on every single day they hit a record high."
+  },
+  {
+   "id": "s2",
+   "type": "bars",
+   "title": "Bought at a record high: 1 year later?",
+   "sub": "Total US stock market 1926-2026 · 1,577 record days vs 26,108 days · dividends included",
+   "bars": [
+    {
+     "label": "Median gain\nrecord high",
+     "value": 13.9,
+     "color": "red",
+     "display": "+13.9%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Median gain\nany day",
+     "value": 13.6,
+     "color": "blue",
+     "display": "+13.6%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Chance of loss\nrecord high",
+     "value": 24.0,
+     "color": "red",
+     "display": "24%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "Chance of loss\nany day",
+     "value": 25.2,
+     "color": "blue",
+     "display": "25%",
+     "prefix": "",
+     "suffix": "%",
+     "decimals": 0
+    }
+   ],
+   "result": "After a year, almost no difference",
+   "result_color": "yellow",
+   "detail": "A record high was often just a stop on the way to the next one",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "14 percent"
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "any day"
+    },
+    {
+     "type": "note",
+     "t": "wait, same?",
+     "x": 1610,
+     "y": 400,
+     "at_word": "Basically the same",
+     "color": "blue",
+     "rot": 5,
+     "size": 80,
+     "maxw": 480
+    }
+   ],
+   "vo": "Since 1926, there were about 1,600 days like that. A year later, the typical gain was 14 percent. But buying on just any day also made 14 percent. And the chance of being down a year later? 24 percent versus 25. Basically the same."
+  },
+  {
+   "id": "s3",
+   "type": "bullets",
+   "title": "But a few buyers did get badly stuck",
+   "items": [
+    {
+     "t": "1929 peak → 15.4 years to break even",
+     "color": "red"
+    },
+    {
+     "t": "2007 peak → 4.4 years to break even",
+     "color": "orange"
+    },
+    {
+     "t": "Still down after 5 years: 21% vs 12% any day",
+     "color": "red"
+    },
+    {
+     "t": "Since 1950 only: 10% vs 6.5%",
+     "color": "blue"
+    }
+   ],
+   "note": "over half of those 5-year losses: bought in 1927-1929",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item0",
+     "at_word": "15 years",
+     "word": "15.4 years",
+     "color": "red"
+    },
+    {
+     "type": "underline",
+     "target": "item2",
+     "at_word": "21 percent",
+     "word": "21%",
+     "color": "red"
+    },
+    {
+     "type": "underline",
+     "target": "note",
+     "at_word": "Great Depression",
+     "word": "1927-1929",
+     "color": "blue"
+    }
+   ],
+   "vo": "Now, some people did get badly stuck. Buy at the 1929 peak, and even with dividends it took 15 years to get back to even. The 2007 peak took over four. So after five years, 21 percent of record-high buys were still down, against 12 percent for any day. More than half of those came right before the Great Depression."
+  },
+  {
+   "id": "st1",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "Buy at a record high, get stuck",
+   "reason": "Down after 1 year: 24% vs 25% on any day · after 5 years: 21% vs 12%",
+   "vo": "It happens, but it's rare. Buy at the top and you'll get stuck? Failed."
+  },
+  {
+   "id": "c2",
+   "type": "chapter",
+   "chapter": "Part 2 · Wait for the dip",
+   "num": "Part 2",
+   "title": "Wait for the dip, then buy?",
+   "sub": "Sit in T-bills until the market is down -10% from its high",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "10 percent",
+     "word": "-10%",
+     "color": "red"
+    }
+   ],
+   "vo": "So let's get a little greedy. Don't buy at the high. Wait until the market drops 10 percent, then buy. While you wait, your cash earns interest."
+  },
+  {
+   "id": "s4",
+   "type": "dots",
+   "title": "Did waiting really get a better price?",
+   "sub": "Starting from 1,474 record-high days · within 5 years · blue = bought cheaper",
+   "red": 58,
+   "good_color": "blue",
+   "bad_color": "orange",
+   "result": "Only 42% actually bought cheaper",
+   "result_color": "yellow",
+   "detail": "54% paid more · 4% never got the dip (the dip itself came 96% of the time)",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "96 percent",
+     "word": "96%",
+     "color": "blue"
+    },
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "42 percent",
+     "word": "42%",
+     "color": "red"
+    },
+    {
+     "type": "note",
+     "t": "a dip, but pricier?",
+     "x": 1560,
+     "y": 1040,
+     "at_word": "still cost more",
+     "color": "blue",
+     "rot": -4,
+     "size": 72,
+     "maxw": 480
+    }
+   ],
+   "vo": "A 10 percent drop almost always came within five years. 96 percent of the time. But waiting only got you a cheaper price 42 percent of the time. The market ran up first, so even after falling 10 percent, it still cost more than on the day you started waiting."
+  },
+  {
+   "id": "s5",
+   "type": "bars",
+   "title": "Five years later, who had more?",
+   "sub": "Median 5-year return · starting from 1,474 record-high days · dividends and interest included",
+   "bars": [
+    {
+     "label": "Bought\nright away",
+     "value": 60.2,
+     "color": "blue",
+     "display": "+60.2%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Waited\nfor -5%",
+     "value": 54.7,
+     "color": "orange",
+     "display": "+54.7%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Waited\nfor -10%",
+     "value": 49.9,
+     "color": "orange",
+     "display": "+49.9%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Waited\nfor -20%",
+     "value": 51.3,
+     "color": "orange",
+     "display": "+51.3%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "All three ways of waiting earned less",
+   "result_color": "yellow",
+   "detail": "By number of wins, waiting for -5% or -20% was slightly ahead (54-55%)",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "60 percent"
+    },
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "made 50"
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "slightly more often",
+     "word": "54-55%",
+     "color": "blue"
+    }
+   ],
+   "vo": "Five years later, buying right away typically made 60 percent. Waiting made 50. If you change the dip to 5 or 20 percent, waiting actually wins slightly more often. But the typical return? Buying right away was still ahead of all three."
+  },
+  {
+   "id": "st2",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "Wait for the dip, then buy",
+   "reason": "Waiting for -10% was cheaper only 42% of the time · 5 years: +49.9% vs +60.2%",
+   "vo": "The dip came. The bargain didn't. Wait for the dip? Failed."
+  },
+  {
+   "id": "c3",
+   "type": "chapter",
+   "chapter": "Part 3 · 10-month average",
+   "num": "Part 3",
+   "title": "Step aside below the 10-month?",
+   "sub": "Above the 10-month average = hold · below = cash (T-bills) · checked monthly",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "move to cash",
+     "word": "below = cash",
+     "color": "red"
+    }
+   ],
+   "vo": "So what if you just buy, and only step aside when things look dangerous? When the index falls below its average of the last ten months, you move to cash. You check once a month."
+  },
+  {
+   "id": "s6",
+   "type": "bars",
+   "title": "How much did you lose in big crashes?",
+   "sub": "S&P 500 with dividends · monthly average prices · peak to bottom",
+   "bars": [
+    {
+     "label": "Dot-com\nhold",
+     "value": 39.9,
+     "color": "red",
+     "display": "-40%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "Dot-com\nrule",
+     "value": 4.1,
+     "color": "green",
+     "display": "-4%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2008 crisis\nhold",
+     "value": 44.3,
+     "color": "red",
+     "display": "-44%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2008 crisis\nrule",
+     "value": 0.1,
+     "color": "green",
+     "display": "-0.1%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "2022\nhold",
+     "value": 16.7,
+     "color": "red",
+     "display": "-17%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    },
+    {
+     "label": "2022\nrule",
+     "value": 4.4,
+     "color": "green",
+     "display": "-4%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 0
+    }
+   ],
+   "result": "It dodged the slow crashes well",
+   "result_color": "green",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "40 percent"
+    },
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "44 percent"
+    },
+    {
+     "type": "circle",
+     "target": "value3",
+     "at_word": "was flat",
+     "color": "green"
+    },
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "lost less again",
+     "word": "dodged",
+     "color": "blue"
+    }
+   ],
+   "vo": "Finally, a rule that does something. In the dot-com crash, holders lost 40 percent. The rule lost 4. In the financial crisis, holders lost 44 percent, and the rule was flat. In 2022, it lost less again."
+  },
+  {
+   "id": "s7",
+   "type": "bullets",
+   "title": "What the 10-month rule costs you",
+   "items": [
+    {
+     "t": "Covid crash: hold -19%, rule -19% too",
+     "color": "red"
+    },
+    {
+     "t": "Beat holding in only 8 of 37 years",
+     "sub": "Since 1990 · 9 ties, 20 losses",
+     "color": "red"
+    },
+    {
+     "t": "Since 2010: +12.1% a year vs +13.8% holding",
+     "color": "orange"
+    }
+   ],
+   "note": "not a rule to earn more, a rule to fall less",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item0",
+     "at_word": "dodged none",
+     "word": "rule -19% too",
+     "color": "red"
+    },
+    {
+     "type": "underline",
+     "target": "item1",
+     "at_word": "only 8 times",
+     "word": "only 8 of 37",
+     "color": "red"
+    },
+    {
+     "type": "underline",
+     "target": "item2",
+     "at_word": "12 percent",
+     "word": "+12.1%",
+     "color": "blue"
+    }
+   ],
+   "vo": "But it has a price. The covid crash took one month, and the rule dodged none of it. In 37 years since 1990, it beat simple holding only 8 times. And since 2010, it made 12 percent a year, behind the 14 percent you got from doing nothing."
+  },
+  {
+   "id": "st3",
+   "type": "stamp",
+   "verdict": "pass",
+   "strategy": "Step aside below the 10-month average",
+   "reason": "Since 1990: worst drop -49% → -19% · +10.8% vs +11.1% a year",
+   "vo": "About the same return, without the biggest crashes. Step aside below the ten-month average? Passed."
+  },
+  {
+   "id": "c4",
+   "type": "chapter",
+   "chapter": "Part 4 · Too expensive",
+   "num": "Part 4",
+   "title": "Too expensive? Stay out?",
+   "sub": "CAPE = price ÷ 10-year average earnings · median since 1881: 17 → now 38",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "sub",
+     "at_word": "it's 38",
+     "word": "now 38",
+     "color": "red"
+    }
+   ],
+   "vo": "Last one: stay out when stocks are expensive. There's a number called CAPE. It's the price compared to ten years of average earnings. Normally it's around 17. This December, it's 38."
+  },
+  {
+   "id": "s8",
+   "type": "bars",
+   "title": "Buy at this CAPE: the next 10 years?",
+   "sub": "Median yearly return over the next 10 years · after inflation, with dividends · S&P 500, bought 1881-2016",
+   "bars": [
+    {
+     "label": "Below 15",
+     "value": 9.5,
+     "color": "green",
+     "display": "+9.5%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "15-20",
+     "value": 6.2,
+     "color": "green",
+     "display": "+6.2%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "20-25",
+     "value": 4.9,
+     "color": "blue",
+     "display": "+4.9%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "25-30",
+     "value": 5.6,
+     "color": "blue",
+     "display": "+5.6%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "30-35",
+     "value": 0.6,
+     "color": "orange",
+     "display": "+0.6%",
+     "prefix": "+",
+     "suffix": "%",
+     "decimals": 1
+    },
+    {
+     "label": "Above 35",
+     "value": 3.0,
+     "color": "red",
+     "display": "-3.0%",
+     "prefix": "-",
+     "suffix": "%",
+     "decimals": 1
+    }
+   ],
+   "result": "Paying up meant a rough decade",
+   "result_color": "red",
+   "detail": "The red bar is a loss",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "9.5"
+    },
+    {
+     "type": "circle",
+     "target": "value5",
+     "at_word": "lost 3"
+    },
+    {
+     "type": "note",
+     "t": "we are here!",
+     "x": 1660,
+     "y": 530,
+     "at_word": "above 35",
+     "color": "red",
+     "rot": 6,
+     "size": 80,
+     "maxw": 480
+    }
+   ],
+   "vo": "Look at history, and that's a scary number. People who bought below 15 made 9.5 percent a year over the next ten years, even after inflation. But the pricier it got, the less they made. And people who bought above 35? They lost 3 percent a year."
+  },
+  {
+   "id": "s9",
+   "type": "dots",
+   "title": "Bought above CAPE 35: 10 years later",
+   "sub": "After inflation, with dividends · red = still at a loss",
+   "red": 85,
+   "good_color": "green",
+   "bad_color": "red",
+   "result": "85% were still down 10 years later",
+   "result_color": "red",
+   "detail": "29 of 34 months · all from one event, the dot-com bubble of 1998-2001",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "result",
+     "at_word": "85 percent",
+     "word": "85%",
+     "color": "blue"
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "One single",
+     "word": "one event",
+     "color": "red"
+    }
+   ],
+   "vo": "Of the months above 35, 85 percent were still losing money ten years later. And that's exactly where we are now. But all of it comes from 1998 to 2001. One single event, the dot-com bubble."
+  },
+  {
+   "id": "s10",
+   "type": "line",
+   "chapter": "Part 5 · The biggest twist",
+   "title": "$1,000 at the start of 1990",
+   "sub": "Dividends and interest included · no taxes or fees · log scale · in cash from the month after CAPE passes 25",
+   "x": [
+    "1990",
+    "1990",
+    "1991",
+    "1991",
+    "1992",
+    "1992",
+    "1993",
+    "1993",
+    "1994",
+    "1994",
+    "1995",
+    "1995",
+    "1996",
+    "1996",
+    "1997",
+    "1997",
+    "1998",
+    "1998",
+    "1999",
+    "1999",
+    "2000",
+    "2000",
+    "2001",
+    "2001",
+    "2002",
+    "2002",
+    "2003",
+    "2003",
+    "2004",
+    "2004",
+    "2005",
+    "2005",
+    "2006",
+    "2006",
+    "2007",
+    "2007",
+    "2008",
+    "2008",
+    "2009",
+    "2009",
+    "2010",
+    "2010",
+    "2011",
+    "2011",
+    "2012",
+    "2012",
+    "2013",
+    "2013",
+    "2014",
+    "2014",
+    "2015",
+    "2015",
+    "2016",
+    "2016",
+    "2017",
+    "2017",
+    "2018",
+    "2018",
+    "2019",
+    "2019",
+    "2020",
+    "2020",
+    "2021",
+    "2021",
+    "2022",
+    "2022",
+    "2023",
+    "2023",
+    "2024",
+    "2024",
+    "2025",
+    "2025",
+    "2026",
+    "2026"
+   ],
+   "log": true,
+   "ticks": [
+    1000,
+    3000,
+    10000,
+    30000
+   ],
+   "tick_fmt": "${v:,.0f}",
+   "ymin": 800,
+   "ymax": 60000,
+   "xn": 9,
+   "series": [
+    {
+     "label": "Just hold",
+     "color": "green",
+     "values": [
+      1051,
+      976,
+      1142,
+      1192,
+      1271,
+      1377,
+      1436,
+      1514,
+      1498,
+      1521,
+      1826,
+      2105,
+      2315,
+      2601,
+      3096,
+      3428,
+      3977,
+      4302,
+      4811,
+      5229,
+      5382,
+      4928,
+      4616,
+      4296,
+      3832,
+      3429,
+      3802,
+      4192,
+      4430,
+      4730,
+      4782,
+      5065,
+      5074,
+      5787,
+      6241,
+      6153,
+      5637,
+      3739,
+      4009,
+      4862,
+      4790,
+      5543,
+      5799,
+      5660,
+      6086,
+      6610,
+      7602,
+      8575,
+      9326,
+      9935,
+      10253,
+      10137,
+      10398,
+      11327,
+      12393,
+      13695,
+      14289,
+      13446,
+      15286,
+      16962,
+      16743,
+      20100,
+      23221,
+      25781,
+      21660,
+      21917,
+      24546,
+      26672,
+      31043,
+      34680,
+      35019,
+      40036,
+      43771,
+      43748
+     ],
+     "end": "about $43,700"
+    },
+    {
+     "label": "Avoid expensive",
+     "color": "red",
+     "values": [
+      1051,
+      976,
+      1142,
+      1192,
+      1271,
+      1377,
+      1436,
+      1514,
+      1498,
+      1521,
+      1826,
+      2105,
+      2277,
+      2398,
+      2460,
+      2524,
+      2587,
+      2647,
+      2707,
+      2771,
+      2846,
+      2934,
+      3003,
+      3046,
+      3071,
+      3084,
+      3419,
+      3550,
+      3566,
+      3592,
+      3636,
+      3834,
+      3921,
+      4107,
+      4211,
+      4298,
+      4227,
+      2804,
+      3006,
+      3645,
+      3592,
+      4156,
+      4349,
+      4244,
+      4564,
+      4957,
+      5700,
+      6430,
+      6993,
+      6993,
+      6993,
+      7296,
+      7721,
+      7730,
+      7752,
+      7792,
+      7851,
+      7932,
+      8026,
+      8102,
+      8485,
+      8490,
+      8490,
+      8491,
+      8499,
+      8611,
+      8798,
+      9036,
+      9277,
+      9510,
+      9713,
+      9915,
+      10090,
+      10295
+     ],
+     "end": "about $10,300"
+    }
+   ],
+   "marks": [
+    {
+     "type": "note",
+     "t": "being careful cost this?",
+     "x": 700,
+     "y": 420,
+     "at_word": "Just hold",
+     "color": "blue",
+     "rot": -5,
+     "size": 80,
+     "maxw": 560
+    }
+   ],
+   "result": "Hold $43,700 vs avoid $10,300",
+   "result_color": "yellow",
+   "vo": "So just stay out when it's expensive, right? Here's the biggest twist. Put in a thousand dollars in 1990, and move to cash every time CAPE goes above 25. Today you'd have about 10,300 dollars. Just hold, and you'd have about 43,700."
+  },
+  {
+   "id": "s11",
+   "type": "bars",
+   "title": "Does a different cutoff fix it?",
+   "sub": "How many times your money, 1990-2026 · in cash while CAPE is above the cutoff",
+   "bars": [
+    {
+     "label": "Just\nhold",
+     "value": 43.7,
+     "color": "green",
+     "display": "43.7x",
+     "prefix": "",
+     "suffix": "x",
+     "decimals": 1
+    },
+    {
+     "label": "Avoid\nabove 35",
+     "value": 36.2,
+     "color": "orange",
+     "display": "36.2x",
+     "prefix": "",
+     "suffix": "x",
+     "decimals": 1
+    },
+    {
+     "label": "Avoid\nabove 30",
+     "value": 33.6,
+     "color": "orange",
+     "display": "33.6x",
+     "prefix": "",
+     "suffix": "x",
+     "decimals": 1
+    },
+    {
+     "label": "Avoid\nabove 25",
+     "value": 10.3,
+     "color": "red",
+     "display": "10.3x",
+     "prefix": "",
+     "suffix": "x",
+     "decimals": 1
+    }
+   ],
+   "result": "No cutoff beat just holding",
+   "result_color": "yellow",
+   "detail": "Same since 1927: holding 10.4% a year vs 9.0-10.2% for staying out",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "34 times"
+    },
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "36 times"
+    },
+    {
+     "type": "circle",
+     "target": "value0",
+     "at_word": "44 times",
+     "color": "blue"
+    }
+   ],
+   "vo": "Maybe 25 was too strict? Raise it to 30, and you get 34 times your money. Raise it to 35, and you get 36 times. No version of staying out beat the 44 times you got from just holding."
+  },
+  {
+   "id": "s12",
+   "type": "bullets",
+   "title": "The warning was right, but far too early",
+   "items": [
+    {
+     "t": "December 1995: CAPE passes 25",
+     "sub": "The dot-com peak came 4 years and 3 months later, in March 2000",
+     "color": "orange"
+    },
+    {
+     "t": "June 2014: it passes 25 again",
+     "sub": "Since then: stocks 4.7x · cash 1.3x",
+     "color": "red"
+    },
+    {
+     "t": "In cash for 61% of the time since 1990",
+     "sub": "Since 2015, CAPE has been above 25 almost nonstop (97%)",
+     "color": "blue"
+    }
+   ],
+   "note": "\"expensive\" does not mean \"about to fall\"",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item0",
+     "at_word": "December 1995",
+     "word": "December 1995",
+     "color": "blue"
+    },
+    {
+     "type": "underline",
+     "target": "item1",
+     "at_word": "in 2014",
+     "word": "June 2014",
+     "color": "red"
+    },
+    {
+     "type": "underline",
+     "target": "note",
+     "at_word": "missed all",
+     "word": "\"about to fall\"",
+     "color": "red"
+    }
+   ],
+   "vo": "The warning wasn't wrong. It just rang far too early. CAPE first passed 25 in December 1995. The dot-com peak came four years later. It passed 25 again in 2014, and since then stocks made 4.7 times, while cash made 1.3. If you stayed out, you missed all of it."
+  },
+  {
+   "id": "st4",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "Stay out when it's expensive",
+   "reason": "Since 1990: holding 43.7x vs staying out 10.3x to 36.2x",
+   "vo": "Yes, buying expensive meant a rough decade. But so stay out? Failed."
+  },
+  {
+   "id": "s14",
+   "type": "bullets",
+   "chapter": "Wrap-up",
+   "title": "How I tested this",
+   "items": [
+    {
+     "t": "Parts 1-2: total US stock market, daily",
+     "sub": "Ken French data, Jul 1926 - Oct 2026 · record highs use an estimated price without dividends"
+    },
+    {
+     "t": "Parts 3-4: S&P 500 monthly average prices",
+     "sub": "Shiller data through Dec 2026 · day-to-day drops were bigger",
+     "color": "blue"
+    },
+    {
+     "t": "Taxes and fees are left out",
+     "sub": "Starting every day or month means the periods overlap",
+     "color": "red"
+    }
+   ],
+   "note": "not a prediction, just a check on the past",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "item1",
+     "at_word": "US stock indexes",
+     "word": "S&P 500",
+     "color": "blue"
+    },
+    {
+     "type": "underline",
+     "target": "item2",
+     "at_word": "Taxes and fees",
+     "word": "Taxes and fees",
+     "color": "red"
+    }
+   ],
+   "vo": "Quick note. This is all about broad US stock indexes. Single stocks and other countries can look very different. Taxes and fees are left out, and there's no guarantee the past repeats."
+  },
+  {
+   "id": "s15",
+   "type": "board",
+   "title": "Too late to buy stocks? The scorecard",
+   "rows": [
+    {
+     "rule": "Buy at the top, get stuck",
+     "verdict": "fail",
+     "note": "Down after 1 year: 24% vs 25% on any day"
+    },
+    {
+     "rule": "Wait for the dip, then buy",
+     "verdict": "fail",
+     "note": "Waiting for -10% was cheaper only 42% of the time"
+    },
+    {
+     "rule": "Step aside below the 10-month",
+     "verdict": "pass",
+     "note": "Worst drop -49% → -19% · lags in good years"
+    },
+    {
+     "rule": "Stay out when it's expensive",
+     "verdict": "fail",
+     "note": "44x → 10x · but above 35 meant a rough decade"
+    }
+   ],
+   "cta": [
+    {
+     "t": "Expensive ≠ about to fall",
+     "color": "yellow"
+    },
+    {
+     "t": "What's making you hesitate? Tell me below",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not investment advice. Past results do not guarantee future returns.",
+    "Data: Ken French US market Jul 1926 - Oct 2026 · Shiller S&P 500 1881 - Dec 2026 · no taxes or fees"
+   ],
+   "marks": [
+    {
+     "type": "underline",
+     "target": "row2",
+     "at_word": "stepping aside",
+     "word": "10-month",
+     "color": "red"
+    },
+    {
+     "type": "underline",
+     "target": "cta0",
+     "at_word": "earned less",
+     "word": "Expensive",
+     "color": "red"
+    },
+    {
+     "type": "underline",
+     "target": "cta1",
+     "at_word": "Tell me",
+     "word": "Tell me below",
+     "color": "blue"
+    }
+   ],
+   "vo": "So. It's at the top, it might dip, it's too expensive. Three reasons people wait, and all three failed. The one that passed was stepping aside when the trend breaks. So is it too late to buy? The data says staying out just because it's expensive earned less. It also says people who bought at prices like these had to sit through a rough decade. What's making you hesitate right now? Tell me in the comments, and I'll test it next."
+  }
+ ],
+ "thumb": {
+  "lines": [
+   {
+    "t": "Too expensive?",
+    "size": 150
+   },
+   {
+    "t": "44x → 10x",
+    "size": 210,
+    "color": "yellow"
+   },
+   {
+    "t": "Is it too late to buy?",
+    "size": 110
+   }
+  ],
+  "chips": [
+   [
+    "4 beliefs",
+    "blue"
+   ],
+   [
+    "100 years tested",
+    "red"
+   ]
+  ]
+ },
+ "meta": {
+  "title": "Is it too late to buy stocks? All-time highs, waiting for a dip, CAPE: 100 years of data",
+  "tags": [
+   "is it too late to buy stocks",
+   "S&P 500",
+   "all time high",
+   "wait for the dip",
+   "buy the dip",
+   "CAPE ratio",
+   "stock market overvalued",
+   "10 month moving average",
+   "backtest",
+   "Kevin's Data Lab"
+  ]
+ }
+}
