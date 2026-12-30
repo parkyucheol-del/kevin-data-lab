@@ -1,5 +1,5 @@
-"""LP04 추가 계산: 주식, 최고가인데 지금 사도 될까? — 최고가 매수 · 떨어지길 기다리기 · CAPE · 10개월선.
-기본 숫자는 research/{cape-10y,sp500-10m-rule}/calc.py. 실행: python3 long/lp04/calc.py"""
+"""LP05 추가 계산: 주식, 최고가인데 지금 사도 될까? — 최고가 매수 · 떨어지길 기다리기 · CAPE · 10개월선.
+기본 숫자는 research/{cape-10y,sp500-10m-rule}/calc.py. 실행: python3 long/lp05/calc.py"""
 import sys, os; R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "research", "_lib"); sys.path.insert(0, R)
 import numpy as np, pandas as pd, prices as P
 D = P.cache("ff3d", P.ken_french_table, "F-F_Research_Data_Factors_daily_CSV.zip") / 100

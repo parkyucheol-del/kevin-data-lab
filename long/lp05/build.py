@@ -1,4 +1,4 @@
-"""LP04 spec 생성: python3 long/lp04/build.py -> ko.json, en.json (숫자는 data.md).
+"""LP05 spec 생성: python3 long/lp05/build.py -> ko.json, en.json (숫자는 data.md).
 다시 만들면 engine/sync_marks.py도 다시 돌린다(목소리 단어 시각)."""
 import json, os, csv
 D = os.path.dirname(os.path.abspath(__file__))
