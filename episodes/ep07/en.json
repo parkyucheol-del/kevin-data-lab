@@ -1,0 +1,321 @@
+{
+ "style": "note",
+ "lang": "en",
+ "ep": 7,
+ "topic": "leverage-3x",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "top": "2011: US stocks +0.6%",
+   "big": "-15.7%",
+   "big_color": "red",
+   "sub": "for 3x leverage",
+   "ask": "So what if you hold it for years?",
+   "ask_at": 1.6,
+   "vo": "The market went up, and three-x leverage lost over fifteen percent.",
+   "marks": [
+    {
+     "type": "note",
+     "t": "wait, 3x?",
+     "target": "sub",
+     "dx": 240,
+     "dy": 120,
+     "rot": -5,
+     "at_word": "lost"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "Hold long, earn 3x?"
+    },
+    {
+     "t": "3x leverage, held for years",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 100,
+    "suffix": " years simulated",
+    "color": "blue",
+    "size": 140
+   },
+   "captions": [
+    "Whole US stock market · 3x daily · 1926–2026",
+    "Borrowing cost + 0.9% yearly fee included"
+   ],
+   "vo": "People say if you hold three-x leverage long enough, you'll make three times as much. So I simulated a product that moves three times the whole US stock market every day, held from nineteen twenty-six. One hundred years. It didn't go as expected.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "bignum",
+     "word": "100",
+     "at_word": "hundred"
+    },
+    {
+     "type": "note",
+     "t": "costs taken out",
+     "target": "caption1",
+     "dx": 200,
+     "dy": 120,
+     "rot": -3,
+     "color": "blue",
+     "at_word": "expected"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "bars",
+   "title": "100-year yearly average",
+   "sub": "Whole US stock market · Jul 1926–Oct 2026",
+   "bars": [
+    {
+     "label": "1x\n(market)",
+     "value": 10.2,
+     "color": "blue",
+     "display": "10.2%/yr"
+    },
+    {
+     "label": "3x\nleverage",
+     "value": 13.6,
+     "color": "orange",
+     "display": "13.6%/yr"
+    }
+   ],
+   "result": "Not 3x. About 1.3x",
+   "result_color": "yellow",
+   "detail": "Real 3x would be 30%+ a year",
+   "vo": "First, the hundred-year average. The market made ten point two percent a year. Three-x made thirteen point six. If you held through everything, you did end up with more. But real three-x would be over thirty percent a year. It was more like one point three times.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "thirteen"
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "thirty",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "bars",
+   "title": "But could you hold on?",
+   "sub": "Worst drawdown · 1929–1932 Great Depression",
+   "bars": [
+    {
+     "label": "1x\n(market)",
+     "value": 84.1,
+     "color": "orange",
+     "display": "-84.1%"
+    },
+    {
+     "label": "3x\nleverage",
+     "value": 99.9,
+     "color": "red",
+     "display": "-99.9%"
+    }
+   ],
+   "result": "$10,000 → about $26",
+   "result_color": "yellow",
+   "detail": "Lost money over 10 years: 3x 20% · market 4%",
+   "vo": "But could you hold on? In the Great Depression, three-x lost ninety-nine point nine percent. Ten thousand dollars became about twenty-six. Even held for ten years, it lost money one time in five, twenty percent. The plain market? Four percent.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "ninety-nine"
+    },
+    {
+     "type": "note",
+     "t": "zero-ish",
+     "x": 545,
+     "y": 980,
+     "rot": 5,
+     "at_word": "twenty-six"
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "five",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "bars",
+   "title": "So what about lately?",
+   "sub": "Jan 2010 → Oct 2026 · money grew by",
+   "bars": [
+    {
+     "label": "1x\n(market)",
+     "value": 9.2,
+     "color": "blue",
+     "display": "9.2x"
+    },
+    {
+     "label": "3x\nleverage",
+     "value": 81.5,
+     "color": "green",
+     "display": "81.5x"
+    }
+   ],
+   "result": "Since 2010, 3x crushed it",
+   "result_color": "yellow",
+   "detail": "14.1% vs 29.9% a year",
+   "vo": "But look only at recent years, and it's a different story. Since twenty ten, the market grew nine point two times. Three-x grew eighty-one point five times. That's why people love leverage.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "eighty-one"
+    },
+    {
+     "type": "note",
+     "t": "tempting, right?",
+     "x": 360,
+     "y": 820,
+     "rot": -6,
+     "color": "blue",
+     "at_word": "love"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "The decade before?"
+    },
+    {
+     "t": "3x in 2000–2009",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": -90,
+    "suffix": "%",
+    "color": "red",
+    "size": 170
+   },
+   "captions": [
+    "The market: -4% in the same years",
+    "Real products pay extra borrowing costs",
+    "These products only exist since the 2000s"
+   ],
+   "vo": "Yet in the decade right before, two thousand to two thousand nine, the market fell four percent while three-x lost ninety percent. Limits: real products pay more to borrow, and they only appeared in the two thousands, so earlier years are hypothetical.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "bignum",
+     "word": "-90",
+     "at_word": "ninety"
+    },
+    {
+     "type": "underline",
+     "target": "caption0",
+     "at_word": "four",
+     "color": "blue"
+    },
+    {
+     "type": "underline",
+     "target": "caption2",
+     "at_word": "hypothetical",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "stamp",
+   "type": "stamp",
+   "verdict": "fail",
+   "strategy": "'Hold 3x long enough, earn 3x'",
+   "reason": "100 yrs: 13.6% vs 10.2% a year · worst -99.9%",
+   "vo": "The verdict... failed.",
+   "marks": [
+    {
+     "type": "note",
+     "t": "time wasn't on its side",
+     "x": 540,
+     "y": 1420,
+     "rot": -2,
+     "color": "blue",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "conclusion",
+   "kicker": "BOTTOM LINE",
+   "lines": [
+    {
+     "t": "Holding long didn't make it 3x"
+    },
+    {
+     "t": "Choppy and crashing markets ate it",
+     "color": "yellow",
+     "size": 70
+    }
+   ],
+   "box": {
+    "title": "US stocks, 100-year yearly average",
+    "lines": [
+     {
+      "t": "Plain market 10.2%",
+      "size": 50
+     },
+     {
+      "t": "3x leverage 13.6% (worst -99.9%)",
+      "color": "yellow",
+      "size": 50
+     }
+    ]
+   },
+   "cta": [
+    {
+     "t": "Testing a money rule every day"
+    },
+    {
+     "t": "Subscribe for the next test",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not financial advice. Past results don't guarantee future returns.",
+    "Data: Ken French US total market daily Jul 1926–Oct 2026 · hypothetical 3x simulation · no taxes"
+   ],
+   "vo": "Bottom line. Holding three-x leverage for years did not earn three times as much. Choppy markets ground it down, and crashes nearly wiped it out. So the answer is no.",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "bline1",
+     "at_word": "ground"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "title": "3x leveraged ETF long term: hold it for years and earn 3x? 100 years of US stock data says?",
+  "description": "\"Hold 3x leverage long enough and you'll make 3x\" — is that true?\nI simulated a product that moves 3x the whole US stock market every day, held from 1926 — 100 years, with borrowing costs and a 0.9% yearly fee.\n\n✔ 2011: the market +0.6%, 3x leverage -15.7% (daily 3x gets ground down when prices swing back and forth)\n✔ 100 years (Jul 1926–Oct 2026), yearly average: 1x 10.2% vs 3x 13.6% — 3x would be 30%+. Holding through everything, 3x did end with more money (1x ×17,841, 3x ×355,600)\n✔ Worst drawdown: 1x -84.1% vs 3x -99.9% (1929–1932 Great Depression: $10,000 → about $26)\n✔ Of 1,084 ten-year holding periods, 3x lost money in 20% (1 in 5) vs 1x 4%\n✔ Twist: since 2010, 1x grew 9.2x vs 3x 81.5x\n✔ Limits: the decade before (2000–2009) 1x -4% vs 3x -90% / real products pay extra borrowing costs / such products only exist since the 2000s (earlier years are hypothetical) / no taxes\n\nVerdict: ✗ FAILED (holding long did not earn 3x — 13.6% vs 10.2% a year, worst -99.9%)\nNot gut feel. Data. — Kevin's Data Lab\n\n📊 Data: Ken French Data Library, US total stock market daily returns (Mkt-RF+RF) Jul 1926–Oct 2026 / 3x = daily market return ×3 − risk-free rate on the borrowed 2x − 0.9% yearly fee / a hypothetical simulation, not any specific product\n⚠️ Not financial advice. Past results don't guarantee future returns.\n\n📸 Instagram: instagram.com/kevins_data_lab\n\n#leveragedETF #3xleverage #longterminvesting #stockmarket #investing #dataanalysis",
+  "tags": [
+   "leveraged etf long term",
+   "3x leveraged etf",
+   "leverage decay",
+   "volatility decay",
+   "holding leveraged etf",
+   "stock market",
+   "data analysis"
+  ]
+ }
+}
