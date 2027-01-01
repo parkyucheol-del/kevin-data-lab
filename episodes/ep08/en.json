@@ -1,0 +1,346 @@
+{
+ "style": "note",
+ "lang": "en",
+ "ep": 8,
+ "topic": "best-days-missed",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "top": "Out for just 10 days in 10 years",
+   "big": "-48%",
+   "big_color": "red",
+   "sub": "Nearly half the money gone",
+   "ask": "When were those 10 days?",
+   "ask_at": 1.6,
+   "vo": "Miss just ten days in ten years, and half your money is gone.",
+   "marks": [
+    {
+     "type": "note",
+     "t": "Only ten days?",
+     "target": "sub",
+     "dx": 230,
+     "dy": 125,
+     "rot": -4,
+     "at_word": "half"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "Miss the 10 best days"
+    },
+    {
+     "t": "and your gains get cut in half?",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 2514,
+    "suffix": " trading days",
+    "color": "blue",
+    "size": 130
+   },
+   "captions": [
+    "Whole US stock market · last 10 years (Nov 2016–Oct 2026)",
+    "Dividends included · missed days count as zero"
+   ],
+   "vo": "They say if you miss just a few of the best days, your returns get cut in half. I checked the whole US stock market over the last ten years, two thousand five hundred fourteen trading days. The twist is when those days happened.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "bignum",
+     "word": "2,514",
+     "at_word": "thousand"
+    },
+    {
+     "type": "note",
+     "t": "Remember the dates",
+     "target": "caption1",
+     "dx": 180,
+     "dy": 120,
+     "rot": -3,
+     "color": "blue",
+     "at_word": "twist"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "bars",
+   "title": "$10,000, ten years later",
+   "sub": "If you missed the biggest up days",
+   "bars": [
+    {
+     "label": "Just\nhold",
+     "value": 4170,
+     "color": "blue",
+     "display": "$41,700"
+    },
+    {
+     "label": "Miss best\n10 days",
+     "value": 2180,
+     "color": "orange",
+     "display": "$21,800"
+    },
+    {
+     "label": "Miss best\n20 days",
+     "value": 1570,
+     "color": "red",
+     "display": "$15,700"
+    },
+    {
+     "label": "Miss best\n30 days",
+     "value": 1190,
+     "color": "red",
+     "display": "$11,900"
+    }
+   ],
+   "result": "Miss 10 days, keep only 52%",
+   "result_color": "yellow",
+   "detail": "Miss 20: 38% · miss 30: 29%",
+   "vo": "Just holding, ten thousand dollars became forty-one thousand seven hundred. Miss only the ten best days, and it's twenty-one thousand eight hundred. Almost half. Miss twenty, and it drops to fifteen thousand seven hundred.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value1",
+     "at_word": "twenty-one"
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "fifteen",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "bars",
+   "title": "Does it hold over longer periods?",
+   "sub": "Money left after missing the 10 best days (holding = 100%)",
+   "bars": [
+    {
+     "label": "Last\n10 yrs",
+     "value": 52,
+     "color": "orange",
+     "display": "52%"
+    },
+    {
+     "label": "Last\n20 yrs",
+     "value": 45,
+     "color": "red",
+     "display": "45%"
+    },
+    {
+     "label": "100 yrs\n1927–",
+     "value": 36,
+     "color": "red",
+     "display": "36%"
+    }
+   ],
+   "result": "The longer, the bigger the cut",
+   "result_color": "yellow",
+   "detail": "20 yrs: 2006–2026 · 100 yrs: 1927–2026",
+   "vo": "Stretch the period, same story. Miss the ten best days, and over twenty years you keep forty-five percent. Over a hundred years, just thirty-six percent.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "thirty-six"
+    },
+    {
+     "type": "note",
+     "t": "About a third",
+     "x": 540,
+     "y": 1650,
+     "rot": 4,
+     "color": "blue",
+     "at_word": "hundred"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "headline",
+   "lines": [
+    {
+     "t": "But when were those 10 days?"
+    },
+    {
+     "t": "In the middle of crashes",
+     "color": "yellow"
+    }
+   ],
+   "big": {
+    "value": 9,
+    "suffix": "  of 10",
+    "color": "red",
+    "size": 160
+   },
+   "captions": [
+    "came during a downtrend (below 200-day average)",
+    "7 were in the Mar–Apr 2020 COVID crash",
+    "8 came within 2 weeks of a worst day"
+   ],
+   "vo": "So when were those ten best days? Nine of the ten came in the middle of a downtrend. Seven were during the twenty twenty COVID crash, and eight came within two weeks of one of the worst days.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "bignum",
+     "word": "9",
+     "at_word": "Nine"
+    },
+    {
+     "type": "underline",
+     "target": "caption1",
+     "at_word": "COVID",
+     "color": "blue"
+    },
+    {
+     "type": "underline",
+     "target": "caption2",
+     "at_word": "eight",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "bars",
+   "title": "What if you missed the worst days too?",
+   "sub": "$10,000, last 10 years",
+   "bars": [
+    {
+     "label": "Just\nhold",
+     "value": 4170,
+     "color": "blue",
+     "display": "$41,700"
+    },
+    {
+     "label": "Miss best\n10 only",
+     "value": 2180,
+     "color": "orange",
+     "display": "$21,800"
+    },
+    {
+     "label": "Miss best &\nworst 10",
+     "value": 4330,
+     "color": "green",
+     "display": "$43,300"
+    }
+   ],
+   "result": "Miss both: about the same as holding",
+   "result_color": "yellow",
+   "detail": "Limit: missing only the best days is rare",
+   "vo": "So what if you missed the worst days too? Forty-three thousand three hundred. About the same as just holding. A limit: missing only the best days is rare in real life. If you were out, you likely dodged the worst days as well.",
+   "marks": [
+    {
+     "type": "circle",
+     "target": "value2",
+     "at_word": "Forty-three"
+    },
+    {
+     "type": "underline",
+     "target": "detail",
+     "at_word": "rare",
+     "color": "blue"
+    },
+    {
+     "type": "note",
+     "t": "They travel together",
+     "x": 540,
+     "y": 1650,
+     "rot": -4,
+     "color": "blue",
+     "at_word": "dodged"
+    }
+   ]
+  },
+  {
+   "id": "stamp",
+   "type": "stamp",
+   "verdict": "pass",
+   "strategy": "'Miss 10 best days, lose half'",
+   "reason": "Last 10 yrs: $41,700 vs $21,800 (52%)",
+   "vo": "The verdict... passed.",
+   "marks": [
+    {
+     "type": "note",
+     "t": "True by the numbers",
+     "x": 540,
+     "y": 1420,
+     "rot": -2,
+     "color": "blue",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "conclusion",
+   "kicker": "Bottom line",
+   "lines": [
+    {
+     "t": "Miss 10 days, lose almost half"
+    },
+    {
+     "t": "Those days sat inside crashes",
+     "color": "yellow",
+     "size": 72
+    }
+   ],
+   "box": {
+    "title": "The data (last 10 years, $10,000)",
+    "lines": [
+     {
+      "t": "Just hold: $41,700",
+      "size": 50
+     },
+     {
+      "t": "Miss best 10 days: $21,800",
+      "color": "yellow",
+      "size": 50
+     }
+    ]
+   },
+   "cta": [
+    {
+     "t": "Testing with data, every day"
+    },
+    {
+     "t": "Subscribe for the next test",
+     "color": "green"
+    }
+   ],
+   "disclaimer": [
+    "Not financial advice. Past results don't guarantee future returns.",
+    "Data: Ken French, US total stock market daily (incl. dividends) Nov 2016–Oct 2026 · no costs or taxes"
+   ],
+   "vo": "Bottom line. Miss the ten best days, and you lose almost half. True. But those days sat right inside the crashes. In the data, getting out during a crash made it easy to miss the best rebound days too.",
+   "marks": [
+    {
+     "type": "underline",
+     "target": "cline1",
+     "at_word": "crashes"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Miss the 10 best days and your returns get cut in half? 10 years of US stock data says?",
+  "description": "\"Miss just a few of the market's best days and your returns get cut in half\" — is it true?\nI calculated it with daily returns of the whole US stock market over the last 10 years (Nov 2016–Oct 2026, 2,514 trading days; dividends included, missed days count as zero).\n\n✔ $10,000 just held → $41,700\n✔ Miss only the 10 best days → $21,800 (52% of holding) / 20 days → $15,700 / 30 days → $11,900\n✔ Longer periods: missing the 10 best days leaves 45% over 20 years (2006–) and 36% over 100 years (1927–)\n✔ Twist: 9 of the 10 best days came in a downtrend (below the 200-day average), 7 during the Mar–Apr 2020 COVID crash, and 8 within two weeks of one of the worst days\n✔ Miss both the 10 best and 10 worst days → $43,300 — about the same as holding\n✔ Limits: missing only the best days is rare in real life (if you were out, you likely missed the worst days too) / no costs or taxes / one 10-year window\n\nVerdict: ✓ PASSED (\"miss 10 days, lose half\" holds by the numbers — $41,700 vs $21,800)\nIn the data, getting out during a crash made it easy to miss the best rebound days too.\nNot gut feel. Data. — Kevin's Data Lab\n\n📊 Data: Ken French Data Library, US total stock market daily returns (Mkt-RF+RF, incl. dividends) Oct 31 2016–Oct 30 2026 · 20- and 100-year checks use the same data from 2006 and 1927\n⚠️ Not financial advice. Past results don't guarantee future returns.\n\n📸 Instagram: instagram.com/kevins_data_lab\n\n#stockmarket #markettiming #longterminvesting #investing #SP500 #dataanalysis",
+  "tags": [
+   "missing the best days",
+   "10 best days stock market",
+   "time in the market",
+   "market timing",
+   "long term investing",
+   "stock market",
+   "data analysis"
+  ]
+ }
+}
