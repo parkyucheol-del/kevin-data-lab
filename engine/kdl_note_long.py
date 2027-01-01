@@ -56,6 +56,12 @@ def pop(c, sc, name, t, st, s, x, y, size, f="xb", color=INK, align="center", ma
     return T(c, sc, name, s, x, y, size, f, color, align, alpha=p, dy=(1 - p) * 26, maxw=maxw, hl=hl)
 
 
+def due(sc, name, default, ahead=0.5):
+    """Start time of a text/bar: its default, or earlier when a hand mark points at it before that (no underline under empty paper)."""
+    ts = [N.at_of(m, sc) for m in sc.get("marks", []) if m.get("target") == name and "type" in m]
+    return max(0.05, min([default] + [x - ahead for x in ts]))
+
+
 def tape_chip(c, s, x, y, size, color, a, sd):
     font(c, "xb", size); w = c.text_extents(s)[4] + 64
     c.push_group(); tape(c, x + w / 2, y, w, size * 1.7, (-2, 1.5, -1)[sd % 3], sd)
@@ -101,13 +107,13 @@ def s_bullets(c, t, spec, sc):
     header(c, spec, sc); pop(c, sc, "title", t, 0, sc["title"], W / 2, 230, 70, "xb", INK)
     items = sc["items"]; y = 340; gap = min(150, 560 / max(1, len(items)))
     for i, it in enumerate(items):
-        a = prog(t, 0.6 + 0.7 * i, 0.5); x = 300
-        stroke(c, loop(x, y + 16, 16, 16, seed(sc.get("id"), i), 1.05, 30), 5, C(it.get("color", "red"), RED), prog(t, 0.6 + 0.7 * i, 0.35))
+        t0 = due(sc, f"item{i}", 0.6 + 0.7 * i, 0.3); a = prog(t, t0, 0.3); x = 300
+        stroke(c, loop(x, y + 16, 16, 16, seed(sc.get("id"), i), 1.05, 30), 5, C(it.get("color", "red"), RED), prog(t, t0, 0.35))
         T(c, sc, f"item{i}", it["t"], x + 46, y + 32, 52, "xb", INK, "left", alpha=a, dy=(1 - a) * 20, maxw=1320)
         if it.get("sub"): T(c, None, None, it["sub"], x + 46, y + 84, 34, "mono", MUTE, "left", alpha=a, maxw=1320)
         y += gap
     T(c, sc, "note", sc.get("note", ""), W / 2, 985, 64, "pen", C(sc.get("note_color", "blue"), BLUE) if sc.get("note_color", "yellow") != "yellow" else BLUE,
-      alpha=prog(t, 0.8 + 0.7 * len(items)), rot=-1.5, maxw=1700)
+      alpha=prog(t, due(sc, "note", 0.8 + 0.7 * len(items))), rot=-1.5, maxw=1700)
     marks(c, t, sc)
 
 
@@ -132,19 +138,19 @@ def s_bars(c, t, spec, sc):
         stroke(c, [((W - span) / 2 - 40, ly), ((W + span) / 2 + 40, ly)], 3, INK, alpha=0.55 * a); c.set_dash([])
         T(c, sc, "baseline", sc["baseline"]["label"], (W - span) / 2 - 40, ly - 14, 30, "mono", MUTE, "left", alpha=a, maxw=None)
     for i, b in enumerate(bars):
-        x = x0 + i * (bw + gap); p = prog(t, 0.8 + i * 0.3, 0.9); h = abs(b["value"]) * scale * p; col = BC(b.get("color", "blue"))
+        x = x0 + i * (bw + gap); b0 = due(sc, f"value{i}", 0.8 + i * 0.3, 0.7); p = prog(t, b0, 0.9 if b0 == 0.8 + i * 0.3 else 0.6); h = abs(b["value"]) * scale * p; col = BC(b.get("color", "blue"))
         hatch(c, x, base_y - h, bw, h, col)
         if h > 2: stroke(c, hand_rect(x, base_y - h, bw, h, seed(sc.get("id"), "b", i)), 5, INK)
         disp = b.get("display") or fmt(b["value"], b)
-        vb = T(c, sc, f"value{i}", disp if p > 0.97 else fmt(b["value"] * p, b), x + bw / 2, base_y - h - 24, 46, numfont(disp), INK, alpha=prog(t, 1.0 + i * 0.3), maxw=bw + 90)
+        vb = T(c, sc, f"value{i}", disp if p > 0.97 else fmt(b["value"] * p, b), x + bw / 2, base_y - h - 24, 46, numfont(disp), INK, alpha=prog(t, b0 + 0.2, 0.3), maxw=bw + 90)
         sp = spoken(t, 6.4, sc, i)
         if sp is not None and vb:
             stroke(c, loop(vb["x"] + vb["w"] / 2, vb["y"] - vb["size"] * 0.36, vb["w"] / 2 + 26, vb["size"] * 0.7, seed(sc.get("id"), "hl", i)), 7, RED, prog(sp, 0, 0.5))
         for j, ln in enumerate(b["label"].split("\n")):
             T(c, sc, f"label{i}" if j == 0 else None, ln, x + bw / 2, base_y + 54 + j * 40, 38 if j == 0 else 28, "xb" if j == 0 else "mono", INK if j == 0 else MUTE, alpha=a, maxw=bw + 90)
     rc = sc.get("result_color", "yellow")
-    T(c, sc, "result", sc.get("result", ""), W / 2, 955, 62, "xb", C(rc), alpha=prog(t, 2.6), maxw=1700, hl=prog(t, 2.7, 0.4) if rc == "yellow" else False)
-    T(c, sc, "detail", sc.get("detail", ""), W / 2, 1025, 36, "mono", MUTE, alpha=prog(t, 3.1), maxw=1700)
+    T(c, sc, "result", sc.get("result", ""), W / 2, 955, 62, "xb", C(rc), alpha=prog(t, due(sc, "result", 2.6), 0.4), maxw=1700, hl=prog(t, due(sc, "result", 2.6) + 0.1, 0.4) if rc == "yellow" else False)
+    T(c, sc, "detail", sc.get("detail", ""), W / 2, 1025, 36, "mono", MUTE, alpha=prog(t, due(sc, "detail", 3.1), 0.4), maxw=1700)
     marks(c, t, sc)
 
 
@@ -163,7 +169,7 @@ def s_line(c, t, spec, sc):
     for tv in sc.get("ticks", []):
         y = Y(tv); c.set_dash([6, 10]); stroke(c, [(Lf, y), (R, y)], 1.5, INK, alpha=0.25 * a); c.set_dash([])
         T(c, None, None, sc.get("tick_fmt", "{v:,.0f}").format(v=tv), Lf - 20, y + 10, 28, "num", MUTE, "right", alpha=a, maxw=None)
-    step = max(1, (n - 1) // sc.get("xn", 6))
+    step = sc.get("xstep") or max(1, (n - 1) // sc.get("xn", 6))
     for i in range(0, n, step):
         T(c, None, None, str(xs[i]), X(i), B + 48, 28, "num", MUTE, alpha=a, maxw=None)
     p = prog(t, 0.8, 3.2); k = max(1, int(1 + p * (n - 1)))
@@ -202,7 +208,7 @@ def s_dots(c, t, spec, sc):
         else:
             stroke(c, pts, 2, MUTE, alpha=0.35)
     rc = sc.get("result_color", "green")
-    T(c, sc, "result", sc.get("result", ""), W / 2, 830, 70, "xb", C(rc), alpha=prog(t, 2.5), maxw=1700, hl=prog(t, 2.6, 0.4) if rc == "yellow" else False)
+    T(c, sc, "result", sc.get("result", ""), W / 2, 830, 70, "xb", C(rc), alpha=prog(t, due(sc, "result", 2.5), 0.4), maxw=1700, hl=prog(t, due(sc, "result", 2.5) + 0.1, 0.4) if rc == "yellow" else False)
     T(c, sc, "detail", sc.get("detail", ""), W / 2, 905, 40, "mono", MUTE, alpha=prog(t, 3.2), maxw=1700)
     marks(c, t, sc)
 
